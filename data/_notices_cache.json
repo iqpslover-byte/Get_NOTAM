@@ -112408,6 +112408,150 @@
 },
 "via": "backfill"
 },
+"https://space-notices.com/notice/nav-warning-HYDROPAC%203521%2F26": {
+"lastmod": "2026-11-28T14:06:53.394Z",
+"notice": {
+"areas": [
+[
+[
+16.25,
+158.75
+],
+[
+16.25,
+156.75
+],
+[
+18.25,
+156.75
+],
+[
+18.25,
+158.75
+],
+[
+16.25,
+158.75
+]
+],
+[
+[
+35.45,
+-124.75
+],
+[
+35.45,
+-122.9
+],
+[
+34.25,
+-122.9
+],
+[
+34.25,
+-124.75
+],
+[
+35.45,
+-124.75
+]
+],
+[
+[
+35.15,
+-129.25
+],
+[
+35.15,
+-125.75
+],
+[
+34.8,
+-125.75
+],
+[
+34.8,
+-129.25
+],
+[
+35.15,
+-129.25
+]
+],
+[
+[
+35.25,
+-134.75
+],
+[
+35.25,
+-131.75
+],
+[
+34.8,
+-131.75
+],
+[
+34.8,
+-134.75
+],
+[
+35.25,
+-134.75
+]
+],
+[
+[
+32.65,
+-163.5
+],
+[
+32.65,
+-160.5
+],
+[
+31.5,
+-160.5
+],
+[
+31.5,
+-163.5
+],
+[
+32.65,
+-163.5
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-04T19:30:00.000Z",
+"start": "2026-11-29T06:00:00.000Z"
+}
+],
+"height": null,
+"id": "nav-warning-HYDROPAC 3521/26",
+"kind": "NAVWARNING",
+"launches": [
+{
+"id": "other-vsfb-evie",
+"title": "Evie"
+}
+],
+"markers": [],
+"name": "HYDROPAC 3521/26",
+"page": "https://space-notices.com/notice/nav-warning-HYDROPAC%203521%2F26",
+"raw": "271827Z NOV 26\nHYDROPAC 3521/26\nNORTH PACIFIC.\nCALIFORNIA.\n1. HAZARDOUS OPERATIONS 290600Z NOV \n   THRU 041930Z DEC IN AREAS BOUND BY:\n   A. 35-27.00N 124-45.00W, 35-27.00N 122-54.00W,\n      34-15.00N 122-54.00W, 34-15.00N 124-45.00W.\n   B. 35-09.00N 129-15.00W, 35-09.00N 125-45.00W,\n      34-48.00N 125-45.00W, 34-48.00N 129-15.00W.\n   C. 35-15.00N 134-45.00W, 35-15.00N 131-45.00W,\n      34-48.00N 131-45.00W, 34-48.00N 134-45.00W.\n   D. 32-39.00N 163-30.00W, 32-39.00N 160-30.00W,\n      31-30.00N 160-30.00W, 31-30.00N 163-30.00W.\n   E. 16-15.00N 158-45.00E, 16-15.00N 156-45.00E,\n      18-15.00N 156-45.00E, 18-15.00N 158-45.00E.\n2. CANCEL THIS MSG 042030Z DEC 26.//\n\n",
+"reason": "HAZARDOUS OPERATIONS",
+"source": {
+"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=P&msgSqncNumber=3521&createdOn=26&category=14&output=html",
+"name": "US National Geospatial-Intelligence Agency"
+},
+"updated": "2026-11-28T14:06:53.394Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/nav-warning-HYDROPAC%203529%2F22": {
 "lastmod": "",
 "notice": {
@@ -301944,6 +302088,246 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/notam-ZAK-11%2F356-26": {
+"lastmod": "2026-11-28T11:02:26.853Z",
+"notice": {
+"areas": [
+[
+[
+33.95,
+-122.7333
+],
+[
+33.9167,
+-122.85
+],
+[
+33.6167,
+-124.2667
+],
+[
+34.6667,
+-129.25
+],
+[
+35.25,
+-129.25
+],
+[
+36.3333,
+-124.3167
+],
+[
+36.25,
+-123.3
+],
+[
+35.1667,
+-122.5
+],
+[
+33.95,
+-122.7333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-11-30T21:00:00.000Z",
+"start": "2026-11-30T10:00:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZAK-11/356-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "other-vsfb-evie",
+"title": "Evie"
+}
+],
+"markers": [],
+"name": "11/356",
+"page": "https://space-notices.com/notice/notam-ZAK-11%2F356-26",
+"raw": "!CARF 11/356 ZAK AIRSPACE DCC EVIE 26-1 STNR ALT RESERVATION AREA A WI AN AREA DEFINED AS 335700N1224400W TO 335500N1225100W TO 333700N1241600W TO 344000N1291500W TO 351500N1291500W TO 362000N1241900W TO 361500N1231800W TO 351000N1223000W TO POINT OF ORIGIN SFC-UNL 2611301000-2611302100",
+"reason": "EVIE 26-1",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83239457",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-11-28T11:02:26.853Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZAK-11%2F358-26": {
+"lastmod": "2026-11-28T14:06:29.362Z",
+"notice": {
+"areas": [
+[
+[
+34.7,
+-131.0833
+],
+[
+34.7,
+-136.1833
+],
+[
+35.3833,
+-136.1833
+],
+[
+35.3833,
+-131.0833
+],
+[
+34.7,
+-131.0833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-11-30T21:00:00.000Z",
+"start": "2026-11-30T10:00:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZAK-11/358-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "other-vsfb-evie",
+"title": "Evie"
+}
+],
+"markers": [],
+"name": "11/358",
+"page": "https://space-notices.com/notice/notam-ZAK-11%2F358-26",
+"raw": "!CARF 11/358 ZAK AIRSPACE DCC EVIE 26-1 STNR ALT RESERVATION AREA B WI AN AREA DEFINED AS 344200N1310500W TO 344200N1361100W TO 352300N1361100W TO 352300N1310500W TO POINT OF ORIGIN SFC-UNL 2611301000-2611302100",
+"reason": "EVIE 26-1",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83239470",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-11-28T14:06:29.362Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZAK-11%2F362-26": {
+"lastmod": "2026-11-28T11:03:32.294Z",
+"notice": {
+"areas": [
+[
+[
+19.5,
+159.75
+],
+[
+16.25,
+160.75
+],
+[
+14.5,
+156.25
+],
+[
+17.5,
+154.75
+],
+[
+19.5,
+159.75
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-11-30T21:00:00.000Z",
+"start": "2026-11-30T10:00:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZAK-11/362-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "other-vsfb-evie",
+"title": "Evie"
+}
+],
+"markers": [],
+"name": "11/362",
+"page": "https://space-notices.com/notice/notam-ZAK-11%2F362-26",
+"raw": "!CARF 11/362 ZAK AIRSPACE DCC EVIE 26-1 STNR ALT RESERVATION \nAREA D WI AN AREA DEFINED AS 193000N1594500E TO 161500N1604500E TO 143000N1561500E TO 173000N1544500E TO POINT OF ORIGIN SFC-UNL 2611301000-2611302100",
+"reason": "EVIE 26-1",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83239492",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-11-28T11:03:32.294Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZAK-11%2F363-26": {
+"lastmod": "2026-11-28T11:03:19.010Z",
+"notice": {
+"areas": [
+[
+[
+31.25,
+-160.5
+],
+[
+31.25,
+-163.5
+],
+[
+32.75,
+-163.5
+],
+[
+32.75,
+-160.5
+],
+[
+31.25,
+-160.5
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-11-30T21:00:00.000Z",
+"start": "2026-11-30T10:00:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZAK-11/363-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "other-vsfb-evie",
+"title": "Evie"
+}
+],
+"markers": [],
+"name": "11/363",
+"page": "https://space-notices.com/notice/notam-ZAK-11%2F363-26",
+"raw": "!CARF 11/363 ZAK AIRSPACE DCC EVIE 26-1 STNR ALT RESERVATION \nAREA C WI AN AREA DEFINED AS 311500N1603000W TO 311500N1633000W TO 324500N1633000W TO 324500N1603000W TO POINT OF ORIGIN SFC-UNL 2611301000-2611302100",
+"reason": "EVIE 26-1",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83239491",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-11-28T11:03:19.010Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/notam-ZBPE-A0062%2F26": {
 "lastmod": "2026-04-23T14:04:24.726Z",
 "notice": {
@@ -316174,6 +316558,78 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/notam-ZJX-11%2F370-26": {
+"lastmod": "2026-11-28T11:24:32.039Z",
+"notice": {
+"areas": [
+[
+[
+30.5,
+-78.4
+],
+[
+31.8,
+-77.1667
+],
+[
+31.9333,
+-77.0167
+],
+[
+31.95,
+-76.4667
+],
+[
+31.85,
+-76.2833
+],
+[
+31.4833,
+-76.2667
+],
+[
+31.35,
+-76.4333
+],
+[
+30.4333,
+-78.3333
+],
+[
+30.5,
+-78.4
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-11-30T16:18:00.000Z",
+"start": "2026-11-30T15:14:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZJX-11/370-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-cygnus-crs-2-ng-25",
+"title": "Cygnus CRS-2 NG-25"
+}
+],
+"markers": [],
+"name": "11/370",
+"page": "https://space-notices.com/notice/notam-ZJX-11%2F370-26",
+"raw": "!CARF 11/370 ZJX AIRSPACE DCC EROP X4118 F9 NG-25 STNR ALT RESERVATION AREA B WI AN AREA DEFINED AS 303000N0782400W TO 314800N0771000W TO 315600N0770100W TO 315700N0762800W TO 315100N0761700W TO 312900N0761600W TO 312100N0762600W TO 302600N0782000W TO POINT OF ORIGIN SFC-UNL. CAUTION SPACE LAUNCH / HAZARDOUS OPS AND POSSIBILITY OF FALLING SPACE DEBRIS. 2611301514-2611301618",
+"reason": "EROP X4118 F9 NG-25",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83239520",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-11-28T11:24:32.039Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/notam-ZLA-09%2F081-26": {
 "gone": "2026-09-25",
 "lastmod": "2026-09-08T10:12:31.561Z",
@@ -326670,6 +327126,382 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-11-27T12:14:17.569Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZLA-11%2F355-26": {
+"lastmod": "2026-11-28T11:02:31.550Z",
+"notice": {
+"areas": [
+[
+[
+33.95,
+-122.7333
+],
+[
+33.9167,
+-122.85
+],
+[
+33.6167,
+-124.2667
+],
+[
+34.6667,
+-129.25
+],
+[
+35.25,
+-129.25
+],
+[
+36.3333,
+-124.3167
+],
+[
+36.25,
+-123.3
+],
+[
+35.1667,
+-122.5
+],
+[
+33.95,
+-122.7333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-11-30T21:00:00.000Z",
+"start": "2026-11-30T10:00:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-11/355-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "other-vsfb-evie",
+"title": "Evie"
+}
+],
+"markers": [],
+"name": "11/355",
+"page": "https://space-notices.com/notice/notam-ZLA-11%2F355-26",
+"raw": "!CARF 11/355 ZLA AIRSPACE DCC EVIE 26-1 STNR ALT RESERVATION AREA A WI AN AREA DEFINED AS 335700N1224400W TO 335500N1225100W TO 333700N1241600W TO 344000N1291500W TO 351500N1291500W TO 362000N1241900W TO 361500N1231800W TO 351000N1223000W TO POINT OF ORIGIN SFC-UNL 2611301000-2611302100",
+"reason": "EVIE 26-1",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83239460",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-11-28T11:02:31.550Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZLA-11%2F364-26": {
+"lastmod": "2026-11-28T14:06:39.217Z",
+"notice": {
+"areas": [
+[
+[
+19.5,
+159.75
+],
+[
+16.25,
+160.75
+],
+[
+14.5,
+156.25
+],
+[
+17.5,
+154.75
+],
+[
+19.5,
+159.75
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-11-30T21:00:00.000Z",
+"start": "2026-11-30T10:00:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-11/364-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "other-vsfb-evie",
+"title": "Evie"
+}
+],
+"markers": [],
+"name": "11/364",
+"page": "https://space-notices.com/notice/notam-ZLA-11%2F364-26",
+"raw": "!CARF 11/364 ZLA AIRSPACE DCC EVIE 26-1 STNR ALT RESERVATION \nAREA D WI AN AREA DEFINED AS 193000N1594500E TO 161500N1604500E TO 143000N1561500E TO 173000N1544500E TO POINT OF ORIGIN SFC-UNL 2611301000-2611302100",
+"reason": "EVIE 26-1",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83239490",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-11-28T14:06:39.217Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZLA-11%2F365-26": {
+"lastmod": "2026-11-28T14:06:33.491Z",
+"notice": {
+"areas": [
+[
+[
+31.25,
+-160.5
+],
+[
+31.25,
+-163.5
+],
+[
+32.75,
+-163.5
+],
+[
+32.75,
+-160.5
+],
+[
+31.25,
+-160.5
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-11-30T21:00:00.000Z",
+"start": "2026-11-30T10:00:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-11/365-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "other-vsfb-evie",
+"title": "Evie"
+}
+],
+"markers": [],
+"name": "11/365",
+"page": "https://space-notices.com/notice/notam-ZLA-11%2F365-26",
+"raw": "!CARF 11/365 ZLA AIRSPACE DCC EVIE 26-1 STNR ALT RESERVATION \nAREA C WI AN AREA DEFINED AS 311500N1603000W TO 311500N1633000W TO 324500N1633000W TO 324500N1603000W TO POINT OF ORIGIN SFC-UNL 2611301000-2611302100",
+"reason": "EVIE 26-1",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83239488",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-11-28T14:06:33.491Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZLA-11%2F366-26": {
+"lastmod": "2026-11-28T11:02:44.154Z",
+"notice": {
+"areas": [
+[
+[
+34.7,
+-131.0833
+],
+[
+34.7,
+-136.1833
+],
+[
+35.3833,
+-136.1833
+],
+[
+35.3833,
+-131.0833
+],
+[
+34.7,
+-131.0833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-11-30T21:00:00.000Z",
+"start": "2026-11-30T10:00:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-11/366-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "other-vsfb-evie",
+"title": "Evie"
+}
+],
+"markers": [],
+"name": "11/366",
+"page": "https://space-notices.com/notice/notam-ZLA-11%2F366-26",
+"raw": "!CARF 11/366 ZLA AIRSPACE DCC EVIE 26-1 STNR ALT RESERVATION \nAREA B WI AN AREA DEFINED AS 344200N1310500W TO 344200N1361100W TO 352300N1361100W TO 352300N1310500W TO POINT OF ORIGIN SFC-UNL 2611301000-2611302100",
+"reason": "EVIE 26-1",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83239484",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-11-28T11:02:44.154Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZLA-11%2F369-26": {
+"lastmod": "2026-11-28T11:20:25.760Z",
+"notice": {
+"areas": [
+[
+[
+32.7167,
+-119.5167
+],
+[
+32.75,
+-119.4667
+],
+[
+33.2167,
+-119.65
+],
+[
+34.1167,
+-120.1167
+],
+[
+34.5667,
+-120.3833
+],
+[
+34.6667,
+-120.5
+],
+[
+34.65,
+-120.6333
+],
+[
+34.5333,
+-120.6333
+],
+[
+34.3333,
+-120.5333
+],
+[
+32.9,
+-119.7
+],
+[
+32.7167,
+-119.5167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-01T06:35:00.000Z",
+"start": "2026-12-01T02:13:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-11/369-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-ussf-380",
+"title": "USSF-380"
+}
+],
+"markers": [],
+"name": "11/369",
+"page": "https://space-notices.com/notice/notam-ZLA-11%2F369-26",
+"raw": "!CARF 11/369 ZLA AIRSPACE DCC SX USSF380_R-7 26-76 STNR ALT RESERVATION AREA A WI AN AREA DEFINED AS 324300N1193100W TO 324500N1192800W TO 331300N1193900W TO 340700N1200700W TO 343400N1202300W TO 344000N1203000W TO 343900N1203800W TO 343200N1203800W TO 342000N1203200W TO 325400N1194200W TO POINT OF ORIGIN SFC-UNL 2612010213-2612010635",
+"reason": "SX USSF380_R-7 26-76",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83239528",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-11-28T11:20:25.760Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZLA-11%2F373-26": {
+"lastmod": "2026-11-28T11:20:17.552Z",
+"notice": {
+"areas": [
+[
+[
+32.45,
+-119.3833
+],
+[
+32.5,
+-119.3167
+],
+[
+31.7333,
+-118.8333
+],
+[
+31.6333,
+-119.05
+],
+[
+32.45,
+-119.3833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-01T06:37:00.000Z",
+"start": "2026-12-01T02:13:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-11/373-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-ussf-380",
+"title": "USSF-380"
+}
+],
+"markers": [],
+"name": "11/373",
+"page": "https://space-notices.com/notice/notam-ZLA-11%2F373-26",
+"raw": "!CARF 11/373 ZLA AIRSPACE DCC SX USSF380_R-7 26-76 STNR ALT RESERVATION \nAREA B WI AN AREA DEFINED AS 322700N1192300W TO 323000N1191900W TO 314400N1185000W TO 313800N1190300W TO POINT OF ORIGIN SFC-UNL 2612010213-2612010637",
+"reason": "SX USSF380_R-7 26-76",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83239536",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-11-28T11:20:17.552Z"
 },
 "via": "sitemap"
 },
@@ -343397,6 +344229,62 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/notam-ZMA-11%2F367-26": {
+"lastmod": "2026-11-28T11:24:38.568Z",
+"notice": {
+"areas": [
+[
+[
+28.6,
+-80.65
+],
+[
+28.9167,
+-80.2333
+],
+[
+28.8,
+-80.1333
+],
+[
+28.4833,
+-80.5
+],
+[
+28.6,
+-80.65
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-11-30T16:18:00.000Z",
+"start": "2026-11-30T15:14:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZMA-11/367-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-cygnus-crs-2-ng-25",
+"title": "Cygnus CRS-2 NG-25"
+}
+],
+"markers": [],
+"name": "11/367",
+"page": "https://space-notices.com/notice/notam-ZMA-11%2F367-26",
+"raw": "!CARF 11/367 ZMA AIRSPACE DCC EROP X4118 F9 NG-25 STNR ALT RESERVATION AREA A WI AN AREA DEFINED AS 283600N0803900W TO 285500N0801400W TO 284800N0800800W TO 282900N0803000W TO POINT OF ORIGIN SFC-UNL. CAUTION SPACE LAUNCH / HAZARDOUS OPS AND POSSIBILITY OF FALLING SPACE DEBRIS. 2611301514-2611301618",
+"reason": "EROP X4118 F9 NG-25",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83239526",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-11-28T11:24:38.568Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/notam-ZNY-09%2F367-26": {
 "gone": "2026-10-16",
 "lastmod": "2026-09-30T12:13:44.696Z",
@@ -345668,6 +346556,78 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-11-22T13:08:20.293Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZOA-11%2F357-26": {
+"lastmod": "2026-11-28T14:06:24.291Z",
+"notice": {
+"areas": [
+[
+[
+33.95,
+-122.7333
+],
+[
+33.9167,
+-122.85
+],
+[
+33.6167,
+-124.2667
+],
+[
+34.6667,
+-129.25
+],
+[
+35.25,
+-129.25
+],
+[
+36.3333,
+-124.3167
+],
+[
+36.25,
+-123.3
+],
+[
+35.1667,
+-122.5
+],
+[
+33.95,
+-122.7333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-11-30T21:00:00.000Z",
+"start": "2026-11-30T10:00:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZOA-11/357-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "other-vsfb-evie",
+"title": "Evie"
+}
+],
+"markers": [],
+"name": "11/357",
+"page": "https://space-notices.com/notice/notam-ZOA-11%2F357-26",
+"raw": "!CARF 11/357 ZOA AIRSPACE DCC EVIE 26-1 STNR ALT RESERVATION AREA A WI AN AREA DEFINED AS 335700N1224400W TO 335500N1225100W TO 333700N1241600W TO 344000N1291500W TO 351500N1291500W TO 362000N1241900W TO 361500N1231800W TO 351000N1223000W TO POINT OF ORIGIN SFC-UNL 2611301000-2611302100",
+"reason": "EVIE 26-1",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83239455",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-11-28T14:06:24.291Z"
 },
 "via": "sitemap"
 },
@@ -355738,6 +356698,78 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-11-27T12:14:56.580Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZWY-11%2F368-26": {
+"lastmod": "2026-11-28T11:20:45.489Z",
+"notice": {
+"areas": [
+[
+[
+30.5,
+-78.4
+],
+[
+31.8,
+-77.1667
+],
+[
+31.9333,
+-77.0167
+],
+[
+31.95,
+-76.4667
+],
+[
+31.85,
+-76.2833
+],
+[
+31.4833,
+-76.2667
+],
+[
+31.35,
+-76.4333
+],
+[
+30.4333,
+-78.3333
+],
+[
+30.5,
+-78.4
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-11-30T16:18:00.000Z",
+"start": "2026-11-30T15:14:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZWY-11/368-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-cygnus-crs-2-ng-25",
+"title": "Cygnus CRS-2 NG-25"
+}
+],
+"markers": [],
+"name": "11/368",
+"page": "https://space-notices.com/notice/notam-ZWY-11%2F368-26",
+"raw": "!CARF 11/368 ZWY AIRSPACE DCC EROP X4118 F9 NG-25 STNR ALT RESERVATION AREA B WI AN AREA DEFINED AS 303000N0782400W TO 314800N0771000W TO 315600N0770100W TO 315700N0762800W TO 315100N0761700W TO 312900N0761600W TO 312100N0762600W TO 302600N0782000W TO POINT OF ORIGIN SFC-UNL. CAUTION SPACE LAUNCH / HAZARDOUS OPS AND POSSIBILITY OF FALLING SPACE DEBRIS. 2611301514-2611301618",
+"reason": "EROP X4118 F9 NG-25",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83239527",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-11-28T11:20:45.489Z"
 },
 "via": "sitemap"
 },
