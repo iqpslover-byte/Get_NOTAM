@@ -1,6 +1,6 @@
 {
-"count": 560,
-"generated_utc": "2026-11-29T09:30:19Z",
+"count": 566,
+"generated_utc": "2026-11-29T18:20:21Z",
 "notices": [
 {
 "areas": [
@@ -33106,39 +33106,6 @@
 "updated": "2026-11-27T12:14:17.569Z"
 },
 {
-"areas": [],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-11-29T09:22:00.000Z",
-"start": "2026-11-29T04:39:00.000Z"
-},
-{
-"end": "2026-11-30T07:09:00.000Z",
-"start": "2026-11-30T02:26:00.000Z"
-}
-],
-"height": null,
-"id": "infopage-faa-operations-advisory-spacex-r-7",
-"kind": "INFOPAGE",
-"launches": [
-{
-"id": "launch-f9-ussf-380",
-"title": "USSF-380"
-}
-],
-"markers": [],
-"name": "FAA Operations Advisory",
-"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-r-7",
-"raw": "SPACEX R-7, VANDENBERG SFB, CA\nPRIMARY:\t11/29/26\t0439Z-0922Z\nBACKUP:\t\t11/30/26\t0226Z-0709Z",
-"reason": "SPACEX R-7, VANDENBERG SFB, CA",
-"source": {
-"link": "https://www.fly.faa.gov/adv/adv_spt",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-11-23T20:28:41.870Z"
-},
-{
 "areas": [
 [
 [
@@ -35606,6 +35573,227 @@
 "updated": "2026-11-28T11:20:17.552Z"
 },
 {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-11-30T07:09:00.000Z",
+"start": "2026-11-30T02:26:00.000Z"
+},
+{
+"end": "2026-12-01T06:56:00.000Z",
+"start": "2026-12-01T02:13:00.000Z"
+}
+],
+"height": null,
+"id": "infopage-faa-operations-advisory-spacex-r-7",
+"kind": "INFOPAGE",
+"launches": [
+{
+"id": "launch-f9-ussf-380",
+"title": "USSF-380"
+}
+],
+"markers": [],
+"name": "FAA Operations Advisory",
+"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-r-7",
+"raw": "SPACEX R-7, VANDENBERG SFB, CA\nPRIMARY:\t11/30/26\t0226Z-0709Z\nBACKUP:\t\t12/01/26\t0213Z-0656Z",
+"reason": "SPACEX R-7, VANDENBERG SFB, CA",
+"source": {
+"link": "https://www.fly.faa.gov/adv/adv_spt",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-11-29T12:38:35.999Z"
+},
+{
+"areas": [
+[
+[
+30.5,
+-78.4
+],
+[
+31.8,
+-77.1667
+],
+[
+31.9333,
+-77.0167
+],
+[
+31.95,
+-76.4667
+],
+[
+31.85,
+-76.2833
+],
+[
+31.4833,
+-76.2667
+],
+[
+31.35,
+-76.4333
+],
+[
+30.4333,
+-78.3333
+],
+[
+30.5,
+-78.4
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-01T15:55:00.000Z",
+"start": "2026-12-01T14:52:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZJX-11/377-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-cygnus-crs-2-ng-25",
+"title": "Cygnus CRS-2 NG-25"
+}
+],
+"markers": [],
+"name": "11/377",
+"page": "https://space-notices.com/notice/notam-ZJX-11%2F377-26",
+"raw": "!CARF 11/377 ZJX AIRSPACE DCC EROP X4118 F9 NG-25 STNR ALT RESERVATION \nAREA B WI AN AREA DEFINED AS 303000N0782400W TO 314800N0771000W TO 315600N0770100W TO 315700N0762800W TO 315100N0761700W TO 312900N0761600W TO 312100N0762600W TO 302600N0782000W TO POINT OF ORIGIN SFC-UNL 2612011452-2612011555",
+"reason": "EROP X4118 F9 NG-25",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83246741",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-11-29T11:08:41.390Z"
+},
+{
+"areas": [
+[
+[
+28.6,
+-80.65
+],
+[
+28.9167,
+-80.2333
+],
+[
+28.8,
+-80.1333
+],
+[
+28.4833,
+-80.5
+],
+[
+28.6,
+-80.65
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-01T15:55:00.000Z",
+"start": "2026-12-01T14:52:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZMA-11/378-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-cygnus-crs-2-ng-25",
+"title": "Cygnus CRS-2 NG-25"
+}
+],
+"markers": [],
+"name": "11/378",
+"page": "https://space-notices.com/notice/notam-ZMA-11%2F378-26",
+"raw": "!CARF 11/378 ZMA AIRSPACE DCC EROP X4118 F9 NG-25 STNR ALT RESERVATION \nAREA A WI AN AREA DEFINED AS 283600N0803900W TO 285500N0801400W TO 284800N0800800W TO 282900N0803000W TO POINT OF ORIGIN SFC-UNL 2612011452-2612011555",
+"reason": "EROP X4118 F9 NG-25",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83246773",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-11-29T11:38:37.553Z"
+},
+{
+"areas": [
+[
+[
+30.5,
+-78.4
+],
+[
+31.8,
+-77.1667
+],
+[
+31.9333,
+-77.0167
+],
+[
+31.95,
+-76.4667
+],
+[
+31.85,
+-76.2833
+],
+[
+31.4833,
+-76.2667
+],
+[
+31.35,
+-76.4333
+],
+[
+30.4333,
+-78.3333
+],
+[
+30.5,
+-78.4
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-01T15:55:00.000Z",
+"start": "2026-12-01T14:52:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZWY-11/376-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-cygnus-crs-2-ng-25",
+"title": "Cygnus CRS-2 NG-25"
+}
+],
+"markers": [],
+"name": "11/376",
+"page": "https://space-notices.com/notice/notam-ZWY-11%2F376-26",
+"raw": "!CARF 11/376 ZWY AIRSPACE DCC EROP X4118 F9 NG-25 STNR ALT RESERVATION \nAREA B WI AN AREA DEFINED AS 303000N0782400W TO 314800N0771000W TO 315600N0770100W TO 315700N0762800W TO 315100N0761700W TO 312900N0761600W TO 312100N0762600W TO 302600N0782000W TO POINT OF ORIGIN SFC-UNL 2612011452-2612011555",
+"reason": "EROP X4118 F9 NG-25",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83246746",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-11-29T11:08:27.851Z"
+},
+{
 "areas": [
 [
 [
@@ -35969,6 +36157,134 @@
 "areas": [
 [
 [
+32.7167,
+-119.5167
+],
+[
+32.75,
+-119.4667
+],
+[
+33.2167,
+-119.65
+],
+[
+34.1167,
+-120.1167
+],
+[
+34.5667,
+-120.3833
+],
+[
+34.6667,
+-120.5
+],
+[
+34.65,
+-120.6333
+],
+[
+34.5333,
+-120.6333
+],
+[
+34.3333,
+-120.5333
+],
+[
+32.9,
+-119.7
+],
+[
+32.7167,
+-119.5167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-02T08:19:00.000Z",
+"start": "2026-12-02T03:57:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-11/380-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-ussf-380",
+"title": "USSF-380"
+}
+],
+"markers": [],
+"name": "11/380",
+"page": "https://space-notices.com/notice/notam-ZLA-11%2F380-26",
+"raw": "!CARF 11/380 ZLA AIRSPACE DCC SX USSF380_R-7 26-76 STNR ALT RESERVATION \nAREA A WI AN AREA DEFINED AS 324300N1193100W TO 324500N1192800W TO 331300N1193900W TO 340700N1200700W TO 343400N1202300W TO 344000N1203000W TO 343900N1203800W TO 343200N1203800W TO 342000N1203200W TO 325400N1194200W TO POINT OF ORIGIN SFC-UNL 2612020357-2612020819",
+"reason": "SX USSF380_R-7 26-76",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83246825",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-11-29T11:26:25.270Z"
+},
+{
+"areas": [
+[
+[
+32.45,
+-119.3833
+],
+[
+32.5,
+-119.3167
+],
+[
+31.7333,
+-118.8333
+],
+[
+31.6333,
+-119.05
+],
+[
+32.45,
+-119.3833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-02T08:21:00.000Z",
+"start": "2026-12-02T03:57:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-11/379-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-ussf-380",
+"title": "USSF-380"
+}
+],
+"markers": [],
+"name": "11/379",
+"page": "https://space-notices.com/notice/notam-ZLA-11%2F379-26",
+"raw": "!CARF 11/379 ZLA AIRSPACE DCC SX USSF380_R-7 26-76 STNR ALT RESERVATION \nAREA B WI AN AREA DEFINED AS 322700N1192300W TO 323000N1191900W TO 314400N1185000W TO 313800N1190300W TO POINT OF ORIGIN SFC-UNL 2612020357-2612020821",
+"reason": "SX USSF380_R-7 26-76",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83246831",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-11-29T11:26:17.633Z"
+},
+{
+"areas": [
+[
+[
 36.3667,
 121.5667
 ],
@@ -36117,7 +36433,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83245690",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-11-29T02:08:18.615Z"
+"updated": "2026-11-29T07:12:22.745Z"
 },
 {
 "areas": [
@@ -38916,6 +39232,90 @@
 "name": "US National Geospatial-Intelligence Agency"
 },
 "updated": "2026-11-29T04:55:14.032Z"
+},
+{
+"areas": [
+[
+[
+15.2333,
+-126.5167
+],
+[
+13.7833,
+-124.3167
+],
+[
+4.7,
+-130.5667
+],
+[
+-4.45,
+-136.6667
+],
+[
+-3.0,
+-138.8
+],
+[
+6.15,
+-132.7667
+],
+[
+15.2333,
+-126.5167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-04T17:08:00.000Z",
+"start": "2026-12-04T15:47:00.000Z"
+},
+{
+"end": "2026-12-05T17:08:00.000Z",
+"start": "2026-12-05T15:47:00.000Z"
+},
+{
+"end": "2026-12-06T17:08:00.000Z",
+"start": "2026-12-06T15:47:00.000Z"
+},
+{
+"end": "2026-12-07T17:08:00.000Z",
+"start": "2026-12-07T15:47:00.000Z"
+},
+{
+"end": "2026-12-08T17:08:00.000Z",
+"start": "2026-12-08T15:47:00.000Z"
+},
+{
+"end": "2026-12-09T17:08:00.000Z",
+"start": "2026-12-09T15:47:00.000Z"
+},
+{
+"end": "2026-12-10T17:08:00.000Z",
+"start": "2026-12-10T15:47:00.000Z"
+}
+],
+"height": null,
+"id": "nav-warning-HYDROPAC 3533/26",
+"kind": "NAVWARNING",
+"launches": [
+{
+"id": "launch-f9-chorus",
+"title": "CHORUS"
+}
+],
+"markers": [],
+"name": "HYDROPAC 3533/26",
+"page": "https://space-notices.com/notice/nav-warning-HYDROPAC%203533%2F26",
+"raw": "290400Z NOV 26\nHYDROPAC 3533/26.\nNORTH PACIFIC.\nSOUTH PACIFIC.\n1. HAZARDOUS OPERATIONS, SPACE DEBRIS\n   1547Z TO 1708Z DAILY 04 THRU 10 DEC\n   IN AREA BOUND BY\n   15-14.00N 126-31.00W, 13-47.00N 124-19.00W,\n   04-42.00N 130-34.00W, 04-27.00S 136-40.00W,\n   03-00.00S 138-48.00W, 06-09.00N 132-46.00W.\n2. CANCEL THIS MSG 101808Z DEC 26.\n\n",
+"reason": "HAZARDOUS OPERATIONS, SPACE DEBRIS",
+"source": {
+"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=P&msgSqncNumber=3533&createdOn=26&category=14&output=html",
+"name": "US National Geospatial-Intelligence Agency"
+},
+"updated": "2026-11-29T10:07:24.262Z"
 },
 {
 "areas": [
@@ -43631,5 +44031,5 @@
 "pending": 12,
 "source": "space-notices.com",
 "source_url": "https://space-notices.com",
-"total_known": 3819
+"total_known": 3825
 }
