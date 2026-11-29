@@ -1,5 +1,5 @@
 {
-"count": 3143,
+"count": 3145,
 "notices": [
 {
 "areas": [
@@ -299494,6 +299494,74 @@
 "areas": [
 [
 [
+-30.0,
+-121.8833
+],
+[
+-27.9833,
+-122.7333
+],
+[
+-27.15,
+-120.7167
+],
+[
+-28.7167,
+-120.0
+],
+[
+-30.0,
+-120.0
+],
+[
+-30.0,
+-121.8833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-11-30T08:51:00.000Z",
+"start": "2026-11-30T04:13:00.000Z"
+},
+{
+"end": "2026-12-01T08:38:00.000Z",
+"start": "2026-12-01T04:00:00.000Z"
+},
+{
+"end": "2026-12-02T10:22:00.000Z",
+"start": "2026-12-02T05:44:00.000Z"
+},
+{
+"end": "2026-12-03T08:10:00.000Z",
+"start": "2026-12-03T03:32:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-NTTT-A1556/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-ussf-380",
+"title": "USSF-380"
+}
+],
+"markers": [],
+"name": "A1556/26",
+"page": "https://space-notices.com/notice/notam-NTTT-A1556%2F26",
+"raw": "A1556/26 NOTAMN\r\nQ) NTTT/QRDCA/IV/BO/W/000/999/2858S12112W113\r\nA) NTTT\r\nB) 2611300413 C) 2612040955\r\nD) 30 0413-0851, 01 0400-0838, 02 0544-1022, 03 0332-0810, 04\r\n 0517-0955\r\nE) TEMPORARY DANGER AREA DUE TO SPACE DEBRIS RETURN OF SPACEX R-7\r\nIN TAHITI FIR WITHIN AN AREA BOUNDED BY FOLLOWING POINTS :\r\n3000S 12153W, 2759S 12244W, 2709S 12043W, 2843S 12000W, \r\n3000S 12000W, 3000S 12153W \r\nTHIS ACTIVITY ALSO IMPACTS THE FOLLOWING FIR : SCIZ.\r\n\r\nTHE FRENCH VERSION OF THIS NOTAM IS C2946/26.\r\nF) SFC G) UNL",
+"reason": "TEMPORARY DANGER AREA DUE TO SPACE DEBRIS RETURN OF SPACEX R-7",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83245690",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-11-29T02:08:18.615Z"
+},
+{
+"areas": [
+[
+[
 30.5833,
 -31.0167
 ],
@@ -302177,6 +302245,116 @@
 "name": "US National Geospatial-Intelligence Agency"
 },
 "updated": "2026-11-27T05:32:56.657Z"
+},
+{
+"areas": [
+[
+[
+29.1,
+-80.1333
+],
+[
+29.0,
+-80.0
+],
+[
+28.55,
+-80.35
+],
+[
+28.5,
+-80.5333
+],
+[
+28.6167,
+-80.6
+],
+[
+29.1,
+-80.1333
+]
+],
+[
+[
+32.9667,
+-77.1
+],
+[
+33.1333,
+-76.45
+],
+[
+32.8,
+-75.85
+],
+[
+32.35,
+-76.05
+],
+[
+31.0,
+-78.05
+],
+[
+31.3,
+-78.35
+],
+[
+32.9667,
+-77.1
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-04T14:17:00.000Z",
+"start": "2026-12-04T12:45:00.000Z"
+},
+{
+"end": "2026-12-05T14:17:00.000Z",
+"start": "2026-12-05T12:45:00.000Z"
+},
+{
+"end": "2026-12-06T14:17:00.000Z",
+"start": "2026-12-06T12:45:00.000Z"
+},
+{
+"end": "2026-12-07T14:17:00.000Z",
+"start": "2026-12-07T12:45:00.000Z"
+},
+{
+"end": "2026-12-08T14:17:00.000Z",
+"start": "2026-12-08T12:45:00.000Z"
+},
+{
+"end": "2026-12-09T14:17:00.000Z",
+"start": "2026-12-09T12:45:00.000Z"
+},
+{
+"end": "2026-12-10T14:17:00.000Z",
+"start": "2026-12-10T12:45:00.000Z"
+}
+],
+"height": null,
+"id": "nav-warning-NAVAREA IV 1161/26",
+"kind": "NAVWARNING",
+"launches": [
+{
+"id": "launch-f9-chorus",
+"title": "CHORUS"
+}
+],
+"markers": [],
+"name": "NAVAREA IV 1161/26",
+"page": "https://space-notices.com/notice/nav-warning-NAVAREA%20IV%201161%2F26",
+"raw": "290445Z NOV 26\nNAVAREA IV 1161/26.\nNORTH ATLANTIC.\nFLORIDA.\n1. HAZARDOUS OPERATIONS, ROCKET LAUNCHING\n   041245Z TO 041417Z DEC, ALTERNATE\n   1245Z TO 1417Z DAILY 05 THRU 10 DEC\n   IN AREAS BOUND BY:\n   A. 29-06.00N 080-08.00W, 29-00.00N 080-00.00W,\n      28-33.00N 080-21.00W, 28-30.25N 080-32.92W,\n      28-37.50N 080-36.52W.\n   B. 32-58.00N 077-06.00W, 33-08.00N 076-27.00W,\n      32-48.00N 075-51.00W, 32-21.00N 076-03.00W,\n      31-00.00N 078-03.00W, 31-18.00N 078-21.00W.\n2. CANCEL THIS MSG 101517Z DEC 26.\n\n",
+"reason": "HAZARDOUS OPERATIONS, ROCKET LAUNCHING",
+"source": {
+"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=4&msgSqncNumber=1161&createdOn=26&category=14&output=html",
+"name": "US National Geospatial-Intelligence Agency"
+},
+"updated": "2026-11-29T04:55:14.032Z"
 },
 {
 "areas": [
