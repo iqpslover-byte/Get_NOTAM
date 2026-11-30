@@ -6272,6 +6272,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/bnm-CGD-SE%20BNM%209081-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-11T21:51:18.981Z",
 "notice": {
 "areas": [
@@ -16550,6 +16551,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-cadenaois-advisory-2861": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-13T16:54:58.442Z",
 "notice": {
 "areas": [],
@@ -17140,6 +17142,43 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-11-24T10:27:15.450Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-mda-chorus-c": {
+"lastmod": "2026-11-29T20:36:35.436Z",
+"notice": {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-04T14:17:00.000Z",
+"start": "2026-12-04T12:45:00.000Z"
+},
+{
+"end": "2026-12-05T14:17:00.000Z",
+"start": "2026-12-05T12:45:00.000Z"
+}
+],
+"height": null,
+"id": "infopage-faa-operations-advisory-spacex-mda-chorus-c",
+"kind": "INFOPAGE",
+"launches": [
+{
+"id": "launch-f9-chorus",
+"title": "CHORUS"
+}
+],
+"markers": [],
+"name": "FAA Operations Advisory",
+"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-mda-chorus-c",
+"raw": "SPACEX MDA CHORUS C, CAPE CANAVERAL SFS, FL\nPRIMARY:\t12/04/26\t1245Z-1417Z\nBACKUP:\t\t12/05/26\t1245Z-1417Z",
+"reason": "SPACEX MDA CHORUS C, CAPE CANAVERAL SFS, FL",
+"source": {
+"link": "https://www.fly.faa.gov/adv/adv_spt",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-11-29T20:36:35.436Z"
 },
 "via": "sitemap"
 },
@@ -18318,6 +18357,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-faa-operations-advisory-ula-kv-01": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-14T14:42:35.978Z",
 "notice": {
 "areas": [],
@@ -29205,6 +29245,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/lnm-58224": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-11T22:15:28.813Z",
 "notice": {
 "areas": [
@@ -29317,6 +29358,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/lnm-58225": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-11T22:45:27.999Z",
 "notice": {
 "areas": [
@@ -105482,6 +105524,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/nav-warning-HYDROPAC%203246%2F26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-08T09:01:20.807Z",
 "notice": {
 "areas": [
@@ -108440,6 +108483,7 @@
 "via": "backfill"
 },
 "https://space-notices.com/notice/nav-warning-HYDROPAC%203342%2F26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-16T18:33:25.628Z",
 "notice": {
 "areas": [
@@ -134840,6 +134884,7 @@
 "via": "backfill"
 },
 "https://space-notices.com/notice/nav-warning-NAVAREA%20IV%201078%2F26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-13T17:36:18.086Z",
 "notice": {
 "areas": [
@@ -136955,6 +137000,7 @@
 "via": "backfill"
 },
 "https://space-notices.com/notice/nav-warning-NAVAREA%20IV%201099%2F26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-14T14:32:24.091Z",
 "notice": {
 "areas": [
@@ -137351,6 +137397,7 @@
 "via": "backfill"
 },
 "https://space-notices.com/notice/nav-warning-NAVAREA%20IV%201104%2F26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-14T14:32:18.568Z",
 "notice": {
 "areas": [
@@ -235138,6 +235185,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-CZQM-H7357%2F26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-06T18:40:25.014Z",
 "notice": {
 "areas": [
@@ -235222,6 +235270,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-CZQM-H7358%2F26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-06T18:54:22.959Z",
 "notice": {
 "areas": [
@@ -235306,6 +235355,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-CZQM-H7365%2F26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-06T22:21:22.143Z",
 "notice": {
 "areas": [
@@ -235483,6 +235533,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-EGGX-J4007%2F26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-11T10:59:58.610Z",
 "notice": {
 "areas": [
@@ -235539,6 +235590,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-EGGX-J4008%2F26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-11T10:59:56.593Z",
 "notice": {
 "areas": [
@@ -235595,6 +235647,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-EGGX-J4009%2F26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-11T12:44:08.878Z",
 "notice": {
 "areas": [
@@ -235651,6 +235704,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-EGGX-J4012%2F26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-11T12:44:08.839Z",
 "notice": {
 "areas": [
@@ -235707,6 +235761,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-EGGX-J4013%2F26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-11T12:44:08.861Z",
 "notice": {
 "areas": [
@@ -258966,6 +259021,122 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/notam-NCRG-P0592%2F26": {
+"lastmod": "2026-11-29T20:58:22.445Z",
+"notice": {
+"areas": [
+[
+[
+-15.1667,
+-170.2
+],
+[
+-16.5167,
+-168.6167
+],
+[
+-17.85,
+-167.0
+],
+[
+-19.1667,
+-165.3667
+],
+[
+-20.4667,
+-163.7
+],
+[
+-21.75,
+-162.0167
+],
+[
+-23.0333,
+-160.2667
+],
+[
+-24.25,
+-158.5
+],
+[
+-25.1167,
+-157.0
+],
+[
+-26.3667,
+-157.0
+],
+[
+-24.9667,
+-159.1167
+],
+[
+-23.75,
+-160.8833
+],
+[
+-22.4667,
+-162.6333
+],
+[
+-21.1833,
+-164.3167
+],
+[
+-19.8833,
+-165.9667
+],
+[
+-18.5667,
+-167.6
+],
+[
+-17.2333,
+-169.2
+],
+[
+-15.8833,
+-170.7833
+],
+[
+-15.5333,
+-170.4833
+],
+[
+-15.1667,
+-170.2
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-02T12:55:00.000Z",
+"start": "2026-12-02T11:50:00.000Z"
+}
+],
+"height": "24500ft",
+"id": "notam-NCRG-P0592/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-kuaizhou-11-unknown-payload-e2523821",
+"title": "Unknown Payload"
+}
+],
+"markers": [],
+"name": "P0592/26",
+"page": "https://space-notices.com/notice/notam-NCRG-P0592%2F26",
+"raw": "P0592/26 NOTAMN\r\nQ) NZZO/QRDCA/IV/BO /AW/000/245/2054S16351W507\r\nA) NCRG B) 2612021150 C) 2612021255\r\nE) TEMPO DANGER AREA NZD094 (AUCKLAND OCEANIC FIR, COOK SECTOR)\r\nIS PRESCRIBED AS FLW:\r\nALL THAT AIRSPACE COINCIDENT WITH COOK SECTOR CONTAINED WITHIN \r\nTHE AREA BOUNDED BY A LINE JOINING:\r\n15 10 S 170 12 W\r\n16 31 S 168 37 W\r\n17 51 S 167 00 W\r\n19 10 S 165 22 W\r\n20 28 S 163 42 W\r\n21 45 S 162 01 W\r\n23 02 S 160 16 W\r\n24 15 S 158 30 W\r\n25 07 27 S 157 00 00 W\r\n26 22 52 S 157 00 00 W\r\n24 58 S 159 07 W\r\n23 45 S 160 53 W\r\n22 28 S 162 38 W\r\n21 11 S 164 19 W\r\n19 53 S 165 58 W\r\n18 34 S 167 36 W\r\n17 14 S 169 12 W\r\n15 53 S 170 47 W\r\n15 32 S 170 29 W\r\n15 10 S 170 12 W \r\nACTIVITY: SPACE DEBRIS RETURN\r\nUSING AGENCY: FOREIGN SPACE AGENCY\r\nPRESCRIBED PURSUANT TO CIVIL AVIATION RULE PART 71 UNDER A DELEGATED\r\nAUTHORITY ISSUED BY THE DIRECTOR OF CIVIL AVIATION\r\nF) SFC G) FL245",
+"reason": "SPACE DEBRIS RETURN",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83250471",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-11-29T20:58:22.445Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/notam-NSFA-P0555%2F26": {
 "lastmod": "2026-11-10T03:08:05.488Z",
 "notice": {
@@ -259079,6 +259250,122 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-11-10T03:08:05.488Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-NSFA-P0591%2F26": {
+"lastmod": "2026-11-29T20:40:32.491Z",
+"notice": {
+"areas": [
+[
+[
+-15.1667,
+-170.2
+],
+[
+-16.5167,
+-168.6167
+],
+[
+-17.85,
+-167.0
+],
+[
+-19.1667,
+-165.3667
+],
+[
+-20.4667,
+-163.7
+],
+[
+-21.75,
+-162.0167
+],
+[
+-23.0333,
+-160.2667
+],
+[
+-24.25,
+-158.5
+],
+[
+-25.1167,
+-157.0
+],
+[
+-26.3667,
+-157.0
+],
+[
+-24.9667,
+-159.1167
+],
+[
+-23.75,
+-160.8833
+],
+[
+-22.4667,
+-162.6333
+],
+[
+-21.1833,
+-164.3167
+],
+[
+-19.8833,
+-165.9667
+],
+[
+-18.5667,
+-167.6
+],
+[
+-17.2333,
+-169.2
+],
+[
+-15.8833,
+-170.7833
+],
+[
+-15.5333,
+-170.4833
+],
+[
+-15.1667,
+-170.2
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-02T12:55:00.000Z",
+"start": "2026-12-02T11:50:00.000Z"
+}
+],
+"height": "24500ft",
+"id": "notam-NSFA-P0591/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-kuaizhou-11-unknown-payload-e2523821",
+"title": "Unknown Payload"
+}
+],
+"markers": [],
+"name": "P0591/26",
+"page": "https://space-notices.com/notice/notam-NSFA-P0591%2F26",
+"raw": "P0591/26 NOTAMN\r\nQ) NZZO/QRDCA/IV/BO /AW/000/245/2054S16351W507\r\nA) NSFA B) 2612021150 C) 2612021255\r\nE) TEMPO DANGER AREA NZD094 (AUCKLAND OCEANIC FIR, SAMOA SECTOR)\r\nIS PRESCRIBED AS FLW:\r\nALL THAT AIRSPACE COINCIDENT WITH SAMOA SECTOR CONTAINED WITHIN THE \r\nAREA BOUNDED BY A LINE JOINING:\r\n15 10 S 170 12 W\r\n16 31 S 168 37 W\r\n17 51 S 167 00 W\r\n19 10 S 165 22 W\r\n20 28 S 163 42 W\r\n21 45 S 162 01 W\r\n23 02 S 160 16 W\r\n24 15 S 158 30 W\r\n25 07 27 S 157 00 00 W\r\n26 22 52 S 157 00 00 W\r\n24 58 S 159 07 W\r\n23 45 S 160 53 W\r\n22 28 S 162 38 W\r\n21 11 S 164 19 W\r\n19 53 S 165 58 W\r\n18 34 S 167 36 W\r\n17 14 S 169 12 W\r\n15 53 S 170 47 W\r\n15 32 S 170 29 W\r\n15 10 S 170 12 W \r\nACTIVITY: SPACE DEBRIS RETURN\r\nUSING AGENCY: FOREIGN SPACE AGENCY\r\nPRESCRIBED PURSUANT TO CIVIL AVIATION RULE PART 71 UNDER A DELEGATED\r\nAUTHORITY ISSUED BY THE DIRECTOR OF CIVIL AVIATION\r\nF) SFC G) FL245",
+"reason": "SPACE DEBRIS RETURN",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83250388",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-11-29T20:40:32.491Z"
 },
 "via": "sitemap"
 },
@@ -268713,6 +269000,122 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-11-25T02:54:33.956Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-NZZO-B5819%2F26": {
+"lastmod": "2026-11-29T20:40:22.465Z",
+"notice": {
+"areas": [
+[
+[
+-15.1667,
+-170.2
+],
+[
+-16.5167,
+-168.6167
+],
+[
+-17.85,
+-167.0
+],
+[
+-19.1667,
+-165.3667
+],
+[
+-20.4667,
+-163.7
+],
+[
+-21.75,
+-162.0167
+],
+[
+-23.0333,
+-160.2667
+],
+[
+-24.25,
+-158.5
+],
+[
+-25.1167,
+-157.0
+],
+[
+-26.3667,
+-157.0
+],
+[
+-24.9667,
+-159.1167
+],
+[
+-23.75,
+-160.8833
+],
+[
+-22.4667,
+-162.6333
+],
+[
+-21.1833,
+-164.3167
+],
+[
+-19.8833,
+-165.9667
+],
+[
+-18.5667,
+-167.6
+],
+[
+-17.2333,
+-169.2
+],
+[
+-15.8833,
+-170.7833
+],
+[
+-15.5333,
+-170.4833
+],
+[
+-15.1667,
+-170.2
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-02T12:55:00.000Z",
+"start": "2026-12-02T11:50:00.000Z"
+}
+],
+"height": "99900ft",
+"id": "notam-NZZO-B5819/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-kuaizhou-11-unknown-payload-e2523821",
+"title": "Unknown Payload"
+}
+],
+"markers": [],
+"name": "B5819/26",
+"page": "https://space-notices.com/notice/notam-NZZO-B5819%2F26",
+"raw": "B5819/26 NOTAMN\r\nQ) NZZO/QRDCA/IV/BO /W /000/999/2054S16351W507\r\nA) NZZO B) 2612021150 C) 2612021255\r\nE) TEMPO DANGER AREA NZD094 (AUCKLAND OCEANIC FIR, INC COOK AND \r\nSAMOA SECTORS) IS PRESCRIBED AS FLW:\r\nALL THAT AIRSPACE BOUNDED BY A LINE JOINING:\r\n15 10 S 170 12 W\r\n16 31 S 168 37 W\r\n17 51 S 167 00 W\r\n19 10 S 165 22 W\r\n20 28 S 163 42 W\r\n21 45 S 162 01 W\r\n23 02 S 160 16 W\r\n24 15 S 158 30 W\r\n25 07 27 S 157 00 00 W\r\n26 22 52 S 157 00 00 W\r\n24 58 S 159 07 W\r\n23 45 S 160 53 W\r\n22 28 S 162 38 W\r\n21 11 S 164 19 W\r\n19 53 S 165 58 W\r\n18 34 S 167 36 W\r\n17 14 S 169 12 W\r\n15 53 S 170 47 W\r\n15 32 S 170 29 W\r\n15 10 S 170 12 W \r\nACTIVITY: SPACE DEBRIS RETURN\r\nUSING AGENCY: FOREIGN SPACE AGENCY\r\nPRESCRIBED PURSUANT TO CIVIL AVIATION RULE PART 71 UNDER A DELEGATED \r\nAUTHORITY ISSUED BY THE DIRECTOR OF CIVIL AVIATION\r\nF) SFC G) FL999",
+"reason": "SPACE DEBRIS RETURN",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83250330",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-11-29T20:40:22.465Z"
 },
 "via": "sitemap"
 },
@@ -293226,6 +293629,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-YMMM-E4162%2F26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-06T06:58:22.447Z",
 "notice": {
 "areas": [
@@ -293503,6 +293907,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-YMMM-E4213%2F26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-13T21:08:50.318Z",
 "notice": {
 "areas": [
@@ -293907,6 +294312,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-YMMM-E4282%2F26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-13T21:08:44.193Z",
 "notice": {
 "areas": [
@@ -304601,6 +305007,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZDC-11%2F123-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-12T14:05:09.668Z",
 "notice": {
 "areas": [
@@ -304693,6 +305100,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZDC-11%2F129-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-15T15:42:56.936Z",
 "notice": {
 "areas": [
@@ -304785,6 +305193,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZDC-11%2F151-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-12T18:27:37.018Z",
 "notice": {
 "areas": [
@@ -304877,6 +305286,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZDC-11%2F176-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-15T15:42:25.207Z",
 "notice": {
 "areas": [
@@ -304969,6 +305379,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZDC-11%2F184-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-15T12:07:19.372Z",
 "notice": {
 "areas": [
@@ -316029,6 +316440,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZJX-11%2F124-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-12T14:05:20.050Z",
 "notice": {
 "areas": [
@@ -316121,6 +316533,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZJX-11%2F134-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-12T14:14:05.321Z",
 "notice": {
 "areas": [
@@ -316213,6 +316626,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZJX-11%2F155-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-12T18:41:00.846Z",
 "notice": {
 "areas": [
@@ -316305,6 +316719,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZJX-11%2F179-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-14T15:06:44.591Z",
 "notice": {
 "areas": [
@@ -316397,6 +316812,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZJX-11%2F185-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-15T12:07:15.311Z",
 "notice": {
 "areas": [
@@ -342504,6 +342920,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZMA-11%2F126-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-12T14:05:35.746Z",
 "notice": {
 "areas": [
@@ -342560,6 +342977,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZMA-11%2F130-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-12T14:08:12.419Z",
 "notice": {
 "areas": [
@@ -342652,6 +343070,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZMA-11%2F131-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-12T14:14:28.724Z",
 "notice": {
 "areas": [
@@ -342744,6 +343163,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZMA-11%2F132-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-12T14:14:21.590Z",
 "notice": {
 "areas": [
@@ -342800,6 +343220,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZMA-11%2F152-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-12T18:39:43.010Z",
 "notice": {
 "areas": [
@@ -342892,6 +343313,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZMA-11%2F158-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-12T18:48:26.678Z",
 "notice": {
 "areas": [
@@ -343372,6 +343794,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZMA-11%2F177-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-15T15:42:19.045Z",
 "notice": {
 "areas": [
@@ -343428,6 +343851,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZMA-11%2F178-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-14T15:03:39.740Z",
 "notice": {
 "areas": [
@@ -343584,6 +344008,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZMA-11%2F186-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-15T12:07:11.203Z",
 "notice": {
 "areas": [
@@ -343676,6 +344101,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZMA-11%2F189-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-15T12:20:58.139Z",
 "notice": {
 "areas": [
@@ -344938,6 +345364,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZNY-11%2F125-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-12T14:05:16.011Z",
 "notice": {
 "areas": [
@@ -345030,6 +345457,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZNY-11%2F135-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-12T14:14:00.721Z",
 "notice": {
 "areas": [
@@ -345122,6 +345550,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZNY-11%2F153-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-12T18:27:41.063Z",
 "notice": {
 "areas": [
@@ -345214,6 +345643,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZNY-11%2F175-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-14T15:03:35.641Z",
 "notice": {
 "areas": [
@@ -345306,6 +345736,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZNY-11%2F187-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-15T12:07:06.601Z",
 "notice": {
 "areas": [
@@ -354740,6 +355171,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZWY-11%2F127-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-15T15:42:49.237Z",
 "notice": {
 "areas": [
@@ -354804,6 +355236,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZWY-11%2F128-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-12T14:05:24.276Z",
 "notice": {
 "areas": [
@@ -354896,6 +355329,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZWY-11%2F133-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-15T15:42:43.854Z",
 "notice": {
 "areas": [
@@ -354960,6 +355394,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZWY-11%2F136-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-12T14:14:10.061Z",
 "notice": {
 "areas": [
@@ -355052,6 +355487,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZWY-11%2F154-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-12T18:41:04.844Z",
 "notice": {
 "areas": [
@@ -355144,6 +355580,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZWY-11%2F159-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-15T15:42:31.732Z",
 "notice": {
 "areas": [
@@ -355928,6 +356365,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZWY-11%2F180-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-14T15:15:44.025Z",
 "notice": {
 "areas": [
@@ -356020,6 +356458,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZWY-11%2F181-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-15T15:42:05.300Z",
 "notice": {
 "areas": [
@@ -356084,6 +356523,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZWY-11%2F183-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-15T15:04:47.388Z",
 "notice": {
 "areas": [
@@ -356148,6 +356588,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZWY-11%2F188-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-15T12:21:08.358Z",
 "notice": {
 "areas": [
@@ -356480,6 +356921,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZWY-11%2F195-26": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-15T16:31:34.891Z",
 "notice": {
 "areas": [
@@ -369148,6 +369590,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/tfr-ZJX-6%2F7112": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-11T15:24:50.929Z",
 "notice": {
 "areas": [
@@ -369332,6 +369775,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/tfr-ZJX-6%2F7114": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-11T15:27:50.923Z",
 "notice": {
 "areas": [
@@ -378659,6 +379103,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/tfr-ZMA-6%2F7109": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-11T15:15:50.881Z",
 "notice": {
 "areas": [
@@ -378843,6 +379288,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/tfr-ZMA-6%2F7111": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-11T15:23:18.233Z",
 "notice": {
 "areas": [
@@ -379027,6 +379473,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/tfr-ZMA-6%2F7113": {
+"gone": "2026-11-30",
 "lastmod": "2026-11-11T15:27:08.101Z",
 "notice": {
 "areas": [
