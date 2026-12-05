@@ -15329,6 +15329,140 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/bnm-CGD-SW%20BNM%209162-26": {
+"lastmod": "2026-12-03T20:44:19.369Z",
+"notice": {
+"areas": [
+[
+[
+31.65,
+-123.983333
+],
+[
+31.55,
+-123.733333
+],
+[
+31.05,
+-123.45
+],
+[
+30.816667,
+-123.5
+],
+[
+30.633333,
+-123.933333
+],
+[
+30.733333,
+-124.183333
+],
+[
+31.25,
+-124.466667
+],
+[
+31.466667,
+-124.416667
+],
+[
+31.65,
+-123.983333
+]
+],
+[
+[
+34.466667,
+-120.466667
+],
+[
+33.55,
+-121.066667
+],
+[
+31.3,
+-123.6
+],
+[
+31.55,
+-123.733333
+],
+[
+31.95,
+-123.533333
+],
+[
+32.75,
+-122.416667
+],
+[
+34.65,
+-120.816667
+],
+[
+34.766667,
+-120.633333
+],
+[
+34.466667,
+-120.466667
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-10T15:53:00.000Z",
+"start": "2026-12-10T13:50:00.000Z"
+},
+{
+"end": "2026-12-11T15:53:00.000Z",
+"start": "2026-12-11T13:50:00.000Z"
+},
+{
+"end": "2026-12-12T15:53:00.000Z",
+"start": "2026-12-12T13:50:00.000Z"
+},
+{
+"end": "2026-12-13T15:53:00.000Z",
+"start": "2026-12-13T13:50:00.000Z"
+},
+{
+"end": "2026-12-14T15:53:00.000Z",
+"start": "2026-12-14T13:50:00.000Z"
+},
+{
+"end": "2026-12-15T15:53:00.000Z",
+"start": "2026-12-15T13:50:00.000Z"
+},
+{
+"end": "2026-12-16T15:54:00.000Z",
+"start": "2026-12-16T13:51:00.000Z"
+}
+],
+"height": null,
+"id": "bnm-CGD-SW BNM 9162-26",
+"kind": "BNM",
+"launches": [
+{
+"id": "launch-f9-nrol-53",
+"title": "NROL-53"
+}
+],
+"markers": [],
+"name": "CGD-SW BNM 9162-26",
+"page": "https://space-notices.com/notice/bnm-CGD-SW%20BNM%209162-26",
+"raw": "Launch Hazard Area\nMission: SpaceX NROL-53\nMessage Id: CGD-SW BNM 9162-26\n\n\n10/1350 DEC 26 to 10/1553 DEC 26. \n11/1350 DEC 26 to 11/1553 DEC 26. \n12/1350 DEC 26 to 12/1553 DEC 26. \n13/1350 DEC 26 to 13/1553 DEC 26. \n14/1350 DEC 26 to 14/1553 DEC 26. \n15/1350 DEC 26 to 15/1553 DEC 26. \n16/1351 DEC 26 to 16/1554 DEC 26. \n(All times in Zulu unless otherwise noted.)\n\n\n",
+"reason": "Launch Hazard Area - SpaceX NROL-53",
+"source": {
+"link": "https://www.navcen.uscg.gov/chart",
+"name": "US Coast Guard"
+},
+"updated": "2026-12-03T20:44:19.369Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/infopage-blueorigin-ng-2": {
 "lastmod": "2026-04-23T14:04:24.726Z",
 "notice": {
@@ -266915,6 +267049,86 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-04T19:18:22.552Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-NTTT-A1580%2F26": {
+"lastmod": "2026-12-05T17:56:22.560Z",
+"notice": {
+"areas": [
+[
+[
+-30.0,
+-135.85
+],
+[
+-27.8,
+-136.2167
+],
+[
+-27.3167,
+-133.1667
+],
+[
+-30.0,
+-132.5833
+],
+[
+-30.0,
+-135.85
+],
+[
+-30.0,
+-135.85
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-13T06:43:00.000Z",
+"start": "2026-12-13T02:05:00.000Z"
+},
+{
+"end": "2026-12-14T06:34:00.000Z",
+"start": "2026-12-14T01:56:00.000Z"
+},
+{
+"end": "2026-12-15T06:25:00.000Z",
+"start": "2026-12-15T01:47:00.000Z"
+},
+{
+"end": "2026-12-16T06:16:00.000Z",
+"start": "2026-12-16T01:38:00.000Z"
+},
+{
+"end": "2026-12-18T05:58:00.000Z",
+"start": "2026-12-18T01:20:00.000Z"
+},
+{
+"end": "2026-12-19T05:49:00.000Z",
+"start": "2026-12-19T01:11:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-NTTT-A1580/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-ussf-xxx-th-4",
+"title": "USSF-xxx (\"TH-4\")"
+}
+],
+"markers": [],
+"name": "A1580/26",
+"page": "https://space-notices.com/notice/notam-NTTT-A1580%2F26",
+"raw": "A1580/26 NOTAMN\r\nQ) NTTT/QRDCA/IV/BO/W/000/999/2901S13444W132\r\nA) NTTT\r\nB) 2612130205 C) 2612190549\r\nD) 13 0205-0643, 14 0156-0634, 15 0147-0625, 16 0138-0616, 17\r\n 0129-0607, 18 0120-0558, 19 0111-0549\r\nE) TEMPORARY DANGER AREA DUE TO SPACE DEBRIS RETURN OF SPACEX TH-4\r\n IN TAHITI FIR WITHIN AN AREA BOUNDED BY FOLLOWING POINTS: \r\n3000S 13551W, 2748S 13613W, 2719S 13310W, 3000S 13235W, 3000S\r\n 13551W \r\nTHIS ACTIVITY ALSO IMPACTS THE FOLLOWING FIR : NZZO, SCIZ \r\n\r\nTHE FRENCH VERSION OF THIS NOTAM IS C3016/26.\r\nF) SFC G) UNL",
+"reason": "TEMPORARY DANGER AREA DUE TO SPACE DEBRIS RETURN OF SPACEX TH-4",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83331006",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-05T17:56:22.560Z"
 },
 "via": "sitemap"
 },
