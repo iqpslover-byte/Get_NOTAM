@@ -13210,6 +13210,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/bnm-CGD-SW%20BNM%209148-26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-11T01:02:44.760Z",
 "notice": {
 "areas": [
@@ -18825,6 +18826,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-ussf-317": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-13T16:44:37.442Z",
 "notice": {
 "areas": [],
@@ -18862,6 +18864,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-ussf-317--r6": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-17T16:36:36.301Z",
 "notice": {
 "areas": [],
@@ -18899,6 +18902,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-ussf-317r6": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-20T10:34:36.030Z",
 "notice": {
 "areas": [],
@@ -29470,6 +29474,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/lnm-58217": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-16T20:20:37.717Z",
 "notice": {
 "areas": [
@@ -107267,6 +107272,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/nav-warning-HYDROPAC%203245%2F26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-13T00:36:35.274Z",
 "notice": {
 "areas": [
@@ -109452,6 +109458,7 @@
 "via": "backfill"
 },
 "https://space-notices.com/notice/nav-warning-HYDROPAC%203308%2F26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-13T00:36:26.615Z",
 "notice": {
 "areas": [
@@ -115284,6 +115291,94 @@
 "updated": ""
 },
 "via": "backfill"
+},
+"https://space-notices.com/notice/nav-warning-HYDROPAC%203613%2F26": {
+"lastmod": "2026-12-05T03:20:58.708Z",
+"notice": {
+"areas": [
+[
+[
+-55.6,
+83.5833
+],
+[
+-53.9,
+112.0
+],
+[
+-46.4667,
+134.9667
+],
+[
+-49.0333,
+136.1667
+],
+[
+-56.35,
+113.5667
+],
+[
+-58.1667,
+85.05
+],
+[
+-55.6,
+83.5833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-10T17:53:00.000Z",
+"start": "2026-12-10T16:00:00.000Z"
+},
+{
+"end": "2026-12-11T17:53:00.000Z",
+"start": "2026-12-11T16:00:00.000Z"
+},
+{
+"end": "2026-12-12T17:53:00.000Z",
+"start": "2026-12-12T16:00:00.000Z"
+},
+{
+"end": "2026-12-13T17:53:00.000Z",
+"start": "2026-12-13T16:00:00.000Z"
+},
+{
+"end": "2026-12-14T17:53:00.000Z",
+"start": "2026-12-14T16:00:00.000Z"
+},
+{
+"end": "2026-12-15T17:53:00.000Z",
+"start": "2026-12-15T16:00:00.000Z"
+},
+{
+"end": "2026-12-16T17:54:00.000Z",
+"start": "2026-12-16T16:01:00.000Z"
+}
+],
+"height": null,
+"id": "nav-warning-HYDROPAC 3613/26",
+"kind": "NAVWARNING",
+"launches": [
+{
+"id": "launch-f9-nrol-53",
+"title": "NROL-53"
+}
+],
+"markers": [],
+"name": "HYDROPAC 3613/26",
+"page": "https://space-notices.com/notice/nav-warning-HYDROPAC%203613%2F26",
+"raw": "040222Z DEC 26\nHYDROPAC 3613/26\nEASTERN INDIAN OCEAN.\n1. HAZARDOUS OPERATIONS, SPACE DEBRIS\n   1600Z TO 1753Z DAILY 10 THRU 15 DEC AND\n   161601Z TO 161754Z DEC IN AREA BOUND BY\n   55-36.00S 083-35.00E, 53-54.00S 112-00.00E,\n   46-28.00S 134-58.00E, 49-02.00S 136-10.00E,\n   56-21.00S 113-34.00E, 58-10.00S 085-03.00E.\n2. CANCEL THIS MSG 161854Z DEC 26.\n\n",
+"reason": "HAZARDOUS OPERATIONS, SPACE DEBRIS",
+"source": {
+"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=P&msgSqncNumber=3613&createdOn=26&category=14&output=html",
+"name": "US National Geospatial-Intelligence Agency"
+},
+"updated": "2026-12-05T03:20:58.708Z"
+},
+"via": "sitemap"
 },
 "https://space-notices.com/notice/nav-warning-HYDROPAC%203620%2F23": {
 "lastmod": "2026-04-23T14:04:24.726Z",
@@ -234911,6 +235006,7 @@
 "via": "backfill"
 },
 "https://space-notices.com/notice/nav-warning-NAVAREA%20XII%20785%2F26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-09T16:22:14.336Z",
 "notice": {
 "areas": [
@@ -254054,6 +254150,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-MMFR-B4162%2F26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-13T20:43:40.849Z",
 "notice": {
 "areas": [
@@ -254690,6 +254787,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-MMFR-B4383%2F26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-13T20:43:35.307Z",
 "notice": {
 "areas": [
@@ -264778,6 +264876,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NTTT-A1440%2F26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-13T17:59:21.796Z",
 "notice": {
 "areas": [
@@ -265257,6 +265356,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NTTT-A1456%2F26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-13T18:37:23.288Z",
 "notice": {
 "areas": [
@@ -265413,6 +265513,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NTTT-A1461%2F26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-13T18:37:06.453Z",
 "notice": {
 "areas": [
@@ -265737,6 +265838,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NTTT-A1488%2F26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-17T13:30:26.953Z",
 "notice": {
 "areas": [
@@ -282981,6 +283083,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-SCIZ-W3841%2F26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-06T18:18:21.948Z",
 "notice": {
 "areas": [
@@ -283533,6 +283636,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-SCIZ-W3981%2F26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-14T15:24:38.987Z",
 "notice": {
 "areas": [
@@ -283705,6 +283809,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-SCIZ-W4011%2F26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-17T14:28:34.971Z",
 "notice": {
 "areas": [
@@ -329552,6 +329657,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F093-26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-10T15:47:00.786Z",
 "notice": {
 "areas": [
@@ -329608,6 +329714,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F094-26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-10T15:51:30.812Z",
 "notice": {
 "areas": [
@@ -329826,6 +329933,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F115-26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-12T10:55:01.061Z",
 "notice": {
 "areas": [
@@ -329882,6 +329990,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F116-26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-12T13:56:37.337Z",
 "notice": {
 "areas": [
@@ -330042,6 +330151,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F149-26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-12T18:18:40.146Z",
 "notice": {
 "areas": [
@@ -330122,6 +330232,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F150-26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-12T18:18:31.031Z",
 "notice": {
 "areas": [
@@ -330258,6 +330369,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F191-26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-15T12:25:02.697Z",
 "notice": {
 "areas": [
@@ -330314,6 +330426,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F192-26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-15T23:34:26.430Z",
 "notice": {
 "areas": [
@@ -330508,6 +330621,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F210-26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-16T12:04:17.720Z",
 "notice": {
 "areas": [
@@ -330564,6 +330678,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F212-26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-16T12:04:26.668Z",
 "notice": {
 "areas": [
@@ -330758,6 +330873,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F238-26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-17T12:02:25.188Z",
 "notice": {
 "areas": [
@@ -330838,6 +330954,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F239-26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-17T12:02:17.656Z",
 "notice": {
 "areas": [
@@ -330894,6 +331011,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F245-26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-17T15:38:28.742Z",
 "notice": {
 "areas": [
@@ -330974,6 +331092,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F247-26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-17T15:38:17.777Z",
 "notice": {
 "areas": [
@@ -331102,6 +331221,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F281-26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-18T17:51:17.688Z",
 "notice": {
 "areas": [
@@ -331158,6 +331278,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F282-26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-18T17:51:26.209Z",
 "notice": {
 "areas": [
@@ -331330,6 +331451,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F294-26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-19T12:09:18.446Z",
 "notice": {
 "areas": [
@@ -331386,6 +331508,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F295-26": {
+"gone": "2026-12-05",
 "lastmod": "2026-11-19T12:09:26.633Z",
 "notice": {
 "areas": [
@@ -366645,10 +366768,10 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/starbase-road-delay-e0b0de6c-81c1-4ef4-a7c2-fee7aa27790c": {
-"lastmod": "2026-12-04T20:22:31.257Z",
+"lastmod": "2026-12-05T00:51:30.284Z",
 "notice": {
 "areas": [],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-12-05T11:00:00.000Z",
@@ -366673,7 +366796,7 @@
 "link": "https://www.starbase.texas.gov/beach-road-access",
 "name": "City of Starbase"
 },
-"updated": "2026-12-04T20:22:31.257Z"
+"updated": "2026-12-05T00:51:30.284Z"
 },
 "via": "sitemap"
 },
