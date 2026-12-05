@@ -1,219 +1,7 @@
 {
-"count": 529,
-"generated_utc": "2026-12-05T08:30:14Z",
+"count": 530,
+"generated_utc": "2026-12-05T17:31:36Z",
 "notices": [
-{
-"areas": [
-[
-[
-39.0,
-109.85
-],
-[
-38.8333,
-109.8
-],
-[
-38.8,
-109.4333
-],
-[
-38.9667,
-109.45
-],
-[
-39.1,
-109.55
-],
-[
-39.0,
-109.85
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-11-05T08:52:00.000Z",
-"start": "2026-11-05T08:30:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-ZBPE-A5721/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "collection-chinese-unknown",
-"title": "Chinese Notices"
-}
-],
-"markers": [],
-"name": "A5721/26",
-"page": "https://space-notices.com/notice/notam-ZBPE-A5721%2F26",
-"raw": "A5721/26 NOTAMN\r\nQ)ZXXX/QRDCA/IV/BO/W/000/999/3854N10938E013\r\nA)ZBPE ZLHW B)2611050830 C)2611050852 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED \r\nBY:N390000E1095100-N385000E1094800-N384800E1092600-N385800E1092700-\r\n N390600E1093300,VERTICAL LIMITS:SFC-UNL.CIVIL ACFT ARE FORBIDDEN \r\nTO FLY INTO THE AREA.\r\nF)SFC G)UNL",
-"reason": "A TEMPORARY DANGER AREA ESTABLISHED",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=82974191",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-11-04T04:47:31.279Z"
-},
-{
-"areas": [
-[
-[
-39.3333,
-108.25
-],
-[
-39.1833,
-109.0
-],
-[
-38.9667,
-108.9333
-],
-[
-39.1,
-108.1833
-],
-[
-39.3333,
-108.25
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-11-05T08:53:00.000Z",
-"start": "2026-11-05T08:31:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-ZBPE-A5723/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "collection-chinese-unknown",
-"title": "Chinese Notices"
-}
-],
-"markers": [],
-"name": "A5723/26",
-"page": "https://space-notices.com/notice/notam-ZBPE-A5723%2F26",
-"raw": "A5723/26 NOTAMN\r\nQ)ZXXX/QRDCA/IV/BO/W/000/999/3909N10835E019\r\nA)ZBPE ZLHW B)2611050831 C)2611050853 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED \r\nBY:N392000E1081500-N391100E1090000-N385800E1085600-N390600E1081100,\r\nVERTICAL LIMITS:SFC-UNL.CIVIL ACFT ARE FORBIDDEN TO FLY INTO THE \r\nAREA.\r\nF)SFC G)UNL",
-"reason": "A TEMPORARY DANGER AREA",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=82974206",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-11-04T04:47:18.677Z"
-},
-{
-"areas": [
-[
-[
-40.3167,
-102.25
-],
-[
-40.0833,
-103.8833
-],
-[
-39.7667,
-103.8
-],
-[
-40.0,
-102.1667
-],
-[
-40.3167,
-102.25
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-11-05T08:55:00.000Z",
-"start": "2026-11-05T08:32:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-ZLHW-A5725/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "collection-chinese-unknown",
-"title": "Chinese Notices"
-}
-],
-"markers": [],
-"name": "A5725/26",
-"page": "https://space-notices.com/notice/notam-ZLHW-A5725%2F26",
-"raw": "A5725/26 NOTAMN\r\nQ)ZLHW/QRDCA/IV/BO/W/000/999/4002N10301E040\r\nA)ZLHW B)2611050832 C)2611050855 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED \r\nBY:N401900E1021500-N400500E1035300-N394600E1034800-N400000E1021000,\r\nVERTICAL LIMITS:SFC-UNL.CIVIL ACFT ARE FORBIDDEN TO FLY INTO THE \r\nAREA.\r\nF)SFC G)UNL",
-"reason": "A TEMPORARY DANGER AREA",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=82974215",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-11-04T04:47:15.972Z"
-},
-{
-"areas": [
-[
-[
-40.9,
-96.8
-],
-[
-40.7333,
-98.45
-],
-[
-40.4167,
-98.4
-],
-[
-40.5833,
-96.75
-],
-[
-40.9,
-96.8
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-11-05T08:56:00.000Z",
-"start": "2026-11-05T08:33:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-ZLHW-A5727/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "collection-chinese-unknown",
-"title": "Chinese Notices"
-}
-],
-"markers": [],
-"name": "A5727/26",
-"page": "https://space-notices.com/notice/notam-ZLHW-A5727%2F26",
-"raw": "A5727/26 NOTAMN\r\nQ)ZLHW/QRDCA/IV/BO/W/000/999/4039N09736E039\r\nA)ZLHW B)2611050833 C)2611050856 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED \r\nBY:N405400E0964800-N404400E0982700-N402500E0982400-N403500E0964500,\r\nVERTICAL LIMITS:SFC-UNL.CIVIL ACFT ARE FORBIDDEN TO FLY INTO THE \r\nAREA.\r\nF)SFC G)UNL",
-"reason": "A TEMPORARY DANGER AREA",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=82974247",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-11-04T04:47:12.102Z"
-},
 {
 "areas": [
 [
@@ -32205,6 +31993,318 @@
 "areas": [
 [
 [
+34.55,
+-120.7167
+],
+[
+34.6667,
+-120.6333
+],
+[
+34.65,
+-120.5
+],
+[
+34.6167,
+-120.4667
+],
+[
+34.55,
+-120.4333
+],
+[
+34.2,
+-120.45
+],
+[
+33.8833,
+-120.5
+],
+[
+31.6667,
+-120.4667
+],
+[
+31.1333,
+-120.3167
+],
+[
+31.0333,
+-120.3
+],
+[
+30.75,
+-120.8333
+],
+[
+30.9833,
+-120.8
+],
+[
+32.55,
+-120.6833
+],
+[
+34.1667,
+-120.65
+],
+[
+34.55,
+-120.7167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-07T16:25:00.000Z",
+"start": "2026-12-07T15:40:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZAK-12/080-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-oneweb-21",
+"title": "OneWeb 21"
+}
+],
+"markers": [],
+"name": "12/080",
+"page": "https://space-notices.com/notice/notam-ZAK-12%2F080-26",
+"raw": "!CARF 12/080 ZAK AIRSPACE DCC ONEWEB 5 26-78 STNR ALT RESERVATION AREA A WI AN AREA DEFINED AS 343300N1204300W TO 344000N1203800W TO 343900N1203000W TO 343700N1202800W TO 343300N1202600W TO 341200N1202700W TO 335300N1203000W TO 314000N1202800W TO 310800N1201900W TO 310200N1201800W TO 304500N1205000W TO 305900N1204800W TO 323300N1204100W TO 341000N1203900W TO POINT OF ORIGIN SFC-UNL 2612071540-2612071625",
+"reason": "ONEWEB 5 26-78",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83327288",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-05T11:24:33.522Z"
+},
+{
+"areas": [
+[
+[
+34.55,
+-120.7167
+],
+[
+34.6667,
+-120.6333
+],
+[
+34.65,
+-120.5
+],
+[
+34.6167,
+-120.4667
+],
+[
+34.55,
+-120.4333
+],
+[
+34.2,
+-120.45
+],
+[
+33.8833,
+-120.5
+],
+[
+31.6667,
+-120.4667
+],
+[
+31.1333,
+-120.3167
+],
+[
+31.0333,
+-120.3
+],
+[
+30.75,
+-120.8333
+],
+[
+30.9833,
+-120.8
+],
+[
+32.55,
+-120.6833
+],
+[
+34.1667,
+-120.65
+],
+[
+34.55,
+-120.7167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-07T16:25:00.000Z",
+"start": "2026-12-07T15:40:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/085-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-oneweb-21",
+"title": "OneWeb 21"
+}
+],
+"markers": [],
+"name": "12/085",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F085-26",
+"raw": "!CARF 12/085 ZLA AIRSPACE DCC ONEWEB 5 26-78 STNR ALT RESERVATION AREA A WI AN AREA DEFINED AS 343300N1204300W TO 344000N1203800W TO 343900N1203000W TO 343700N1202800W TO 343300N1202600W TO 341200N1202700W TO 335300N1203000W TO 314000N1202800W TO 310800N1201900W TO 310200N1201800W TO 304500N1205000W TO 305900N1204800W TO 323300N1204100W TO 341000N1203900W TO POINT OF ORIGIN SFC-UNL 2612071540-2612071625",
+"reason": "ONEWEB 5 26-78",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83327374",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-05T11:24:38.218Z"
+},
+{
+"areas": [
+[
+[
+30.75,
+-120.8333
+],
+[
+30.0,
+-120.0
+],
+[
+29.5167,
+-120.0
+],
+[
+29.3833,
+-120.3167
+],
+[
+29.5,
+-120.5833
+],
+[
+30.0,
+-120.8667
+],
+[
+30.2333,
+-120.8333
+],
+[
+30.75,
+-120.8333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-07T16:43:00.000Z",
+"start": "2026-12-07T15:40:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZAK-12/078-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-oneweb-21",
+"title": "OneWeb 21"
+}
+],
+"markers": [],
+"name": "12/078",
+"page": "https://space-notices.com/notice/notam-ZAK-12%2F078-26",
+"raw": "!CARF 12/078 ZAK AIRSPACE DCC ONEWEB 5 26-78 STNR ALT RESERVATION AREA B WI AN AREA DEFINED AS 304500N1205000W TO 300000N1200000W TO 293100N1200000W TO 292300N1201900W TO 293000N1203500W TO 300000N1205200W TO 301400N1205000W TO POINT OF ORIGIN SFC-UNL 2612071540-2612071643",
+"reason": "ONEWEB 5 26-78",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83327290",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-05T11:24:26.266Z"
+},
+{
+"areas": [
+[
+[
+30.75,
+-120.8333
+],
+[
+30.0,
+-120.0
+],
+[
+29.5167,
+-120.0
+],
+[
+29.3833,
+-120.3167
+],
+[
+29.5,
+-120.5833
+],
+[
+30.0,
+-120.8667
+],
+[
+30.2333,
+-120.8333
+],
+[
+30.75,
+-120.8333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-07T16:43:00.000Z",
+"start": "2026-12-07T15:40:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/079-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-oneweb-21",
+"title": "OneWeb 21"
+}
+],
+"markers": [],
+"name": "12/079",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F079-26",
+"raw": "!CARF 12/079 ZLA AIRSPACE DCC ONEWEB 5 26-78 STNR ALT RESERVATION AREA B WI AN AREA DEFINED AS 304500N1205000W TO 300000N1200000W TO 293100N1200000W TO 292300N1201900W TO 293000N1203500W TO 300000N1205200W TO 301400N1205000W TO POINT OF ORIGIN SFC-UNL 2612071540-2612071643",
+"reason": "ONEWEB 5 26-78",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83327289",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-05T11:24:17.801Z"
+},
+{
+"areas": [
+[
+[
 -30.0,
 -121.8833
 ],
@@ -35648,6 +35748,82 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-11-30T17:31:45.228Z"
+},
+{
+"areas": [
+[
+[
+-37.7,
+22.3
+],
+[
+-37.6333,
+25.5667
+],
+[
+-47.8,
+25.2333
+],
+[
+-59.9,
+24.75
+],
+[
+-59.9,
+19.9667
+],
+[
+-47.6667,
+21.35
+],
+[
+-37.7,
+22.3
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-07T18:48:00.000Z",
+"start": "2026-12-07T17:56:00.000Z"
+},
+{
+"end": "2026-12-08T18:44:00.000Z",
+"start": "2026-12-08T17:51:00.000Z"
+},
+{
+"end": "2026-12-09T18:39:00.000Z",
+"start": "2026-12-09T17:47:00.000Z"
+},
+{
+"end": "2026-12-10T18:34:00.000Z",
+"start": "2026-12-10T17:42:00.000Z"
+},
+{
+"end": "2026-12-12T18:25:00.000Z",
+"start": "2026-12-12T17:33:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-FAJO-A4840/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-oneweb-21",
+"title": "OneWeb 21"
+}
+],
+"markers": [],
+"name": "A4840/26",
+"page": "https://space-notices.com/notice/notam-FAJO-A4840%2F26",
+"raw": "A4840/26 NOTAMN \r\nQ)FAJO/QWMLW/IV/BO/W/000/999/4840S02316E689\r\nA)FAJO B)2612071756 C)2612121825\r\nD)07 1756-1848, 08 1751-1844, 09 1747-1839, 10 1742-1834, 11\r\n1737-1830, 12 1733-1825\r\nE)AREA BOUNDED BY (3742S 02218E, 3738S 02534E, 4748S 02514E, 5954S\r\n02445E, 5954S 01958E, 4740S 02121E): SPACEX ONEWEB 5 ROCKET STAGE 2 \r\nRE-ENTRY TAKING PLACE. APPLICABLE AIRSPACE DOWNGRADED TO CLASS G.\r\nF)SFC G)UNL",
+"reason": "SPACEX ONEWEB 5 ROCKET STAGE 2 RE-ENTRY TAKING PLACE",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83326265",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-05T08:34:22.527Z"
 },
 {
 "areas": [
@@ -41265,5 +41441,5 @@
 "pending": 13,
 "source": "space-notices.com",
 "source_url": "https://space-notices.com",
-"total_known": 3923
+"total_known": 3928
 }
