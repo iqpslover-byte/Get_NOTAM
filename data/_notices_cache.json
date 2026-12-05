@@ -17907,18 +17907,18 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-nrol-132": {
-"lastmod": "2026-12-02T15:06:41.165Z",
+"lastmod": "2026-12-04T20:44:40.726Z",
 "notice": {
 "areas": [],
 "cancelled": false,
 "dates": [
 {
-"end": "2026-12-04T23:45:00.000Z",
-"start": "2026-12-04T20:02:00.000Z"
-},
-{
 "end": "2026-12-05T23:31:00.000Z",
 "start": "2026-12-05T19:48:00.000Z"
+},
+{
+"end": "2026-12-06T23:17:00.000Z",
+"start": "2026-12-06T19:34:00.000Z"
 }
 ],
 "height": null,
@@ -17933,13 +17933,13 @@
 "markers": [],
 "name": "FAA Operations Advisory",
 "page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-nrol-132",
-"raw": "SPACEX NROL-132, VANDENBERG SFB, CA\nPRIMARY:\t12/04/26\t2002Z-2345Z\nBACKUP:\t\t12/05/26\t1948Z-2331Z",
+"raw": "SPACEX NROL-132, VANDENBERG SFB, CA\nPRIMARY:\t12/05/26\t1948Z-2331Z\nBACKUP:\t\t12/06/26\t1934Z-2317Z",
 "reason": "SPACEX NROL-132, VANDENBERG SFB, CA",
 "source": {
 "link": "https://www.fly.faa.gov/adv/adv_spt",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-02T15:06:41.165Z"
+"updated": "2026-12-04T20:44:40.726Z"
 },
 "via": "sitemap"
 },
@@ -17977,6 +17977,43 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-11-21T14:42:39.314Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-nrol-53": {
+"lastmod": "2026-12-04T20:44:45.165Z",
+"notice": {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-10T15:53:00.000Z",
+"start": "2026-12-10T13:50:00.000Z"
+},
+{
+"end": "2026-12-11T15:53:00.000Z",
+"start": "2026-12-11T13:50:00.000Z"
+}
+],
+"height": null,
+"id": "infopage-faa-operations-advisory-spacex-nrol-53",
+"kind": "INFOPAGE",
+"launches": [
+{
+"id": "launch-f9-nrol-53",
+"title": "NROL-53"
+}
+],
+"markers": [],
+"name": "FAA Operations Advisory",
+"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-nrol-53",
+"raw": "SPACEX NROL-53, MOJAVE AIR AND SPACEPORT, CA\nPRIMARY:\t12/10/26\t1350Z-1553Z\nBACKUP:\t\t12/11/26\t1350Z-1553Z",
+"reason": "SPACEX NROL-53, MOJAVE AIR AND SPACEPORT, CA",
+"source": {
+"link": "https://www.fly.faa.gov/adv/adv_spt",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-04T20:44:45.165Z"
 },
 "via": "sitemap"
 },
@@ -18019,18 +18056,18 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-oneweb-5": {
-"lastmod": "2026-11-30T20:40:44.267Z",
+"lastmod": "2026-12-04T20:44:41.681Z",
 "notice": {
 "areas": [],
 "cancelled": false,
 "dates": [
 {
-"end": "2026-12-06T16:48:00.000Z",
-"start": "2026-12-06T15:44:00.000Z"
-},
-{
 "end": "2026-12-07T16:43:00.000Z",
 "start": "2026-12-07T15:40:00.000Z"
+},
+{
+"end": "2026-12-09T16:34:00.000Z",
+"start": "2026-12-09T15:31:00.000Z"
 }
 ],
 "height": null,
@@ -18045,13 +18082,13 @@
 "markers": [],
 "name": "FAA Operations Advisory",
 "page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-oneweb-5",
-"raw": "SPACEX ONEWEB 5, VANDENBERG SFB, CA\nPRIMARY:\t12/06/26\t1544Z-1648Z\nBACKUP:\t\t12/07/26\t1540Z-1643Z",
+"raw": "SPACEX ONEWEB 5, VANDENBERG SFB, CA\nPRIMARY:\t12/07/26\t1540Z-1643Z\nBACKUP:\t\t12/09/26\t1531Z-1634Z",
 "reason": "SPACEX ONEWEB 5, VANDENBERG SFB, CA",
 "source": {
 "link": "https://www.fly.faa.gov/adv/adv_spt",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-11-30T20:40:44.267Z"
+"updated": "2026-12-04T20:44:41.681Z"
 },
 "via": "sitemap"
 },
@@ -18971,15 +19008,11 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-faa-operations-advisory-stratolaunch-ingrid": {
-"lastmod": "2026-12-02T20:34:42.724Z",
+"lastmod": "2026-12-04T20:44:45.018Z",
 "notice": {
 "areas": [],
 "cancelled": false,
 "dates": [
-{
-"end": "2026-12-07T17:30:00.000Z",
-"start": "2026-12-07T14:00:00.000Z"
-},
 {
 "end": "2026-12-08T17:45:00.000Z",
 "start": "2026-12-08T14:00:00.000Z"
@@ -18997,13 +19030,13 @@
 "markers": [],
 "name": "FAA Operations Advisory",
 "page": "https://space-notices.com/notice/infopage-faa-operations-advisory-stratolaunch-ingrid",
-"raw": "STRATOLAUNCH INGRID, MOJAVE AIR AND SPACEPORT, CA\nPRIMARY:\t12/07/26\t1400Z-1730Z\nBACKUP:\t\t12/08/26\t1400Z-1745Z",
+"raw": "STRATOLAUNCH INGRID, MOJAVE AIR AND SPACEPORT, CA\nPRIMARY:\t12/08/26\t1400Z-1745Z",
 "reason": "STRATOLAUNCH INGRID, MOJAVE SPACEPORT, CA",
 "source": {
 "link": "https://www.fly.faa.gov/adv/adv_spt",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-02T20:34:42.724Z"
+"updated": "2026-12-04T20:44:45.018Z"
 },
 "via": "sitemap"
 },
@@ -245891,6 +245924,118 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/notam-MMFO-B5399%2F26": {
+"lastmod": "2026-12-04T19:20:22.243Z",
+"notice": {
+"areas": [
+[
+[
+29.85,
+-119.8167
+],
+[
+29.35,
+-119.2
+],
+[
+29.2333,
+-119.1833
+],
+[
+28.9167,
+-118.7667
+],
+[
+28.65,
+-118.7167
+],
+[
+28.3,
+-119.0667
+],
+[
+28.3,
+-119.2
+],
+[
+27.6667,
+-119.25
+],
+[
+27.6667,
+-119.2833
+],
+[
+28.3,
+-119.3833
+],
+[
+28.6833,
+-119.8833
+],
+[
+28.95,
+-119.9167
+],
+[
+29.0833,
+-119.7833
+],
+[
+29.85,
+-119.8167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-13T05:03:00.000Z",
+"start": "2026-12-13T00:20:00.000Z"
+},
+{
+"end": "2026-12-14T04:54:00.000Z",
+"start": "2026-12-14T00:11:00.000Z"
+},
+{
+"end": "2026-12-15T04:45:00.000Z",
+"start": "2026-12-15T00:02:00.000Z"
+},
+{
+"end": "2026-12-16T04:36:00.000Z",
+"start": "2026-12-15T23:53:00.000Z"
+},
+{
+"end": "2026-12-17T04:27:00.000Z",
+"start": "2026-12-16T23:44:00.000Z"
+},
+{
+"end": "2026-12-19T04:09:00.000Z",
+"start": "2026-12-18T23:26:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-MMFO-B5399/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-ussf-xxx-th-4",
+"title": "USSF-xxx (\"TH-4\")"
+}
+],
+"markers": [],
+"name": "B5399/26",
+"page": "https://space-notices.com/notice/notam-MMFO-B5399%2F26",
+"raw": "B5399/26 NOTAMN\r\r\nQ) MMFR/QRDCA/IV/BO/W/000/999/\r\r\nA) MMFO\r\r\nB) 2612130020\r\r\nC) 2612190409\r\r\nD) 13 0020-0503, 14 0011-0454, 15 0002-0445 2353-0436, 16 2344-0427, 17\r\r\n   2335-0418, 18 2326-0409\r\r\nE) DANGEROUS AREA FOR REENTRY OF ROCKET SPACEX TH-4 STAGE 1\r\r\n   LATERAL LIMIT AREA FORMED BY THE UNION OF THE FLW POINTS\r\r\n   2951N11949W - 2921N11912W - 2914N11911W - 2855N11846W - 2839N11843W -\r\r\n   2818N11904W - 2818N11912W - 2740N11915W - 2740N11917W - 2818N11923W -\r\r\n   2841N11953W - 2857N11955W - 2905N11947W - 2951N11949W\r\r\n   FIR MAZATLAN OCEANICA (MMFO)\r\r\nF) SFC\r\r\nG) UNL",
+"reason": "DANGEROUS AREA FOR REENTRY OF ROCKET SPACEX TH-4 STAGE 1",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83320133",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-04T19:20:22.243Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/notam-MMFR-A3041%2F23": {
 "lastmod": "2026-04-23T14:04:24.726Z",
 "notice": {
@@ -255337,6 +255482,86 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-11-27T01:04:21.661Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-MMFR-B5396%2F26": {
+"lastmod": "2026-12-04T19:16:22.378Z",
+"notice": {
+"areas": [
+[
+[
+29.85,
+-119.8167
+],
+[
+30.75,
+-119.7833
+],
+[
+30.75,
+-119.75
+],
+[
+29.5833,
+-119.2667
+],
+[
+29.35,
+-119.2
+],
+[
+29.85,
+-119.8167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-13T04:44:00.000Z",
+"start": "2026-12-13T00:20:00.000Z"
+},
+{
+"end": "2026-12-14T04:35:00.000Z",
+"start": "2026-12-14T00:11:00.000Z"
+},
+{
+"end": "2026-12-15T04:26:00.000Z",
+"start": "2026-12-15T00:02:00.000Z"
+},
+{
+"end": "2026-12-16T04:17:00.000Z",
+"start": "2026-12-15T23:53:00.000Z"
+},
+{
+"end": "2026-12-17T04:08:00.000Z",
+"start": "2026-12-16T23:44:00.000Z"
+},
+{
+"end": "2026-12-19T03:50:00.000Z",
+"start": "2026-12-18T23:26:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-MMFR-B5396/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-ussf-xxx-th-4",
+"title": "USSF-xxx (\"TH-4\")"
+}
+],
+"markers": [],
+"name": "B5396/26",
+"page": "https://space-notices.com/notice/notam-MMFR-B5396%2F26",
+"raw": "B5396/26 NOTAMN\r\r\nQ) MMFR/QRDCA/IV/BO/W/000/999/\r\r\nA) MMFR\r\r\nB) 2612130020\r\r\nC) 2612190350\r\r\nD) 13 0020-0444, 14 0011-0435, 15 0002-0426 2353-0417, 16 2344-0408, 17\r\r\n   2335-0359, 18 2326-0350\r\r\nE) DANGEROUS AREA FOR REENTRY OF ROCKET SPACEX TH-4 STAGE 1\r\r\n   LATERAL LIMIT ARA FORMED BY THE UNION OF THE FLW POINTS:\r\r\n   2951N 11949W - 3045N 11947W - 3045N 11945W - 2935N 11916W - 2921N\r\r\n   11912W - 2951N 11949W\r\r\n   FIR MEXICO (MMFR)\r\r\nF) SFC\r\r\nG) UNL",
+"reason": "DANGEROUS AREA FOR REENTRY OF ROCKET SPACEX TH-4 STAGE 1",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83320023",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-04T19:16:22.378Z"
 },
 "via": "sitemap"
 },
@@ -266440,6 +266665,74 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-02T18:22:22.680Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-NTTT-A1574%2F26": {
+"lastmod": "2026-12-04T19:18:22.552Z",
+"notice": {
+"areas": [
+[
+[
+-30.0,
+-121.8833
+],
+[
+-27.9833,
+-122.7333
+],
+[
+-27.15,
+-120.7167
+],
+[
+-28.7167,
+-120.0
+],
+[
+-30.0,
+-120.0
+],
+[
+-30.0,
+-121.8833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-06T01:13:00.000Z",
+"start": "2026-12-05T21:35:00.000Z"
+},
+{
+"end": "2026-12-07T00:59:00.000Z",
+"start": "2026-12-06T21:21:00.000Z"
+},
+{
+"end": "2026-12-08T00:45:00.000Z",
+"start": "2026-12-07T21:07:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-NTTT-A1574/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-nrol-132",
+"title": "NROL-132"
+}
+],
+"markers": [],
+"name": "A1574/26",
+"page": "https://space-notices.com/notice/notam-NTTT-A1574%2F26",
+"raw": "A1574/26 NOTAMN\r\nQ) NTTT/QRDCA/IV/BO/W/000/999/2858S12112W113\r\nA) NTTT\r\nB) 2612052135 C) 2612090031\r\nD) 05 2135-0113, 06 2121-0059, 07 2107-0045, 08\r\n 2053-0031\r\nE) TEMPORARY DANGER AREA DUE TO SPACE DEBRIS RETURN OF SPACEX\r\nNROL-132 IN TAHITI FIR WITHIN AN AREA BOUNDED BY FOLLOWING\r\nPOINTS:  3000S 12153W, 2759S 12244W, 2709S 12043W, 2843S 12000W,\r\n3000S12000W, 3000S 12153W\r\nTHIS ACTIVITY ALSO IMPACTS SCIZ FIR.\r\n\r\nTHE FRENCH VERSION OF THIS NOTAM IS C3000/26.\r\nF) SFC G) UNL",
+"reason": "SPACE DEBRIS RETURN OF SPACEX NROL-132",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83320123",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-04T19:18:22.552Z"
 },
 "via": "sitemap"
 },
@@ -297483,7 +297776,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-YMMM-E4546%2F26": {
-"lastmod": "2026-12-04T15:58:40.884Z",
+"lastmod": "2026-12-04T16:12:43.614Z",
 "notice": {
 "areas": [
 [
@@ -297598,9 +297891,9 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83279293",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-04T15:58:40.884Z"
+"updated": "2026-12-04T16:12:43.614Z"
 },
-"via": "entry"
+"via": "sitemap"
 },
 "https://space-notices.com/notice/notam-YMMM-F0090%2F25": {
 "lastmod": "2026-04-23T14:04:24.726Z",
@@ -366348,6 +366641,39 @@
 "name": "City of Starbase"
 },
 "updated": "2026-11-10T18:11:32.079Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/starbase-road-delay-e0b0de6c-81c1-4ef4-a7c2-fee7aa27790c": {
+"lastmod": "2026-12-04T20:22:31.257Z",
+"notice": {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-05T11:00:00.000Z",
+"start": "2026-12-05T05:59:00.000Z"
+}
+],
+"height": null,
+"id": "starbase-road-delay-e0b0de6c-81c1-4ef4-a7c2-fee7aa27790c",
+"kind": "ROAD_DELAY",
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
+"markers": [],
+"name": "Dec 05 Production -> Port",
+"page": "https://space-notices.com/notice/starbase-road-delay-e0b0de6c-81c1-4ef4-a7c2-fee7aa27790c",
+"raw": "Description: Production to Port\nDate: December 4 11:59 PM to December 5 5:00 AM",
+"reason": "Production to Port",
+"source": {
+"link": "https://www.starbase.texas.gov/beach-road-access",
+"name": "City of Starbase"
+},
+"updated": "2026-12-04T20:22:31.257Z"
 },
 "via": "sitemap"
 },
