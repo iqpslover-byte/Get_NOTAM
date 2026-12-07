@@ -272691,6 +272691,62 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/notam-NZZO-B5915%2F26": {
+"lastmod": "2026-12-06T23:09:23.127Z",
+"notice": {
+"areas": [
+[
+[
+-30.0,
+-132.5833
+],
+[
+-36.95,
+-131.0
+],
+[
+-51.4333,
+-131.0
+],
+[
+-30.0,
+-135.85
+],
+[
+-30.0,
+-132.5833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-13T06:45:00.000Z",
+"start": "2026-12-13T02:05:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-NZZO-B5915/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-ussf-xxx-th-4",
+"title": "USSF-xxx (\"TH-4\")"
+}
+],
+"markers": [],
+"name": "B5915/26",
+"page": "https://space-notices.com/notice/notam-NZZO-B5915%2F26",
+"raw": "B5915/26 NOTAMN\r\nQ) NZZO/QRDCA/IV/BO /W /000/999/4044S13349W663\r\nA) NZZO B) 2612130205 C) 2612130645\r\nE) TEMPO DANGER AREA NZD091 (AUCKLAND OCEANIC FIR) IS PRESCRIBED AS\r\nFLW:\r\nALL THAT AIRSPACE BOUNDED BY A LINE JOINING:\r\n30 00 00 S 132 35 00 W\r\n36 57 00 S 131 00 00 W\r\n51 26 00 S 131 00 00 W\r\n30 00 00 S 135 51 00 W\r\n30 00 00 S 132 35 00 W\r\nACTIVITY: SPACE DEBRIS RETURN\r\nUSING AGENCY: FOREIGN SPACE AGENCY\r\nPRESCRIBED PURSUANT TO CIVIL AVIATION RULE PART 71 UNDER A DELEGATED\r\nAUTHORITY ISSUED BY THE DIRECTOR OF CIVIL AVIATION\r\nF) SFC G) UNL",
+"reason": "SPACE DEBRIS RETURN",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83344302",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-06T23:09:23.127Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/notam-PAZA-A2547%2F26": {
 "gone": "2026-09-30",
 "lastmod": "2026-09-08T16:26:05.114Z",
@@ -368052,6 +368108,39 @@
 "name": "City of Starbase"
 },
 "updated": "2026-11-17T17:48:01.782Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/starbase-road-delay-9df398b9-0906-4eda-a34b-d1c72a1b0a4e": {
+"lastmod": "2026-12-06T22:32:31.342Z",
+"notice": {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-06T23:00:00.000Z",
+"start": "2026-12-06T21:00:00.000Z"
+}
+],
+"height": null,
+"id": "starbase-road-delay-9df398b9-0906-4eda-a34b-d1c72a1b0a4e",
+"kind": "ROAD_DELAY",
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
+"markers": [],
+"name": "Dec 06 GigaBay -> South Apron",
+"page": "https://space-notices.com/notice/starbase-road-delay-9df398b9-0906-4eda-a34b-d1c72a1b0a4e",
+"raw": "Description: Gigabay to South Apron\nDate: December 6 3:00 PM to December 6 5:00 PM",
+"reason": "Gigabay to South Apron",
+"source": {
+"link": "https://www.starbase.texas.gov/beach-road-access",
+"name": "City of Starbase"
+},
+"updated": "2026-12-06T22:32:31.342Z"
 },
 "via": "sitemap"
 },
