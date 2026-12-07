@@ -17531,15 +17531,11 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-cadenaois-advisory-2925": {
-"lastmod": "2026-12-02T16:25:56.646Z",
+"lastmod": "2026-12-07T13:45:57.408Z",
 "notice": {
 "areas": [],
 "cancelled": false,
 "dates": [
-{
-"end": "2026-11-07T17:30:00.000Z",
-"start": "2026-11-07T14:00:00.000Z"
-},
 {
 "end": "2026-11-08T17:45:00.000Z",
 "start": "2026-11-08T14:00:00.000Z"
@@ -17557,13 +17553,13 @@
 "markers": [],
 "name": "Cadena OIS Advisory 2925",
 "page": "https://space-notices.com/notice/infopage-cadenaois-advisory-2925",
-"raw": "Primary Launch Day\t07 NOV\t1400Z-1730Z\nBackup Launch Day\t08 NOV\t1400Z-1745Z\n",
+"raw": "Backup Launch Day\t08 NOV\t1400Z-1745Z\n",
 "reason": "Stratolaunch Ingrid",
 "source": {
 "link": "https://compass.atfm.aero/vpublic_anspdetail.jsp?view=4",
 "name": "Cadena OIS"
 },
-"updated": "2026-12-02T16:25:56.646Z"
+"updated": "2026-12-07T13:45:57.408Z"
 },
 "via": "sitemap"
 },
@@ -276008,6 +276004,110 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/notam-RJJJ-P6201%2F26": {
+"lastmod": "2026-12-07T13:05:22.122Z",
+"notice": {
+"areas": [
+[
+[
+26.3333,
+151.7
+],
+[
+26.9833,
+153.8333
+],
+[
+27.95,
+157.85
+],
+[
+29.45,
+165.0
+],
+[
+28.4,
+165.0
+],
+[
+28.2,
+163.75
+],
+[
+27.0,
+157.8167
+],
+[
+27.0,
+155.0
+],
+[
+26.3167,
+155.0
+],
+[
+25.55,
+152.2167
+],
+[
+26.3333,
+151.7
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-17T03:16:00.000Z",
+"start": "2026-12-16T23:45:00.000Z"
+},
+{
+"end": "2026-12-18T03:16:00.000Z",
+"start": "2026-12-17T23:45:00.000Z"
+},
+{
+"end": "2026-12-19T03:16:00.000Z",
+"start": "2026-12-18T23:45:00.000Z"
+},
+{
+"end": "2026-12-20T03:16:00.000Z",
+"start": "2026-12-19T23:45:00.000Z"
+},
+{
+"end": "2026-12-21T03:16:00.000Z",
+"start": "2026-12-20T23:45:00.000Z"
+},
+{
+"end": "2026-12-22T03:16:00.000Z",
+"start": "2026-12-21T23:45:00.000Z"
+},
+{
+"end": "2026-12-23T03:16:00.000Z",
+"start": "2026-12-22T23:45:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-RJJJ-P6201/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "collection-chinese-unknown",
+"title": "Chinese Notices"
+}
+],
+"markers": [],
+"name": "P6201/26",
+"page": "https://space-notices.com/notice/notam-RJJJ-P6201%2F26",
+"raw": "P6201/26 NOTAMN\r\nQ)RJJJ/QXXXX/IV/NBO/E/000/999/2804N15815E366\r\nA)RJJJ B)2612162345 C)2612230316\r\nD)2345/0316\r\nE)DUE TO AN AEROSPACE FLIGHT ACTIVITY, THE FLIGHT SAFETY OF THE\r\nAIRCRAFT IN FOLLOWING AREA MAY BE AFFECTED THRU DEC 16-23\r\n2026,2345-0316 DLY.\r\n\r\nAREA:\r\n2620N15142E - 2659N15350E - 2757N15751E - 2927N16500E - 2824N16500E -\r\n2812N16345E - 2700N15749E - 2700N15500E - 2619N15500E - 2533N15213E -\r\n2620N15142E\r\n\r\nALTITUDE:\r\nSFC - UNL\r\n\r\nRMK: ATC WILL NOT CLEAR IFR FLT THRU THIS AREA FOR THE FLIGHT SAFETY.\r\nF)SFC G)UNL",
+"reason": "DUE TO AN AEROSPACE FLIGHT ACTIVITY",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83349729",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-07T13:05:22.122Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/notam-RJJJ-Q0916%2F26": {
 "lastmod": "2026-04-23T14:04:24.726Z",
 "notice": {
@@ -281563,6 +281663,62 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-11-19T11:07:49.378Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-RPHI-B6480%2F26": {
+"lastmod": "2026-12-07T13:05:31.362Z",
+"notice": {
+"areas": [
+[
+[
+9.2667,
+118.95
+],
+[
+9.4667,
+119.2167
+],
+[
+8.95,
+119.6
+],
+[
+8.75,
+119.3333
+],
+[
+9.2667,
+118.95
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-14T07:48:00.000Z",
+"start": "2026-12-14T07:18:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-RPHI-B6480/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "collection-chinese-unknown",
+"title": "Chinese Notices"
+}
+],
+"markers": [],
+"name": "B6480/26",
+"page": "https://space-notices.com/notice/notam-RPHI-B6480%2F26",
+"raw": "B6480/26 NOTAMN\r\nQ) RPHI/QWMLW/IV/BO /W /000/999/0907N11917E023\r\nA) RPHI B) 2612140718 C) 2612140748\r\nE) SPECIAL OPS (AEROSPACE FLT ACT) WILL BE CONDUCTED BY CHINA.\r\nEST FALL AREA OF UNBURNED DEBRIS WI:\r\n091600N 1185700E - \r\n092800N 1191300E - \r\n085700N 1193600E - \r\n084500N 1192000E - \r\n091600N 1185700E\r\n(27NM SOUTHEAST OF RPVP).\r\nF) SFC G) UNL",
+"reason": "SPECIAL OPS (AEROSPACE FLT ACT) WILL BE CONDUCTED BY CHINA",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83349617",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-07T13:05:31.362Z"
 },
 "via": "sitemap"
 },
@@ -308227,6 +308383,170 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/notam-ZAK-12%2F106-26": {
+"lastmod": "2026-12-07T11:15:27.128Z",
+"notice": {
+"areas": [
+[
+[
+34.55,
+-120.7167
+],
+[
+34.6667,
+-120.6333
+],
+[
+34.65,
+-120.5
+],
+[
+34.6167,
+-120.4667
+],
+[
+34.55,
+-120.4333
+],
+[
+34.2,
+-120.45
+],
+[
+33.8833,
+-120.5
+],
+[
+31.6667,
+-120.4667
+],
+[
+31.1333,
+-120.3167
+],
+[
+31.0333,
+-120.3
+],
+[
+30.75,
+-120.8333
+],
+[
+30.9833,
+-120.8
+],
+[
+32.55,
+-120.6833
+],
+[
+34.1667,
+-120.65
+],
+[
+34.55,
+-120.7167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-09T16:16:00.000Z",
+"start": "2026-12-09T15:31:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZAK-12/106-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-oneweb-21",
+"title": "OneWeb 21"
+}
+],
+"markers": [],
+"name": "12/106",
+"page": "https://space-notices.com/notice/notam-ZAK-12%2F106-26",
+"raw": "!CARF 12/106 ZAK AIRSPACE DCC ONEWEB 5 26-78 STNR ALT RESERVATION AREA A WI AN AREA DEFINED AS 343300N1204300W TO 344000N1203800W TO 343900N1203000W TO 343700N1202800W TO 343300N1202600W TO 341200N1202700W TO 335300N1203000W TO 314000N1202800W TO 310800N1201900W TO 310200N1201800W TO 304500N1205000W TO 305900N1204800W TO 323300N1204100W TO 341000N1203900W TO POINT OF ORIGIN SFC-UNL 2612091531-2612091616",
+"reason": "ONEWEB 5 26-78",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83349302",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-07T11:15:27.128Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZAK-12%2F107-26": {
+"lastmod": "2026-12-07T11:11:32.177Z",
+"notice": {
+"areas": [
+[
+[
+30.75,
+-120.8333
+],
+[
+30.0,
+-120.0
+],
+[
+29.5167,
+-120.0
+],
+[
+29.3833,
+-120.3167
+],
+[
+29.5,
+-120.5833
+],
+[
+30.0,
+-120.8667
+],
+[
+30.2333,
+-120.8333
+],
+[
+30.75,
+-120.8333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-09T16:34:00.000Z",
+"start": "2026-12-09T15:31:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZAK-12/107-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-oneweb-21",
+"title": "OneWeb 21"
+}
+],
+"markers": [],
+"name": "12/107",
+"page": "https://space-notices.com/notice/notam-ZAK-12%2F107-26",
+"raw": "!CARF 12/107 ZAK AIRSPACE DCC ONEWEB 5 26-78 STNR ALT RESERVATION AREA B WI AN AREA DEFINED AS 304500N1205000W TO 300000N1200000W TO 293100N1200000W TO 292300N1201900W TO 293000N1203500W TO 300000N1205200W TO 301400N1205000W TO POINT OF ORIGIN SFC-UNL 2612091531-2612091634",
+"reason": "ONEWEB 5 26-78",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83349336",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-07T11:11:32.177Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/notam-ZBPE-A0062%2F26": {
 "lastmod": "2026-04-23T14:04:24.726Z",
 "notice": {
@@ -310879,6 +311199,70 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-06T12:08:15.015Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZDC-12%2F110-26": {
+"lastmod": "2026-12-07T11:14:33.517Z",
+"notice": {
+"areas": [
+[
+[
+37.9333,
+-75.4167
+],
+[
+37.8333,
+-75.0667
+],
+[
+37.7333,
+-75.0667
+],
+[
+37.55,
+-75.25
+],
+[
+37.7333,
+-75.5
+],
+[
+37.8667,
+-75.5
+],
+[
+37.9333,
+-75.4167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-09T22:15:00.000Z",
+"start": "2026-12-09T18:00:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZDC-12/110-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "other-wallops-unknown-2026-12",
+"title": "Unknown launch"
+}
+],
+"markers": [],
+"name": "12/110",
+"page": "https://space-notices.com/notice/notam-ZDC-12%2F110-26",
+"raw": "!CARF 12/110 ZDC AIRSPACE DCC POPCORN - WFF STNR ALT RESERVATION WI AN AREA DEFINED AS 375600N0752500W TO 375000N0750400W TO 374400N0750400W TO 373300N0751500W TO 374400N0753000W TO 375200N0753000W TO POINT OF ORIGIN SFC-UNL 2612091800-2612092215",
+"reason": "POPCORN - WFF",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83349330",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-07T11:14:33.517Z"
 },
 "via": "sitemap"
 },
@@ -320823,6 +321207,118 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-11-20T11:41:45.289Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZHWH-A6387%2F26": {
+"lastmod": "2026-12-07T06:13:41.055Z",
+"notice": {
+"areas": [
+[
+[
+33.5,
+110.6833
+],
+[
+33.4833,
+110.9
+],
+[
+33.1333,
+110.8667
+],
+[
+33.15,
+110.6333
+],
+[
+33.5,
+110.6833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-11T03:31:00.000Z",
+"start": "2026-12-11T03:03:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZHWH-A6387/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "collection-chinese-unknown",
+"title": "Chinese Notices"
+}
+],
+"markers": [],
+"name": "A6387/26",
+"page": "https://space-notices.com/notice/notam-ZHWH-A6387%2F26",
+"raw": "A6387/26 NOTAMN\r\nQ)ZXXX/QRDCA/IV/BO/W/000/999/3319N11046E012\r\nA)ZHWH ZLHW B)2612110303 C)2612110331 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\r\nN333000E1104100-N332900E1105400-N330800E1105200-N330900E1103800,\r\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL",
+"reason": "A TEMPORARY DANGER AREA",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83346280",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-07T06:13:41.055Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZHWH-A6388%2F26": {
+"lastmod": "2026-12-07T06:13:37.989Z",
+"notice": {
+"areas": [
+[
+[
+30.3167,
+110.6167
+],
+[
+30.2833,
+111.0
+],
+[
+29.6333,
+110.95
+],
+[
+29.6667,
+110.5667
+],
+[
+30.3167,
+110.6167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-11T03:36:00.000Z",
+"start": "2026-12-11T03:04:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZHWH-A6388/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "collection-chinese-unknown",
+"title": "Chinese Notices"
+}
+],
+"markers": [],
+"name": "A6388/26",
+"page": "https://space-notices.com/notice/notam-ZHWH-A6388%2F26",
+"raw": "A6388/26 NOTAMN\r\nQ)ZHWH/QRDCA/IV/BO/W/000/999/2958N11047E022\r\nA)ZHWH B)2612110304 C)2612110336 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\r\nN301900E1103700-N301700E1110000-N293800E1105700-N294000E1103400,\r\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL",
+"reason": "A TEMPORARY DANGER AREA ESTABLISHED",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83346278",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-07T06:13:37.989Z"
 },
 "via": "sitemap"
 },
@@ -335523,6 +336019,170 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-06T11:44:23.410Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZLA-12%2F108-26": {
+"lastmod": "2026-12-07T11:15:29.832Z",
+"notice": {
+"areas": [
+[
+[
+30.75,
+-120.8333
+],
+[
+30.0,
+-120.0
+],
+[
+29.5167,
+-120.0
+],
+[
+29.3833,
+-120.3167
+],
+[
+29.5,
+-120.5833
+],
+[
+30.0,
+-120.8667
+],
+[
+30.2333,
+-120.8333
+],
+[
+30.75,
+-120.8333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-09T16:34:00.000Z",
+"start": "2026-12-09T15:31:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/108-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-oneweb-21",
+"title": "OneWeb 21"
+}
+],
+"markers": [],
+"name": "12/108",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F108-26",
+"raw": "!CARF 12/108 ZLA AIRSPACE DCC ONEWEB 5 26-78 STNR ALT RESERVATION AREA B WI AN AREA DEFINED AS 304500N1205000W TO 300000N1200000W TO 293100N1200000W TO 292300N1201900W TO 293000N1203500W TO 300000N1205200W TO 301400N1205000W TO POINT OF ORIGIN SFC-UNL 2612091531-2612091634",
+"reason": "ONEWEB 5 26-78",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83349335",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-07T11:15:29.832Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZLA-12%2F113-26": {
+"lastmod": "2026-12-07T11:11:45.418Z",
+"notice": {
+"areas": [
+[
+[
+34.55,
+-120.7167
+],
+[
+34.6667,
+-120.6333
+],
+[
+34.65,
+-120.5
+],
+[
+34.6167,
+-120.4667
+],
+[
+34.55,
+-120.4333
+],
+[
+34.2,
+-120.45
+],
+[
+33.8833,
+-120.5
+],
+[
+31.6667,
+-120.4667
+],
+[
+31.1333,
+-120.3167
+],
+[
+31.0333,
+-120.3
+],
+[
+30.75,
+-120.8333
+],
+[
+30.9833,
+-120.8
+],
+[
+32.55,
+-120.6833
+],
+[
+34.1667,
+-120.65
+],
+[
+34.55,
+-120.7167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-09T16:16:00.000Z",
+"start": "2026-12-09T15:31:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/113-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-oneweb-21",
+"title": "OneWeb 21"
+}
+],
+"markers": [],
+"name": "12/113",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F113-26",
+"raw": "!CARF 12/113 ZLA AIRSPACE DCC ONEWEB 5 26-78 STNR ALT RESERVATION AREA A WI AN AREA DEFINED AS 343300N1204300W TO 344000N1203800W TO 343900N1203000W TO 343700N1202800W TO 343300N1202600W TO 341200N1202700W TO 335300N1203000W TO 314000N1202800W TO 310800N1201900W TO 310200N1201800W TO 304500N1205000W TO 305900N1204800W TO 323300N1204100W TO 341000N1203900W TO POINT OF ORIGIN SFC-UNL 2612091531-2612091616",
+"reason": "ONEWEB 5 26-78",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83349347",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-07T11:11:45.418Z"
 },
 "via": "sitemap"
 },
@@ -367877,6 +368537,39 @@
 "name": "City of Starbase"
 },
 "updated": "2026-10-28T16:30:10.979Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/starbase-road-delay-5dfcbc59-f97e-4d36-a84d-581b6fe8c3b8": {
+"lastmod": "2026-12-07T06:19:30.784Z",
+"notice": {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-07T10:30:00.000Z",
+"start": "2026-12-07T05:30:00.000Z"
+}
+],
+"height": null,
+"id": "starbase-road-delay-5dfcbc59-f97e-4d36-a84d-581b6fe8c3b8",
+"kind": "ROAD_DELAY",
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
+"markers": [],
+"name": "Dec 07 Production -> Port",
+"page": "https://space-notices.com/notice/starbase-road-delay-5dfcbc59-f97e-4d36-a84d-581b6fe8c3b8",
+"raw": "Description: Production to Port\nDate: December 6 11:30 PM to December 7 4:30 AM",
+"reason": "Production to Port",
+"source": {
+"link": "https://www.starbase.texas.gov/beach-road-access",
+"name": "City of Starbase"
+},
+"updated": "2026-12-07T06:19:30.784Z"
 },
 "via": "sitemap"
 },
