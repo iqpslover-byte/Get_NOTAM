@@ -1,5 +1,5 @@
 {
-"count": 3079,
+"count": 3088,
 "notices": [
 {
 "areas": [
@@ -292609,6 +292609,58 @@
 "areas": [
 [
 [
+38.3833,
+88.8167
+],
+[
+39.0167,
+87.65
+],
+[
+38.5333,
+87.2167
+],
+[
+37.9,
+88.3833
+],
+[
+38.3833,
+88.8167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-10T03:59:00.000Z",
+"start": "2026-12-10T02:33:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZWUQ-A6401/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "collection-chinese-unknown",
+"title": "Chinese Notices"
+}
+],
+"markers": [],
+"name": "A6401/26",
+"page": "https://space-notices.com/notice/notam-ZWUQ-A6401%2F26",
+"raw": "A6401/26 NOTAMN\r\nQ)ZWUQ/QRDCA/IV/BO/W/000/999/3828N08801E038\r\nA)ZWUQ B)2612100233 C)2612100359 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED \r\nBY:N382320E0884916-N390144E0873955-N383228E0871351-N375417E0882301,\r\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL",
+"reason": "A TEMPORARY DANGER AREA ESTABLISHED",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83350303",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-07T17:46:52.931Z"
+},
+{
+"areas": [
+[
+[
 28.625,
 -80.608611
 ],
@@ -295389,6 +295441,90 @@
 "areas": [
 [
 [
+-55.6,
+83.5833
+],
+[
+-53.9,
+112.0
+],
+[
+-46.4667,
+134.9667
+],
+[
+-49.0333,
+136.1667
+],
+[
+-56.35,
+113.5667
+],
+[
+-58.1667,
+85.05
+],
+[
+-55.6,
+83.5833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-10T17:53:00.000Z",
+"start": "2026-12-10T16:00:00.000Z"
+},
+{
+"end": "2026-12-11T17:53:00.000Z",
+"start": "2026-12-11T16:00:00.000Z"
+},
+{
+"end": "2026-12-12T17:53:00.000Z",
+"start": "2026-12-12T16:00:00.000Z"
+},
+{
+"end": "2026-12-13T17:53:00.000Z",
+"start": "2026-12-13T16:00:00.000Z"
+},
+{
+"end": "2026-12-14T17:53:00.000Z",
+"start": "2026-12-14T16:00:00.000Z"
+},
+{
+"end": "2026-12-15T17:53:00.000Z",
+"start": "2026-12-15T16:00:00.000Z"
+},
+{
+"end": "2026-12-16T17:54:00.000Z",
+"start": "2026-12-16T16:01:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-YMMM-F4995/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-nrol-53",
+"title": "NROL-53"
+}
+],
+"markers": [],
+"name": "F4995/26",
+"page": "https://space-notices.com/notice/notam-YMMM-F4995%2F26",
+"raw": "F4995/26 NOTAMN\r\nQ) YMMM/QWMLW/IV/BO/W/000/999/5510S11229E999\r\nA) YMMM\r\nB) 2612101600 C) 2612161754\r\nD) 2612101600 TO 2612101753\r\n   2612111600 TO 2612111753\r\n   2612121600 TO 2612121753\r\n   2612131600 TO 2612131753\r\n   2612141600 TO 2612141753\r\n   2612151600 TO 2612151753\r\n   2612161601 TO 2612161754\r\nE) ROCKET LAUNCH WILL TAKE PLACE\r\nFLW RECEIVED FROM GOVERNMENT OF UNITED STATES OF AMERICA:\r\nHAZARDOUS OPS WILL BE CONDUCTED FOR ATMOSPHERIC RE-ENTRY AND\r\nSPLASHDOWN OF SPACEX NROL-53 ROCKET WI THE FOLLOWING AREAS:\r\n5536S 08335E \r\n5354S 11200E \r\n4628S 13458E \r\n4902S 13610E \r\n5621S 11334E \r\n5810S 08503E TO BEGINNING\r\nF) SFC G) UNL",
+"reason": "ROCKET LAUNCH WILL TAKE PLACE HAZARDOUS OPS WILL BE CONDUCTED FOR ATMOSPHERIC RE-ENTRY AND SPLASHDOWN OF SPACEX NROL-53 ROCKET",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83359597",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-08T02:22:26.947Z"
+},
+{
+"areas": [
+[
+[
 9.15,
 153.7667
 ],
@@ -295753,6 +295889,82 @@
 "areas": [
 [
 [
+10.8167,
+-45.6667
+],
+[
+12.1333,
+-41.7667
+],
+[
+6.7333,
+-36.8
+],
+[
+6.5833,
+-37.0833
+],
+[
+6.4167,
+-37.3333
+],
+[
+5.6833,
+-38.6667
+],
+[
+5.0,
+-40.0
+],
+[
+10.8167,
+-45.6667
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-15T00:34:00.000Z",
+"start": "2026-12-14T17:30:00.000Z"
+},
+{
+"end": "2026-12-16T00:34:00.000Z",
+"start": "2026-12-15T17:30:00.000Z"
+},
+{
+"end": "2026-12-17T00:34:00.000Z",
+"start": "2026-12-16T17:30:00.000Z"
+},
+{
+"end": "2026-12-18T00:34:00.000Z",
+"start": "2026-12-17T17:30:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-SOOO-G0413/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-eris-1-flight-two",
+"title": "Flight Two"
+}
+],
+"markers": [],
+"name": "G0413/26",
+"page": "https://space-notices.com/notice/notam-SOOO-G0413%2F26",
+"raw": "G0413/26 NOTAMN\r\nQ) SOOO/QWMLW/IV/BO /W /000/999/0848N04113W295\r\nA) SOOO B) 2612141730 C) 2612180034\r\nD) 14-17 1730-0034\r\nE) RISK OF ELEMENTS FALLOUT DURING LAUNCH OF ROCKET LAB :\r\nCONTROL RESTRICTIONS AND REROUTING SET UP.\r\nLATERAL LIMITS :\r\n104900N 0454000W\r\n120800N 0414600W\r\n064400N 0364800W\r\n063500N 0370500W\r\n062500N 0372000W\r\n054100N 0384000W\r\n050000N 0400000W\r\nF) SFC G) UNL",
+"reason": "RISK OF ELEMENTS FALLOUT DURING LAUNCH OF ROCKET LAB",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83351852",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-07T14:19:27.104Z"
+},
+{
+"areas": [
+[
+[
 29.85,
 -119.8167
 ],
@@ -295824,6 +296036,172 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-04T19:16:22.378Z"
+},
+{
+"areas": [
+[
+[
+34.466667,
+-120.35
+],
+[
+34.666667,
+-120.616667
+],
+[
+34.633333,
+-120.65
+],
+[
+34.516667,
+-120.65
+],
+[
+34.333333,
+-120.633333
+],
+[
+33.283333,
+-120.35
+],
+[
+33.216667,
+-120.266667
+],
+[
+32.616667,
+-120.15
+],
+[
+32.016667,
+-120.033333
+],
+[
+32.0,
+-120.0
+],
+[
+32.1,
+-120.0
+],
+[
+33.233333,
+-120.216667
+],
+[
+33.966667,
+-120.233333
+],
+[
+34.466667,
+-120.35
+]
+],
+[
+[
+30.616667,
+-119.75
+],
+[
+29.1,
+-119.783333
+],
+[
+28.95,
+-119.916667
+],
+[
+28.683333,
+-119.883333
+],
+[
+28.3,
+-119.383333
+],
+[
+27.716667,
+-119.3
+],
+[
+27.7,
+-119.25
+],
+[
+28.3,
+-119.066667
+],
+[
+28.65,
+-118.716667
+],
+[
+28.916667,
+-118.766667
+],
+[
+29.15,
+-119.066667
+],
+[
+30.55,
+-119.666667
+],
+[
+30.616667,
+-119.75
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-13T05:03:00.000Z",
+"start": "2026-12-13T00:20:00.000Z"
+},
+{
+"end": "2026-12-14T04:54:00.000Z",
+"start": "2026-12-14T00:11:00.000Z"
+},
+{
+"end": "2026-12-15T04:45:00.000Z",
+"start": "2026-12-15T00:02:00.000Z"
+},
+{
+"end": "2026-12-16T04:36:00.000Z",
+"start": "2026-12-15T23:53:00.000Z"
+},
+{
+"end": "2026-12-17T04:27:00.000Z",
+"start": "2026-12-16T23:44:00.000Z"
+},
+{
+"end": "2026-12-18T04:18:00.000Z",
+"start": "2026-12-17T23:35:00.000Z"
+},
+{
+"end": "2026-12-19T04:09:00.000Z",
+"start": "2026-12-18T23:26:00.000Z"
+}
+],
+"height": null,
+"id": "lnm-59930",
+"kind": "LNM",
+"launches": [
+{
+"id": "launch-f9-ussf-321",
+"title": "USSF-321"
+}
+],
+"markers": [],
+"name": "59930",
+"page": "https://space-notices.com/notice/lnm-59930",
+"raw": "Hazardous operations will be conducted for Space X, TH-4. Hazardous operation areas are bounded by the following coordinates and times:\n\nHazard Area A: \n34.46666667N, -120.35W\n34.66666667N, -120.61666667W\n34.63333333N, -120.65W\n34.51666667N, -120.65W\n34.33333333N, -120.63333333W\n33.28333333N, -120.35W\n33.21666667N, -120.26666667W\n32.61666667N, -120.15W\n32.01666667N, -120.03333333W\n32N, -120W\n32.1N, -120W\n33.23333333N, -120.21666667W\n33.96666667N, -120.23333333 W(TO BEGINNING)\n\nHazard Times:\n130020Z DEC TO 130444Z DEC 2026---- (PRIMARY) \n140011Z DEC TO 140435Z DEC 2026---- (BACKUP DAY) \n150002Z DEC TO 150426Z DEC 2026---- (BACKUP DAY) \n152353Z DEC TO 160417Z DEC 2026---- (BACKUP DAY) \n162344Z DEC TO 170408Z DEC 2026---- (BACKUP DAY) \n172335Z DEC TO 180359Z DEC 2026---- (BACKUP DAY) \n182326Z DEC TO 190350Z DEC 2026---- (BACKUP DAY) \n\nHazard Area B:\n30.61666667N, -119.75W\n29.1N,\t-119.78333333W\n28.95N, -119.91666667W\n28.68333333N, -119.88333333W\n28.3N,\t-119.38333333W\n27.71666667N, -119.3W\n27.7N,\t-119.25W\n28.3N,\t-119.06666667W\n28.65N, -118.71666667W\n28.91666667N, -118.76666667W\n29.15N, -119.06666667W\n30.55N, -119.66666667W (TO BEGINNING)\n\nHazard Times:\n130020Z DEC TO 130503Z DEC 2026---- (PRIMARY) \n140011Z DEC TO 140454Z DEC 2026---- (BACKUP DAY) \n150002Z DEC TO 150445Z DEC 2026---- (BACKUP DAY) \n152353Z DEC TO 160436Z DEC 2026---- (BACKUP DAY) \n162344Z DEC TO 170427Z DEC 2026---- (BACKUP DAY) \n172335Z DEC TO 180418Z DEC 2026---- (BACKUP DAY) \n182326Z DEC TO 190409Z DEC 2026---- (BACKUP DAY) \n\nMariners are strongly advised to remain clear of these areas for the duration of operations. For more details or comments contact Space X at regulatory@spacex.com or on VHF-FM Chan. 05, 06 or 16.",
+"reason": "Hazardous operations will be conducted for Space X TH-4",
+"source": {
+"link": "https://www.navcen.uscg.gov/msi",
+"name": "US Coast Guard"
+},
+"updated": "2026-12-07T21:16:29.907Z"
 },
 {
 "areas": [
@@ -296008,6 +296386,207 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-05T17:56:22.560Z"
+},
+{
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-13T20:00:00.000Z",
+"start": "2026-12-13T14:00:00.000Z"
+},
+{
+"end": "2026-12-19T20:00:00.000Z",
+"start": "2026-12-19T14:00:00.000Z"
+}
+],
+"height": null,
+"id": "infopage-faa-operations-advisory-stratolaunch-gaia",
+"kind": "INFOPAGE",
+"launches": [
+{
+"id": "other-stratolaunch-operation-gaia",
+"title": "Operation Gaia"
+}
+],
+"markers": [],
+"name": "FAA Operations Advisory",
+"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-stratolaunch-gaia",
+"raw": "STRATOLAUNCH GAIA, MOJAVE AIR AND SPACEPORT, CA\nPRIMARY:\t12/13/26\t1400Z-2000Z\nBACKUP:\t\t12/19/26\t1400Z-2000Z",
+"reason": "STRATOLAUNCH GAIA, MOJAVE AIR AND SPACEPORT, CA",
+"source": {
+"link": "https://www.fly.faa.gov/adv/adv_spt",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-07T20:42:43.033Z"
+},
+{
+"areas": [
+[
+[
+33.55,
+-121.383333
+],
+[
+34.783333,
+-123.216667
+],
+[
+35.633333,
+-124.116667
+],
+[
+35.816667,
+-124.0
+],
+[
+35.683333,
+-123.566667
+],
+[
+34.966667,
+-122.533333
+],
+[
+35.2,
+-121.3
+],
+[
+35.2,
+-120.983333
+],
+[
+34.816667,
+-120.566667
+],
+[
+33.966667,
+-120.816667
+],
+[
+33.55,
+-121.383333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-13T20:00:00.000Z",
+"start": "2026-12-13T14:00:00.000Z"
+},
+{
+"end": "2026-12-20T03:00:00.000Z",
+"start": "2026-12-20T00:00:00.000Z"
+},
+{
+"end": "2026-12-21T00:00:00.000Z",
+"start": "2026-12-21T00:00:00.000Z"
+}
+],
+"height": null,
+"id": "lnm-59905",
+"kind": "LNM",
+"launches": [
+{
+"id": "other-stratolaunch-operation-gaia",
+"title": "Operation Gaia"
+}
+],
+"markers": [],
+"name": "59905",
+"page": "https://space-notices.com/notice/lnm-59905",
+"raw": "Hazardous operations will be conducted for STRATOLAUNCH, Operation Gaia Hazardous operation areas are bounded by the following coordinates and times:\n\nHazard Area A:\n33.55N, -121.3833333W\n34.78333333N, -123.2166667W\n35.63333333N, -124.1166667W\n35.81666667N, -124W\n35.68333333N, -123.5666667W\n34.96666667N, -122.5333333W\n35.2N, -121.3W\n35.2N, -120.9833333W\n34.81666667N, -120.5666667W\n33.96666667N, -120.8166667W\n\nHazard Times:                           \n131400Z DEC TO 132000Z DEC 26\n200000Z DEC TO 200300Z DEC 26\n210000Z DEC TO 210300Z DEC 26\n\nMariners are advised to remain clear of these areas for the duration of operations. For more details or comments contact Stratolaunch at RangeOps@stratolaunch.com, 661-584-2365, or on VHF-FM Chan. 06 or 16.",
+"reason": "Hazardous operations will be conducted for STRATOLAUNCH, Operation Gaia",
+"source": {
+"link": "https://www.navcen.uscg.gov/msi",
+"name": "US Coast Guard"
+},
+"updated": "2026-12-07T19:22:02.292Z"
+},
+{
+"areas": [
+[
+[
+33.55,
+-121.383333
+],
+[
+34.783333,
+-123.216667
+],
+[
+35.633333,
+-124.116667
+],
+[
+35.816667,
+-124.0
+],
+[
+35.683333,
+-123.566667
+],
+[
+34.966667,
+-122.533333
+],
+[
+35.2,
+-121.3
+],
+[
+35.2,
+-120.983333
+],
+[
+34.816667,
+-120.566667
+],
+[
+33.966667,
+-120.816667
+],
+[
+33.55,
+-121.383333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-13T20:00:00.000Z",
+"start": "2026-12-13T14:00:00.000Z"
+},
+{
+"end": "2026-12-20T03:00:00.000Z",
+"start": "2026-12-20T00:00:00.000Z"
+},
+{
+"end": "2026-12-21T03:00:00.000Z",
+"start": "2026-12-21T00:00:00.000Z"
+}
+],
+"height": null,
+"id": "bnm-CGD-SW BNM 9163-26",
+"kind": "BNM",
+"launches": [
+{
+"id": "other-stratolaunch-operation-gaia",
+"title": "Operation Gaia"
+}
+],
+"markers": [],
+"name": "CGD-SW BNM 9163-26",
+"page": "https://space-notices.com/notice/bnm-CGD-SW%20BNM%209163-26",
+"raw": "Launch Hazard Area\nMission: Stratolaunch GAIA Launch operations \nMessage Id: CGD-SW BNM 9163-26\n\n13/1400 DEC 26 to 13/2000 DEC 26. \n20/0000 DEC 26 to 20/0300 DEC 26. \n21/0000 DEC 26 to 21/0300 DEC 26. \n(All times in Zulu unless otherwise noted.)\n\n\n",
+"reason": "Launch Hazard Area - Stratolaunch GAIA Launch operations",
+"source": {
+"link": "https://www.navcen.uscg.gov/chart",
+"name": "US Coast Guard"
+},
+"updated": "2026-12-07T19:20:43.368Z"
 },
 {
 "areas": [
@@ -297106,6 +297685,136 @@
 "name": "US National Geospatial-Intelligence Agency"
 },
 "updated": "2026-11-18T20:32:22.058Z"
+},
+{
+"areas": [
+[
+[
+-39.2,
+177.75
+],
+[
+-39.15,
+178.0
+],
+[
+-39.25,
+178.6
+],
+[
+-39.55,
+178.5
+],
+[
+-39.4,
+177.75
+],
+[
+-39.2,
+177.75
+]
+],
+[
+[
+-39.5,
+-176.9
+],
+[
+-40.1,
+-170.7
+],
+[
+-41.3,
+-170.9
+],
+[
+-40.7,
+-177.2
+],
+[
+-39.5,
+-176.9
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-24T14:30:00.000Z",
+"start": "2026-12-11T06:00:00.000Z"
+}
+],
+"height": null,
+"id": "nav-warning-HYDROPAC 3623/26",
+"kind": "NAVWARNING",
+"launches": [
+{
+"id": "other-electron-unknown-2026-12",
+"title": "Unknown launch"
+}
+],
+"markers": [],
+"name": "HYDROPAC 3623/26",
+"page": "https://space-notices.com/notice/nav-warning-HYDROPAC%203623%2F26",
+"raw": "070032Z DEC 26\nHYDROPAC 3623/26.\nSOUTH PACIFIC.\nNEW ZEALAND.\n1. HAZARDOUS OPERATIONS 110600Z TO 241430Z DEC:\n   A. ROCKET LAUNCHING IN AREA BOUND BY\n      39-12.00S 177-45.00E, 39-09.00S 178-00.00E,\n      39-15.00S 178-36.00E, 39-33.00S 178-30.00E,\n      39-24.00S 177-45.00E.\n   B. SPACE DEBRIS IN AREA BOUND BY\n      39-30.00S 176-54.00W, 40-06.00S 170-42.00W,\n      41-18.00S 170-54.00W, 40-42.00S 177-12.00W.\n2. CANCEL THIS MSG 241530Z DEC 26.\n",
+"reason": "HAZARDOUS OPERATIONS",
+"source": {
+"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=P&msgSqncNumber=3623&createdOn=26&category=14&output=html",
+"name": "US National Geospatial-Intelligence Agency"
+},
+"updated": "2026-12-07T18:50:53.393Z"
+},
+{
+"areas": [
+[
+[
+-40.8,
+-163.0
+],
+[
+-41.0,
+-158.25
+],
+[
+-42.0,
+-158.3
+],
+[
+-41.8,
+-163.1
+],
+[
+-40.8,
+-163.0
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-24T14:30:00.000Z",
+"start": "2026-12-11T06:00:00.000Z"
+}
+],
+"height": null,
+"id": "nav-warning-HYDROPAC 3624/26",
+"kind": "NAVWARNING",
+"launches": [
+{
+"id": "other-electron-unknown-2026-12",
+"title": "Unknown launch"
+}
+],
+"markers": [],
+"name": "HYDROPAC 3624/26",
+"page": "https://space-notices.com/notice/nav-warning-HYDROPAC%203624%2F26",
+"raw": "070056Z DEC 26\nHYDROPAC 3624/26.\nSOUTH PACIFIC.\n1. HAZARDOUS OPERATIONS, SPACE DEBRIS\n   110600Z TO 241430Z DEC IN AREA BOUND BY\n   40-48.00S 163-00.00W, 41-00.00S 158-15.00W,\n   42-00.00S 158-18.00W, 41-48.00S 163-06.00W.\n2. CANCEL THIS MSG 241530Z DEC 26.\n",
+"reason": "HAZARDOUS OPERATIONS, SPACE DEBRIS",
+"source": {
+"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=P&msgSqncNumber=3624&createdOn=26&category=14&output=html",
+"name": "US National Geospatial-Intelligence Agency"
+},
+"updated": "2026-12-07T18:50:57.812Z"
 },
 {
 "areas": [],
