@@ -111966,6 +111966,7 @@
 "via": "backfill"
 },
 "https://space-notices.com/notice/nav-warning-HYDROPAC%203381%2F26": {
+"gone": "2026-12-08",
 "lastmod": "2026-11-18T20:32:22.058Z",
 "notice": {
 "areas": [
@@ -112436,6 +112437,7 @@
 "via": "backfill"
 },
 "https://space-notices.com/notice/nav-warning-HYDROPAC%203395%2F26": {
+"gone": "2026-12-08",
 "lastmod": "2026-11-24T23:20:36.887Z",
 "notice": {
 "areas": [
@@ -140957,6 +140959,7 @@
 "via": "backfill"
 },
 "https://space-notices.com/notice/nav-warning-NAVAREA%20IV%201115%2F26": {
+"gone": "2026-12-08",
 "lastmod": "2026-11-18T11:34:05.920Z",
 "notice": {
 "areas": [
@@ -141133,6 +141136,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/nav-warning-NAVAREA%20IV%201116%2F26": {
+"gone": "2026-12-08",
 "lastmod": "2026-11-18T20:33:56.282Z",
 "notice": {
 "areas": [
@@ -141331,6 +141335,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/nav-warning-NAVAREA%20IV%201118%2F26": {
+"gone": "2026-12-08",
 "lastmod": "2026-11-24T23:12:58.741Z",
 "notice": {
 "areas": [
@@ -243173,6 +243178,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-LPPO-A6439%2F26": {
+"gone": "2026-12-08",
 "lastmod": "2026-11-10T13:49:16.726Z",
 "notice": {
 "areas": [
@@ -243269,6 +243275,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-LPPO-A6727%2F26": {
+"gone": "2026-12-08",
 "lastmod": "2026-11-23T15:13:21.672Z",
 "notice": {
 "areas": [
@@ -285658,6 +285665,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-SEXX-A2906%2F26": {
+"gone": "2026-12-08",
 "lastmod": "2026-11-18T15:05:26.143Z",
 "notice": {
 "areas": [
@@ -294247,6 +294255,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-TTZP-A1864%2F26": {
+"gone": "2026-12-08",
 "lastmod": "2026-11-19T18:33:30.576Z",
 "notice": {
 "areas": [
@@ -294319,6 +294328,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-TTZP-A1901%2F26": {
+"gone": "2026-12-08",
 "lastmod": "2026-11-23T14:15:30.319Z",
 "notice": {
 "areas": [
@@ -294387,6 +294397,126 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-11-23T14:15:30.319Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-TTZP-A2009%2F26": {
+"lastmod": "2026-12-08T14:06:21.195Z",
+"notice": {
+"areas": [
+[
+[
+10.5,
+-46.5833
+],
+[
+12.5833,
+-48.75
+],
+[
+13.45,
+-48.8
+],
+[
+16.3167,
+-45.3333
+],
+[
+16.3,
+-44.5
+],
+[
+12.4333,
+-40.9
+],
+[
+10.5,
+-46.5833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-15T00:35:00.000Z",
+"start": "2026-12-14T17:30:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-TTZP-A2009/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "other-wallops-rocketlab-blizzard",
+"title": "Rocket Lab Blizzard"
+}
+],
+"markers": [],
+"name": "A2009/26",
+"page": "https://space-notices.com/notice/notam-TTZP-A2009%2F26",
+"raw": "A2009/26 NOTAMN\r\nQ) TTZP/QRDCA/IV/BO/W/000/999/1450N05112W999\r\nA) TTZP\r\nB) 2612141730 C) 2612150035\r\nE) DANGER AREA ACTIVATED WITHIN TTZP DUE TO ROCKET LAB BLIZZARD\r\nLAUNCH. THE PIARCO ACC STRONGLY CAUTIONS AIRCRAFT NOT TO OPERATE\r\nWITHIN THE DANGER AREA BOUNDED BY THE FOLLOWING COORDINATES:\r\n1030N04635W - 1235N04845W - 1327N04848W - 1619N04520W - 1618N04430W\r\n- 1226N04054W - 1030N04635W\r\nBACK UP DATES:261215 TO 261218\r\nF) SFC G) UNL",
+"reason": "ROCKET LAB BLIZZARD LAUNCH",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83364364",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-08T14:06:21.195Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-TTZP-A2010%2F26": {
+"lastmod": "2026-12-08T13:42:45.440Z",
+"notice": {
+"areas": [
+[
+[
+11.6167,
+-51.9833
+],
+[
+11.0667,
+-49.9833
+],
+[
+9.75,
+-50.3333
+],
+[
+9.5,
+-52.55
+],
+[
+11.6167,
+-51.9833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-18T01:10:00.000Z",
+"start": "2026-12-18T00:35:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-TTZP-A2010/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-ariane-62-metop-sg-b1",
+"title": "Metop-SG B1"
+}
+],
+"markers": [],
+"name": "A2010/26",
+"page": "https://space-notices.com/notice/notam-TTZP-A2010%2F26",
+"raw": "A2010/26 NOTAMN\r\nQ) TTZP/QRDCA/IV/BO/W/000/999/1450N05112W999\r\nA) TTZP\r\nB) 2612180035 C) 2612180110\r\nE) DANGER AREA ACTIVATED WITHIN TTZP DUE TO THE ARIANE 6 LAUNCH\r\nVA272. THE PIARCO ACC STRONGLY CAUTIONS AIRCRAFT NOT TO OPERATE\r\nWITHIN THE DANGER AREA BOUNDED BY THE FOLLOWING COORDINATES:\r\n1137N05159W - 1104N04959W - 0945N05020W - 0930N05233W - 1137N05159W.\r\nBACK UP DATES:261219 TO 261227\r\nF) SFC G) UNL",
+"reason": "THE ARIANE 6 LAUNCH VA272",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83364622",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-08T13:42:45.440Z"
 },
 "via": "sitemap"
 },
@@ -311952,6 +312082,70 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-07T11:14:33.517Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZDC-12%2F137-26": {
+"lastmod": "2026-12-08T12:14:17.826Z",
+"notice": {
+"areas": [
+[
+[
+37.9333,
+-75.4167
+],
+[
+37.8333,
+-75.0667
+],
+[
+37.7333,
+-75.0667
+],
+[
+37.55,
+-75.25
+],
+[
+37.7333,
+-75.5
+],
+[
+37.8667,
+-75.5
+],
+[
+37.9333,
+-75.4167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-10T22:15:00.000Z",
+"start": "2026-12-10T18:00:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZDC-12/137-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "other-wallops-popcorn",
+"title": "Popcorn"
+}
+],
+"markers": [],
+"name": "12/137",
+"page": "https://space-notices.com/notice/notam-ZDC-12%2F137-26",
+"raw": "!CARF 12/137 ZDC AIRSPACE DCC POPCORN - WFF STNR ALT RESERVATION WI AN AREA DEFINED AS 375600N0752500W TO 375000N0750400W TO 374400N0750400W TO 373300N0751500W TO 374400N0753000W TO 375200N0753000W TO POINT OF ORIGIN SFC-UNL 2612101800-2612102215",
+"reason": "POPCORN - WFF",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83363469",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-08T12:14:17.826Z"
 },
 "via": "sitemap"
 },
@@ -369711,6 +369905,39 @@
 "name": "City of Starbase"
 },
 "updated": "2026-11-10T18:11:32.079Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/starbase-road-delay-db864bc9-5b47-4df7-ad7a-f3cb14208904": {
+"lastmod": "2026-12-08T14:29:30.985Z",
+"notice": {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-09T10:00:00.000Z",
+"start": "2026-12-09T05:59:00.000Z"
+}
+],
+"height": null,
+"id": "starbase-road-delay-db864bc9-5b47-4df7-ad7a-f3cb14208904",
+"kind": "ROAD_DELAY",
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
+"markers": [],
+"name": "Dec 09 Production -> Pad",
+"page": "https://space-notices.com/notice/starbase-road-delay-db864bc9-5b47-4df7-ad7a-f3cb14208904",
+"raw": "Description: Production to Pad\nDate: December 8 11:59 PM to December 9 4:00 AM",
+"reason": "Production to Pad",
+"source": {
+"link": "https://www.starbase.texas.gov/beach-road-access",
+"name": "City of Starbase"
+},
+"updated": "2026-12-08T14:29:30.985Z"
 },
 "via": "sitemap"
 },
