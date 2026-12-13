@@ -28,7 +28,7 @@ import urllib.request
 
 BASE = "https://space-notices.com"
 SITEMAP_URL = BASE + "/sitemap.xml"
-UA = "OP's LAB Maps / Get_NOTAM (satellite tracking hobby app; contact: iqps.lover@gmail.com)"
+UA = "OP's LAB Maps / Get_NOTAM (satellite tracking hobby app)"
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT_PATH = os.path.join(HERE, "data", "notices.json")
@@ -512,6 +512,7 @@ def main():
     ecache = load_entry_cache()
     etodo = list(entry_pages)
     extra = {}
+    page_of = {}        # 通知URL → その通知が載っている便のページの id（集合）
     epicked = 0
     for url, lastmod in etodo[:MAX_ENTRY_FETCH]:
         try:
@@ -519,6 +520,7 @@ def main():
                 # 打上げのページ側の更新時刻を、その通知の版として使う
                 if extra.get(nu, "") < lastmod:
                     extra[nu] = lastmod
+                page_of.setdefault(nu, set()).add(url.rsplit("/entry/", 1)[1])
             ecache[url] = lastmod
             epicked += 1
         except Exception as e:
@@ -542,6 +544,26 @@ def main():
             continue                      # sitemap 側で見る
         if u not in cache or cache[u].get("lastmod") != lm:
             todo.append((u, lm))
+    # 紐づけが便のページと違う控えも取り直す。
+    # ★サイトは後から紐づけだけを直すことがあり、その時は通知の lastmod が変わらない
+    #   （実測 2026-12-13：照合できた 462 件中 123 件。HYDROPAC 3623/26 は「Unknown launch」のまま
+    #   残っていたが、サイトでは BlackSky Gen-3 6 に直っていた）。
+    #   取り直しても一致しない物（通知の側に便が書かれていない等）を毎回取り続けないよう、
+    #   確かめたページの id を link_seen に控え、ページの側が変わるまで取り直さない
+    queued = {u for u, _ in todo}
+    relink = []
+    for u, pages in page_of.items():
+        v = cache.get(u)
+        if not v or u in queued:
+            continue
+        have = {x.get("id") for x in ((v.get("notice") or {}).get("launches") or [])}
+        if have & pages or v.get("link_seen") == sorted(pages):
+            continue
+        relink.append((_last_end(v.get("notice") or {}) or "9999", u, v.get("lastmod", "")))
+    relink.sort(reverse=True)          # 上限で切れても今と先の便が先に直るように、終わりが遅い順
+    todo += [(u, lm) for _, u, lm in relink]
+    if relink:
+        print("紐づけが便のページと違うので取り直す: %d 件" % len(relink))
     print("取りに行く: %d 件（上限 %d）" % (len(todo), MAX_FETCH))
 
     fetched = failed = 0
@@ -560,6 +582,8 @@ def main():
                           # どこで見つけたか。打上げのページ由来は sitemap に載らないので
                           # 「サイトから消えた」の判定から外す（過去分の取り込みの印は引き継ぐ）
                           "via": "sitemap" if url in known else ("backfill" if prev_via == "backfill" else "entry")}
+            if url in page_of:
+                cache[url]["link_seen"] = sorted(page_of[url])
             fetched += 1
         except Exception as e:
             failed += 1
