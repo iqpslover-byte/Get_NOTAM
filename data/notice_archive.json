@@ -1,5 +1,5 @@
 {
-"count": 3135,
+"count": 3138,
 "notices": [
 {
 "areas": [
@@ -291767,7 +291767,7 @@
 "link": "https://www.starbase.texas.gov/beach-road-access",
 "name": "City of Starbase"
 },
-"updated": "2026-12-12T01:53:31.375Z"
+"updated": "2026-12-12T06:08:31.348Z"
 },
 {
 "areas": [],
@@ -292957,6 +292957,35 @@
 }
 ],
 "height": null,
+"id": "starbase-road-delay-3ea41803-7e40-4161-83e9-cfe1edb3d1b8",
+"kind": "ROAD_DELAY",
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
+"markers": [],
+"name": "Dec 12 Pad -> Production",
+"page": "https://space-notices.com/notice/starbase-road-delay-3ea41803-7e40-4161-83e9-cfe1edb3d1b8",
+"raw": "Description: Pad to Production\nDate: December 12 8:30 AM to December 12 12:30 PM",
+"reason": "Pad to Production",
+"source": {
+"link": "https://www.starbase.texas.gov/beach-road-access",
+"name": "City of Starbase"
+},
+"updated": "2026-12-12T15:48:31.103Z"
+},
+{
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-12T18:30:00.000Z",
+"start": "2026-12-12T14:30:00.000Z"
+}
+],
+"height": null,
 "id": "starbase-road-delay-e19fbc83-7012-444e-91cd-4db4621d83ae",
 "kind": "ROAD_DELAY",
 "launches": [
@@ -294034,6 +294063,78 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-03T05:06:40.975Z"
+},
+{
+"areas": [
+[
+[
+33.1667,
+-120.3333
+],
+[
+34.35,
+-120.6167
+],
+[
+34.65,
+-120.65
+],
+[
+34.6667,
+-120.5167
+],
+[
+34.5667,
+-120.4333
+],
+[
+33.8333,
+-120.25
+],
+[
+33.1667,
+-120.2
+],
+[
+32.35,
+-120.05
+],
+[
+32.3167,
+-120.1
+],
+[
+33.1667,
+-120.3333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-15T04:26:00.000Z",
+"start": "2026-12-15T00:02:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/214-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-ussf-321",
+"title": "USSF-321"
+}
+],
+"markers": [],
+"name": "12/214",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F214-26",
+"raw": "!CARF 12/214 ZLA AIRSPACE DCC SX TH-4 26-80 STNR ALT RESERVATION WI AN AREA DEFINED AS 331000N1202000W TO 342100N1203700W TO 343900N1203900W TO 344000N1203100W TO 343400N1202600W TO 335000N1201500W TO 331000N1201200W TO 322100N1200300W TO 321900N1200600W TO POINT OF ORIGIN SFC-UNL 2612150002-2612150426",
+"reason": "SX TH-4 26-80",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83418019",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-12T13:37:52.237Z"
 },
 {
 "areas": [
@@ -302025,6 +302126,98 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-08-22T22:00:31.501Z"
+},
+{
+"areas": [
+[
+[
+8.1333,
+-49.3333
+],
+[
+8.1,
+-49.3
+],
+[
+7.55,
+-49.95
+],
+[
+7.5833,
+-49.9833
+],
+[
+8.1333,
+-49.3333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-23T10:14:00.000Z",
+"start": "2026-12-23T08:44:00.000Z"
+},
+{
+"end": "2026-12-24T10:14:00.000Z",
+"start": "2026-12-24T08:44:00.000Z"
+},
+{
+"end": "2026-12-25T10:14:00.000Z",
+"start": "2026-12-25T08:44:00.000Z"
+},
+{
+"end": "2026-12-26T10:14:00.000Z",
+"start": "2026-12-26T08:44:00.000Z"
+},
+{
+"end": "2026-12-27T10:14:00.000Z",
+"start": "2026-12-27T08:44:00.000Z"
+},
+{
+"end": "2026-12-28T10:14:00.000Z",
+"start": "2026-12-28T08:44:00.000Z"
+},
+{
+"end": "2026-12-29T10:14:00.000Z",
+"start": "2026-12-29T08:44:00.000Z"
+},
+{
+"end": "2026-12-30T10:14:00.000Z",
+"start": "2026-12-30T08:44:00.000Z"
+},
+{
+"end": "2026-12-31T10:14:00.000Z",
+"start": "2026-12-31T08:44:00.000Z"
+},
+{
+"end": "2027-01-01T10:14:00.000Z",
+"start": "2027-01-01T08:44:00.000Z"
+},
+{
+"end": "2027-01-02T10:14:00.000Z",
+"start": "2027-01-02T08:44:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-SOOO-G0423/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-vega-c-iride-1",
+"title": "IRIDE 1"
+}
+],
+"markers": [],
+"name": "G0423/26",
+"page": "https://space-notices.com/notice/notam-SOOO-G0423%2F26",
+"raw": "G0423/26 NOTAMN\r\nQ) SOOO/QWMLW/IV/BO /W /000/999/0751N04939W027\r\nA) SOOO B) 2612230844 C) 2701021014\r\nD) 0844-1014\r\nE) ELEMENTS FALLOUT AS PART OF ROCKET VEGA(VV31) LAUNCH  :\r\nLATERAL LIMITS (ZA/VV31) :\r\n080800N 0492000W\r\n080600N 0491800W\r\n073300N 0495700W\r\n073500N 0495900W\r\nF) SFC G) UNL",
+"reason": "ELEMENTS FALLOUT AS PART OF ROCKET VEGA(VV31) LAUNCH",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83418529",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-12T14:42:38.478Z"
 },
 {
 "areas": [
