@@ -1,267 +1,7 @@
 {
-"count": 510,
-"generated_utc": "2026-12-13T00:35:39Z",
+"count": 508,
+"generated_utc": "2026-12-13T05:47:06Z",
 "notices": [
-{
-"areas": [
-[
-[
--15.1667,
--170.1833
-],
-[
--23.0167,
--160.2667
-],
-[
--28.8833,
--151.0333
-],
-[
--29.6,
--151.6667
-],
-[
--23.7333,
--160.8833
-],
-[
--15.8833,
--170.7667
-],
-[
--15.1667,
--170.1833
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-11-13T01:00:00.000Z",
-"start": "2026-11-12T19:00:00.000Z"
-}
-],
-"height": null,
-"id": "nav-warning-HYDROPAC 3259/26",
-"kind": "NAVWARNING",
-"launches": [
-{
-"id": "launch-mir-demo-flight",
-"title": "Demo Flight"
-}
-],
-"markers": [],
-"name": "HYDROPAC 3259/26",
-"page": "https://space-notices.com/notice/nav-warning-HYDROPAC%203259%2F26",
-"raw": "091015Z NOV 26\nHYDROPAC 3259/26.\nSOUTH PACIFIC.\nAMERICAN SAMOA.\n1. HAZARDOUS OPERATIONS, SPACE DEBRIS\n   121900Z TO 130100Z NOV \n   IN AREA BOUND BY\n   15-10.98S 170-11.76W, 23-01.26S 160-16.68W,\n   28-53.88S 151-02.76W, 29-36.60S 151-40.62W,\n   23-44.28S 160-53.82W, 15-53.82S 170-46.08W.\n2. CANCEL THIS MSG 130200Z NOV 26.//\n\n",
-"reason": "HAZARDOUS OPERATIONS, SPACE DEBRIS",
-"source": {
-"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=P&msgSqncNumber=3259&createdOn=26&category=14&output=html",
-"name": "US National Geospatial-Intelligence Agency"
-},
-"updated": "2026-11-09T11:33:25.037Z"
-},
-{
-"areas": [
-[
-[
-32.083333,
--119.133333
-],
-[
-32.5,
--119.3
-],
-[
-33.25,
--119.633333
-],
-[
-34.2,
--120.1
-],
-[
-34.516667,
--120.3
-],
-[
-34.666667,
--120.633333
-],
-[
-34.6,
--120.65
-],
-[
-34.45,
--120.616667
-],
-[
-34.316667,
--120.566667
-],
-[
-32.083333,
--119.15
-],
-[
-32.083333,
--119.133333
-]
-],
-[
-[
-30.766667,
--118.25
-],
-[
-31.383333,
--118.783333
-],
-[
-30.433333,
--118.516667
-],
-[
-29.583333,
--118.2
-],
-[
-29.866667,
--117.9
-],
-[
-29.8,
--117.65
-],
-[
-30.766667,
--118.25
-]
-],
-[
-[
-29.033333,
--117.983333
-],
-[
-29.25,
--118.033333
-],
-[
-29.4,
--118.133333
-],
-[
-29.583333,
--118.2
-],
-[
-29.866667,
--117.9
-],
-[
-29.8,
--117.65
-],
-[
-29.6,
--117.266667
-],
-[
-28.833333,
--117.316667
-],
-[
-28.25,
--117.316667
-],
-[
-28.266667,
--117.35
-],
-[
-28.833333,
--117.816667
-],
-[
-29.033333,
--117.983333
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-11-02T06:20:00.000Z",
-"start": "2026-11-02T01:56:00.000Z"
-},
-{
-"end": "2026-11-03T06:06:00.000Z",
-"start": "2026-11-03T01:42:00.000Z"
-},
-{
-"end": "2026-11-04T05:52:00.000Z",
-"start": "2026-11-04T01:28:00.000Z"
-},
-{
-"end": "2026-11-05T05:38:00.000Z",
-"start": "2026-11-05T01:14:00.000Z"
-},
-{
-"end": "2026-11-06T05:24:00.000Z",
-"start": "2026-11-06T01:00:00.000Z"
-},
-{
-"end": "2026-11-07T05:10:00.000Z",
-"start": "2026-11-07T00:46:00.000Z"
-},
-{
-"end": "2026-11-08T04:56:00.000Z",
-"start": "2026-11-08T00:32:00.000Z"
-},
-{
-"end": "2026-11-09T04:43:00.000Z",
-"start": "2026-11-09T00:19:00.000Z"
-},
-{
-"end": "2026-11-10T04:29:00.000Z",
-"start": "2026-11-10T00:05:00.000Z"
-},
-{
-"end": "2026-11-11T04:15:00.000Z",
-"start": "2026-11-10T23:51:00.000Z"
-},
-{
-"end": "2026-11-12T04:01:00.000Z",
-"start": "2026-11-11T23:37:00.000Z"
-},
-{
-"end": "2026-11-13T04:47:00.000Z",
-"start": "2026-11-12T23:23:00.000Z"
-}
-],
-"height": null,
-"id": "lnm-57067",
-"kind": "LNM",
-"launches": [
-{
-"id": "launch-f9-starlink-15-21",
-"title": "Starlink Group 15-21"
-}
-],
-"markers": [],
-"name": "57067",
-"page": "https://space-notices.com/notice/lnm-57067",
-"raw": "$3e",
-"reason": "Hazardous operations will be conducted for Space X R-4 Launch Operations",
-"source": {
-"link": "https://www.navcen.uscg.gov/msi",
-"name": "US Coast Guard"
-},
-"updated": "2026-11-03T18:31:38.352Z"
-},
 {
 "areas": [
 [
@@ -9088,7 +8828,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-11-21T04:15:00.000Z",
@@ -9100,8 +8840,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-long-march-6c-unknown-payload-13270554",
-"title": "Unknown Payload"
+"id": "launch-long-march-6c-4-satellites",
+"title": "4 satellites"
 }
 ],
 "markers": [],
@@ -9140,7 +8880,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-11-21T04:19:00.000Z",
@@ -9152,8 +8892,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-long-march-6c-unknown-payload-13270554",
-"title": "Unknown Payload"
+"id": "launch-long-march-6c-4-satellites",
+"title": "4 satellites"
 }
 ],
 "markers": [],
@@ -9940,7 +9680,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-11-24T10:00:00.000Z",
@@ -9964,7 +9704,7 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-long-march-12-satnet-leo-group-tbd-2",
+"id": "launch-long-march-12-satnet-leo-group-tbd",
 "title": "SatNet LEO Group TBD?"
 }
 ],
@@ -10016,8 +9756,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-long-march-6c-unknown-payload-13270554",
-"title": "Unknown Payload"
+"id": "launch-long-march-6c-4-satellites",
+"title": "4 satellites"
 }
 ],
 "markers": [],
@@ -10068,8 +9808,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-long-march-6c-unknown-payload-13270554",
-"title": "Unknown Payload"
+"id": "launch-long-march-6c-4-satellites",
+"title": "4 satellites"
 }
 ],
 "markers": [],
@@ -10428,8 +10168,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-f9-cygnus-crs-2-ng-25",
-"title": "Cygnus CRS-2 NG-25"
+"id": "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a",
+"title": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)"
 }
 ],
 "markers": [],
@@ -10480,8 +10220,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-f9-cygnus-crs-2-ng-25",
-"title": "Cygnus CRS-2 NG-25"
+"id": "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a",
+"title": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)"
 }
 ],
 "markers": [],
@@ -10548,8 +10288,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-f9-cygnus-crs-2-ng-25",
-"title": "Cygnus CRS-2 NG-25"
+"id": "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a",
+"title": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)"
 }
 ],
 "markers": [],
@@ -10728,8 +10468,8 @@
 "kind": "TFR",
 "launches": [
 {
-"id": "launch-f9-cygnus-crs-2-ng-25",
-"title": "Cygnus CRS-2 NG-25"
+"id": "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a",
+"title": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)"
 }
 ],
 "markers": [],
@@ -10908,8 +10648,8 @@
 "kind": "TFR",
 "launches": [
 {
-"id": "launch-f9-cygnus-crs-2-ng-25",
-"title": "Cygnus CRS-2 NG-25"
+"id": "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a",
+"title": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)"
 }
 ],
 "markers": [],
@@ -10968,8 +10708,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-f9-cygnus-crs-2-ng-25",
-"title": "Cygnus CRS-2 NG-25"
+"id": "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a",
+"title": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)"
 }
 ],
 "markers": [],
@@ -11542,7 +11282,12 @@
 "height": null,
 "id": "nav-warning-HYDROPAC 3202/26",
 "kind": "NAVWARNING",
-"launches": [],
+"launches": [
+{
+"id": "launch-mir-demo-flight",
+"title": "Demo Flight"
+}
+],
 "markers": [],
 "name": "HYDROPAC 3202/26",
 "page": "https://space-notices.com/notice/nav-warning-HYDROPAC%203202%2F26",
@@ -12018,8 +11763,8 @@
 "kind": "INFOPAGE",
 "launches": [
 {
-"id": "launch-f9-cygnus-crs-2-ng-25",
-"title": "Cygnus CRS-2 NG-25"
+"id": "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a",
+"title": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)"
 }
 ],
 "markers": [],
@@ -12074,7 +11819,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-11-30T16:18:00.000Z",
@@ -12086,8 +11831,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-f9-cygnus-crs-2-ng-25",
-"title": "Cygnus CRS-2 NG-25"
+"id": "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a",
+"title": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)"
 }
 ],
 "markers": [],
@@ -12126,7 +11871,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-11-30T16:18:00.000Z",
@@ -12138,8 +11883,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-f9-cygnus-crs-2-ng-25",
-"title": "Cygnus CRS-2 NG-25"
+"id": "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a",
+"title": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)"
 }
 ],
 "markers": [],
@@ -12194,7 +11939,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-11-30T16:18:00.000Z",
@@ -12206,8 +11951,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-f9-cygnus-crs-2-ng-25",
-"title": "Cygnus CRS-2 NG-25"
+"id": "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a",
+"title": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)"
 }
 ],
 "markers": [],
@@ -12374,7 +12119,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-11-30T16:18:00.000Z",
@@ -12386,8 +12131,8 @@
 "kind": "TFR",
 "launches": [
 {
-"id": "launch-f9-cygnus-crs-2-ng-25",
-"title": "Cygnus CRS-2 NG-25"
+"id": "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a",
+"title": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)"
 }
 ],
 "markers": [],
@@ -12554,7 +12299,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-11-30T16:18:00.000Z",
@@ -12566,8 +12311,8 @@
 "kind": "TFR",
 "launches": [
 {
-"id": "launch-f9-cygnus-crs-2-ng-25",
-"title": "Cygnus CRS-2 NG-25"
+"id": "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a",
+"title": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)"
 }
 ],
 "markers": [],
@@ -13309,8 +13054,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-kinetica-1-unknown-payload-8b46d360",
-"title": "Unknown Payload"
+"id": "launch-kinetica-1-tiangang-group-01",
+"title": "Tiangang Group 01"
 }
 ],
 "markers": [],
@@ -13365,8 +13110,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-kinetica-1-unknown-payload-8b46d360",
-"title": "Unknown Payload"
+"id": "launch-kinetica-1-tiangang-group-01",
+"title": "Tiangang Group 01"
 }
 ],
 "markers": [],
@@ -13417,8 +13162,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-kinetica-1-unknown-payload-8b46d360",
-"title": "Unknown Payload"
+"id": "launch-kinetica-1-tiangang-group-01",
+"title": "Tiangang Group 01"
 }
 ],
 "markers": [],
@@ -13561,7 +13306,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-11-29T04:00:00.000Z",
@@ -13581,8 +13326,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-kinetica-1-unknown-payload-8b46d360",
-"title": "Unknown Payload"
+"id": "launch-kinetica-1-tiangang-group-01",
+"title": "Tiangang Group 01"
 }
 ],
 "markers": [],
@@ -13621,7 +13366,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-11-29T04:00:00.000Z",
@@ -13641,8 +13386,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-kinetica-1-unknown-payload-8b46d360",
-"title": "Unknown Payload"
+"id": "launch-kinetica-1-tiangang-group-01",
+"title": "Tiangang Group 01"
 }
 ],
 "markers": [],
@@ -13685,7 +13430,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-11-29T04:00:00.000Z",
@@ -13705,8 +13450,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-kinetica-1-unknown-payload-8b46d360",
-"title": "Unknown Payload"
+"id": "launch-kinetica-1-tiangang-group-01",
+"title": "Tiangang Group 01"
 }
 ],
 "markers": [],
@@ -14054,7 +13799,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-12-01T15:55:00.000Z",
@@ -14066,8 +13811,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-f9-cygnus-crs-2-ng-25",
-"title": "Cygnus CRS-2 NG-25"
+"id": "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a",
+"title": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)"
 }
 ],
 "markers": [],
@@ -14106,7 +13851,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-12-01T15:55:00.000Z",
@@ -14118,8 +13863,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-f9-cygnus-crs-2-ng-25",
-"title": "Cygnus CRS-2 NG-25"
+"id": "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a",
+"title": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)"
 }
 ],
 "markers": [],
@@ -14174,7 +13919,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-12-01T15:55:00.000Z",
@@ -14186,8 +13931,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-f9-cygnus-crs-2-ng-25",
-"title": "Cygnus CRS-2 NG-25"
+"id": "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a",
+"title": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)"
 }
 ],
 "markers": [],
@@ -14354,7 +14099,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-12-01T15:55:00.000Z",
@@ -14366,8 +14111,8 @@
 "kind": "TFR",
 "launches": [
 {
-"id": "launch-f9-cygnus-crs-2-ng-25",
-"title": "Cygnus CRS-2 NG-25"
+"id": "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a",
+"title": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)"
 }
 ],
 "markers": [],
@@ -14534,7 +14279,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-12-01T15:55:00.000Z",
@@ -14546,8 +14291,8 @@
 "kind": "TFR",
 "launches": [
 {
-"id": "launch-f9-cygnus-crs-2-ng-25",
-"title": "Cygnus CRS-2 NG-25"
+"id": "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a",
+"title": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)"
 }
 ],
 "markers": [],
@@ -14838,8 +14583,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-kuaizhou-11-unknown-payload-e2523821",
-"title": "Unknown Payload"
+"id": "launch-kuaizhou-11-dear-6-dear-11",
+"title": "DEAR-6 & DEAR-11"
 }
 ],
 "markers": [],
@@ -14950,8 +14695,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-kuaizhou-11-unknown-payload-e2523821",
-"title": "Unknown Payload"
+"id": "launch-kuaizhou-11-dear-6-dear-11",
+"title": "DEAR-6 & DEAR-11"
 }
 ],
 "markers": [],
@@ -15062,8 +14807,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-kuaizhou-11-unknown-payload-e2523821",
-"title": "Unknown Payload"
+"id": "launch-kuaizhou-11-dear-6-dear-11",
+"title": "DEAR-6 & DEAR-11"
 }
 ],
 "markers": [],
@@ -19198,8 +18943,8 @@
 "kind": "BNM",
 "launches": [
 {
-"id": "launch-f9-cygnus-crs-2-ng-25",
-"title": "Cygnus CRS-2 NG-25"
+"id": "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a",
+"title": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)"
 }
 ],
 "markers": [],
@@ -19251,8 +18996,8 @@
 "kind": "INFOPAGE",
 "launches": [
 {
-"id": "launch-f9-cygnus-crs-2-ng-25",
-"title": "Cygnus CRS-2 NG-25"
+"id": "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a",
+"title": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)"
 }
 ],
 "markers": [],
@@ -19331,8 +19076,8 @@
 "kind": "LNM",
 "launches": [
 {
-"id": "launch-f9-cygnus-crs-2-ng-25",
-"title": "Cygnus CRS-2 NG-25"
+"id": "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a",
+"title": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)"
 }
 ],
 "markers": [],
@@ -19423,8 +19168,8 @@
 "kind": "LNM",
 "launches": [
 {
-"id": "launch-f9-cygnus-crs-2-ng-25",
-"title": "Cygnus CRS-2 NG-25"
+"id": "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a",
+"title": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)"
 }
 ],
 "markers": [],
@@ -19503,8 +19248,8 @@
 "kind": "LNM",
 "launches": [
 {
-"id": "launch-f9-cygnus-crs-2-ng-25",
-"title": "Cygnus CRS-2 NG-25"
+"id": "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a",
+"title": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)"
 }
 ],
 "markers": [],
@@ -19621,8 +19366,8 @@
 "kind": "NAVWARNING",
 "launches": [
 {
-"id": "launch-f9-cygnus-crs-2-ng-25",
-"title": "Cygnus CRS-2 NG-25"
+"id": "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a",
+"title": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)"
 }
 ],
 "markers": [],
@@ -19705,8 +19450,8 @@
 "kind": "NAVWARNING",
 "launches": [
 {
-"id": "launch-f9-cygnus-crs-2-ng-25",
-"title": "Cygnus CRS-2 NG-25"
+"id": "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a",
+"title": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)"
 }
 ],
 "markers": [],
@@ -19781,8 +19526,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-f9-cygnus-crs-2-ng-25",
-"title": "Cygnus CRS-2 NG-25"
+"id": "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a",
+"title": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)"
 }
 ],
 "markers": [],
@@ -19853,8 +19598,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-kuaizhou-11-unknown-payload-e2523821",
-"title": "Unknown Payload"
+"id": "launch-kuaizhou-11-dear-6-dear-11",
+"title": "DEAR-6 & DEAR-11"
 }
 ],
 "markers": [],
@@ -21576,8 +21321,8 @@
 "kind": "LNM",
 "launches": [
 {
-"id": "other-wallops-unknown-2026-12",
-"title": "Unknown launch"
+"id": "other-wallops-popcorn",
+"title": "Popcorn"
 }
 ],
 "markers": [],
@@ -21644,8 +21389,8 @@
 "kind": "LNM",
 "launches": [
 {
-"id": "other-wallops-unknown-2026-12",
-"title": "Unknown launch"
+"id": "other-wallops-popcorn",
+"title": "Popcorn"
 }
 ],
 "markers": [],
@@ -21704,8 +21449,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "other-wallops-unknown-2026-12",
-"title": "Unknown launch"
+"id": "other-wallops-popcorn",
+"title": "Popcorn"
 }
 ],
 "markers": [],
@@ -23063,7 +22808,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-12-09T22:15:00.000Z",
@@ -23075,8 +22820,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "other-wallops-unknown-2026-12",
-"title": "Unknown launch"
+"id": "other-wallops-popcorn",
+"title": "Popcorn"
 }
 ],
 "markers": [],
@@ -23231,8 +22976,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-long-march-4b-unknown-payload-269aaac7",
-"title": "Unknown Payload"
+"id": "launch-long-march-4b-yaogan-56-22-to-27",
+"title": "Yaogan 56-22 to 27"
 }
 ],
 "markers": [],
@@ -24562,8 +24307,8 @@
 "kind": "NAVWARNING",
 "launches": [
 {
-"id": "other-wallops-unknown-2026-12",
-"title": "Unknown launch"
+"id": "other-wallops-popcorn",
+"title": "Popcorn"
 }
 ],
 "markers": [],
@@ -24676,8 +24421,8 @@
 "kind": "NAVWARNING",
 "launches": [
 {
-"id": "other-wallops-unknown-2026-12",
-"title": "Unknown launch"
+"id": "other-wallops-popcorn",
+"title": "Popcorn"
 }
 ],
 "markers": [],
@@ -26815,7 +26560,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-12-13T06:45:00.000Z",
@@ -26827,8 +26572,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-f9-ussf-xxx-th-4",
-"title": "USSF-xxx (\"TH-4\")"
+"id": "launch-f9-ussf-321",
+"title": "USSF-321"
 }
 ],
 "markers": [],
@@ -27618,8 +27363,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "other-wallops-rocketlab-blizzard",
-"title": "Rocket Lab Blizzard"
+"id": "launch-haste-blizzard",
+"title": "Blizzard"
 }
 ],
 "markers": [],
@@ -30665,8 +30410,8 @@
 "kind": "LNM",
 "launches": [
 {
-"id": "other-wallops-unknown-2026-12-14",
-"title": "Unknown launch"
+"id": "launch-haste-blizzard",
+"title": "Blizzard"
 }
 ],
 "markers": [],
@@ -30717,8 +30462,8 @@
 "kind": "LNM",
 "launches": [
 {
-"id": "other-wallops-unknown-2026-12-14",
-"title": "Unknown launch"
+"id": "launch-haste-blizzard",
+"title": "Blizzard"
 }
 ],
 "markers": [],
@@ -30769,8 +30514,8 @@
 "kind": "LNM",
 "launches": [
 {
-"id": "other-wallops-unknown-2026-12-14",
-"title": "Unknown launch"
+"id": "launch-haste-blizzard",
+"title": "Blizzard"
 }
 ],
 "markers": [],
@@ -30821,8 +30566,8 @@
 "kind": "LNM",
 "launches": [
 {
-"id": "other-wallops-unknown-2026-12-14",
-"title": "Unknown launch"
+"id": "launch-haste-blizzard",
+"title": "Blizzard"
 }
 ],
 "markers": [],
@@ -30862,8 +30607,8 @@
 "kind": "INFOPAGE",
 "launches": [
 {
-"id": "other-wallops-rocketlab-blizzard",
-"title": "Rocket Lab Blizzard"
+"id": "launch-haste-blizzard",
+"title": "Blizzard"
 }
 ],
 "markers": [],
@@ -31216,8 +30961,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-f9-ussf-xxx-th-4",
-"title": "USSF-xxx (\"TH-4\")"
+"id": "launch-f9-ussf-321",
+"title": "USSF-321"
 }
 ],
 "markers": [],
@@ -31822,8 +31567,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-f9-ussf-xxx-th-4",
-"title": "USSF-xxx (\"TH-4\")"
+"id": "launch-f9-ussf-321",
+"title": "USSF-321"
 }
 ],
 "markers": [],
@@ -31950,7 +31695,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-12-13T06:43:00.000Z",
@@ -31982,8 +31727,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-f9-ussf-xxx-th-4",
-"title": "USSF-xxx (\"TH-4\")"
+"id": "launch-f9-ussf-321",
+"title": "USSF-321"
 }
 ],
 "markers": [],
@@ -34120,8 +33865,8 @@
 "kind": "NAVWARNING",
 "launches": [
 {
-"id": "other-electron-unknown-2026-12",
-"title": "Unknown launch"
+"id": "launch-electron-blacksky-gen-3-6",
+"title": "BlackSky Gen-3 6"
 }
 ],
 "markers": [],
@@ -34172,8 +33917,8 @@
 "kind": "NAVWARNING",
 "launches": [
 {
-"id": "other-electron-unknown-2026-12",
-"title": "Unknown launch"
+"id": "launch-electron-blacksky-gen-3-6",
+"title": "BlackSky Gen-3 6"
 }
 ],
 "markers": [],
@@ -35823,7 +35568,12 @@
 "height": "85.3 meters",
 "id": "oeaaa-2025-ASW-12868-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
 "markers": [
 [
 25.9859,
@@ -36540,7 +36290,12 @@
 "height": "181.4 meters",
 "id": "oeaaa-2025-ASO-25444-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.534689,
@@ -36569,7 +36324,12 @@
 "height": "126.5 meters",
 "id": "oeaaa-2025-ASO-25446-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.534884,
@@ -36666,7 +36426,12 @@
 "height": "91.4 meters",
 "id": "oeaaa-2026-ASO-3766-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.431547,
@@ -36695,7 +36460,12 @@
 "height": "91.4 meters",
 "id": "oeaaa-2026-ASO-5824-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.432528,
@@ -36724,7 +36494,12 @@
 "height": "91.4 meters",
 "id": "oeaaa-2026-ASO-5882-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.434164,
@@ -36753,7 +36528,12 @@
 "height": "91.4 meters",
 "id": "oeaaa-2026-ASO-5884-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.434156,
@@ -36782,7 +36562,12 @@
 "height": "160 meters",
 "id": "oeaaa-2026-ASO-11256-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.475862,
@@ -36879,7 +36664,12 @@
 "height": "228.6 meters",
 "id": "oeaaa-2026-ASO-15525-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.477398,
@@ -36908,7 +36698,12 @@
 "height": "228.6 meters",
 "id": "oeaaa-2026-ASO-15529-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.477728,
@@ -36937,7 +36732,12 @@
 "height": "228.6 meters",
 "id": "oeaaa-2026-ASO-15535-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.474687,
@@ -36966,7 +36766,12 @@
 "height": "228.6 meters",
 "id": "oeaaa-2026-ASO-15559-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.475089,
@@ -37029,7 +36834,12 @@
 "height": "198.1 meters",
 "id": "oeaaa-2026-ASO-11466-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.46975,
@@ -37092,7 +36902,12 @@
 "height": "106.7 meters",
 "id": "oeaaa-2026-ASO-7697-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.451472,
@@ -37155,7 +36970,12 @@
 "height": "85.3 meters",
 "id": "oeaaa-2026-ASO-14915-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.521564,
@@ -37184,7 +37004,12 @@
 "height": "106.7 meters",
 "id": "oeaaa-2026-ASO-10996-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.451194,
@@ -37439,7 +37264,7 @@
 "kind": "ADP_LINK_FILE",
 "launches": [
 {
-"id": "launch-ed83366c-872c-4484-97c1-bc74832304fc",
+"id": "launch-starship-flight-12",
 "title": "Flight 12"
 }
 ],
@@ -37776,7 +37601,7 @@
 "kind": "ADP_LINK_FILE",
 "launches": [
 {
-"id": "launch-ac897b9f-44d2-4ff4-8416-1a0a076e98a2",
+"id": "launch-starship-flight-13",
 "title": "Flight 13"
 }
 ],
@@ -37943,7 +37768,7 @@
 "kind": "ADP_LINK_FILE",
 "launches": [
 {
-"id": "launch-ed83366c-872c-4484-97c1-bc74832304fc",
+"id": "launch-starship-flight-12",
 "title": "Flight 12"
 }
 ],
@@ -38450,7 +38275,7 @@
 "kind": "ADP_LINK_FILE",
 "launches": [
 {
-"id": "launch-ac897b9f-44d2-4ff4-8416-1a0a076e98a2",
+"id": "launch-starship-flight-13",
 "title": "Flight 13"
 }
 ],
@@ -38497,7 +38322,7 @@
 "kind": "BNM",
 "launches": [
 {
-"id": "launch-41699701-2ef4-4b0c-ac9d-6757820cde87",
+"id": "launch-sls-block-1-artemis-ii",
 "title": "Artemis II"
 }
 ],
@@ -39102,7 +38927,12 @@
 "height": "116.4 meters",
 "id": "oeaaa-2025-ASW-12237-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
 "markers": [
 [
 25.986431,
@@ -39126,7 +38956,12 @@
 "height": "145.1 meters",
 "id": "oeaaa-2025-ASW-13942-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
 "markers": [
 [
 25.997061,
@@ -39150,7 +38985,12 @@
 "height": "147.8 meters",
 "id": "oeaaa-2026-ASO-12842-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.608239,
@@ -39174,7 +39014,12 @@
 "height": "47.2 meters",
 "id": "oeaaa-2026-ASO-15005-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.508817,
@@ -39198,7 +39043,12 @@
 "height": "47.2 meters",
 "id": "oeaaa-2026-ASO-15006-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.508669,
@@ -39222,7 +39072,12 @@
 "height": "47.2 meters",
 "id": "oeaaa-2026-ASO-15007-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.508511,
@@ -39246,7 +39101,12 @@
 "height": "47.2 meters",
 "id": "oeaaa-2026-ASO-15008-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.508639,
@@ -39270,7 +39130,12 @@
 "height": "167.6 meters",
 "id": "oeaaa-2026-ASO-15013-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.466042,
@@ -39294,7 +39159,12 @@
 "height": "217.9 meters",
 "id": "oeaaa-2026-ASO-15270-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.476383,
@@ -39318,7 +39188,12 @@
 "height": "83.8 meters",
 "id": "oeaaa-2026-ASO-15272-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.476383,
@@ -39342,7 +39217,12 @@
 "height": "64 meters",
 "id": "oeaaa-2026-ASO-16893-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.501183,
@@ -39366,7 +39246,12 @@
 "height": "147.8 meters",
 "id": "oeaaa-2026-ASO-326-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.534871,
@@ -39390,7 +39275,12 @@
 "height": "97.5 meters",
 "id": "oeaaa-2026-ASO-5088-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.601367,
@@ -39414,7 +39304,12 @@
 "height": "97.5 meters",
 "id": "oeaaa-2026-ASO-5630-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.546181,
@@ -39438,7 +39333,12 @@
 "height": "45.7 meters",
 "id": "oeaaa-2026-ASO-8890-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-cape-canaveral-construction",
+"title": "Cape Canaveral"
+}
+],
 "markers": [
 [
 28.451401,
@@ -39462,7 +39362,12 @@
 "height": "117.3 meters",
 "id": "oeaaa-2026-ASW-6838-OE",
 "kind": "OEAAA",
-"launches": [],
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
 "markers": [
 [
 25.98525,
@@ -39738,7 +39643,7 @@
 "updated": "2026-10-12T14:08:59.809Z"
 }
 ],
-"pending": 12,
+"pending": 26,
 "source": "space-notices.com",
 "source_url": "https://space-notices.com",
 "total_known": 4061
