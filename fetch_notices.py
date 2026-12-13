@@ -16,6 +16,7 @@ FAA tfr.faa.gov（fetch_notam.py）が米国の TFR しか持たないのに対�
 """
 import datetime
 import gzip
+import html as htmllib
 import json
 import math
 import os
@@ -48,6 +49,8 @@ KEEP_DAYS = int(os.environ.get("NOTICES_KEEP_DAYS", "30"))   # 終了後この�
 PUSH_RE = re.compile(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)', re.S)
 LOC_RE = re.compile(r"<loc>(.*?)</loc>\s*(?:<image:image>.*?</image:image>\s*)*"
                     r"(?:<lastmod>(.*?)</lastmod>)?", re.S)
+# 便のページの題名「BlackSky Gen-3 6 - Electron | Space Notices」の便名の部分（最後の " - 機体名" を除く）
+TITLE_RE = re.compile(r"<title>(.*?)(?: - (?:(?! - )[^|<])*)? \| Space Notices</title>", re.S)
 NOTICE_IN_PAGE_RE = re.compile(r"/notice/[A-Za-z0-9%\-]+")
 
 
@@ -513,14 +516,20 @@ def main():
     etodo = list(entry_pages)
     extra = {}
     page_of = {}        # 通知URL → その通知が載っている便のページの id（集合）
+    page_title = {}     # 便のページの id → 便名
     epicked = 0
     for url, lastmod in etodo[:MAX_ENTRY_FETCH]:
         try:
-            for nu in notices_in_entry(_get(url)):
+            page = _get(url)
+            slug = url.rsplit("/entry/", 1)[1]
+            m = TITLE_RE.search(page)
+            if m:
+                page_title[slug] = htmllib.unescape(m.group(1)).strip()
+            for nu in notices_in_entry(page):
                 # 打上げのページ側の更新時刻を、その通知の版として使う
                 if extra.get(nu, "") < lastmod:
                     extra[nu] = lastmod
-                page_of.setdefault(nu, set()).add(url.rsplit("/entry/", 1)[1])
+                page_of.setdefault(nu, set()).add(slug)
             ecache[url] = lastmod
             epicked += 1
         except Exception as e:
@@ -589,6 +598,20 @@ def main():
             failed += 1
             print("  ! %s : %s" % (url, e), file=sys.stderr)
         time.sleep(SLEEP)
+
+    # 取り直しても通知のページの便が古いままの物がある（便のページは USSF-491・通知のページは USSF-xxx ("R-8") など）。
+    # 便のページの方を正とする
+    fixed = 0
+    for u, pages in page_of.items():
+        n = (cache.get(u) or {}).get("notice")
+        if not n or {x.get("id") for x in (n.get("launches") or [])} & pages:
+            continue
+        ls = [{"id": p, "title": page_title[p]} for p in sorted(pages) if page_title.get(p)]
+        if ls:
+            n["launches"] = ls
+            fixed += 1
+    if fixed:
+        print("便のページに合わせて紐づけを直した: %d 件" % fixed)
 
     # 一度取ったものは消さない。サイトから消えたら、消えた日の印だけ付ける。
     # ★打上げのページで見つけたものは sitemap に載っていないだけなので「消えた」ではない
