@@ -6546,6 +6546,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/bnm-CGD-SE%20BNM%209082-26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-27T14:44:19.234Z",
 "link_seen": [
 "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a"
@@ -14831,6 +14832,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/bnm-CGD-SW%20BNM%209158-26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-23T18:08:19.045Z",
 "notice": {
 "areas": [
@@ -18009,6 +18011,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-cadenaois-advisory-2903": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-23T15:46:13.684Z",
 "link_seen": [
 "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a"
@@ -18812,6 +18815,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-cygnus-ng-25": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-24T10:27:15.450Z",
 "link_seen": [
 "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a"
@@ -19227,6 +19231,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-r-7": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-29T12:38:35.999Z",
 "notice": {
 "areas": [],
@@ -28882,7 +28887,7 @@
 "markers": [],
 "name": "57067",
 "page": "https://space-notices.com/notice/lnm-57067",
-"raw": "$3f",
+"raw": "$40",
 "reason": "Hazardous operations will be conducted for Space X R-4 Launch Operations",
 "source": {
 "link": "https://www.navcen.uscg.gov/msi",
@@ -31851,6 +31856,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/lnm-58973": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-23T17:48:36.440Z",
 "notice": {
 "areas": [
@@ -32185,6 +32191,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/lnm-59120": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-27T15:48:34.843Z",
 "link_seen": [
 "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a"
@@ -32272,6 +32279,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/lnm-59121": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-27T16:00:35.565Z",
 "link_seen": [
 "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a"
@@ -32371,6 +32379,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/lnm-59123": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-27T16:16:33.451Z",
 "link_seen": [
 "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a"
@@ -114900,6 +114909,7 @@
 "via": "backfill"
 },
 "https://space-notices.com/notice/nav-warning-HYDROPAC%203461%2F26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-24T23:15:56.113Z",
 "notice": {
 "areas": [
@@ -114992,6 +115002,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/nav-warning-HYDROPAC%203462%2F26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-24T23:16:28.057Z",
 "link_seen": [
 "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a"
@@ -144636,6 +144647,7 @@
 "via": "backfill"
 },
 "https://space-notices.com/notice/nav-warning-NAVAREA%20IV%201141%2F26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-24T23:11:58.366Z",
 "link_seen": [
 "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a"
@@ -260812,6 +260824,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-MMFR-B4735%2F26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-20T21:00:26.288Z",
 "notice": {
 "areas": [
@@ -272497,6 +272510,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NTTT-A1517%2F26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-23T20:43:23.072Z",
 "link_seen": [
 "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a"
@@ -272580,6 +272594,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NTTT-A1518%2F26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-23T20:57:21.984Z",
 "notice": {
 "areas": [
@@ -272664,6 +272679,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NTTT-A1527%2F26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-24T19:11:23.131Z",
 "notice": {
 "areas": [
@@ -272904,6 +272920,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NTTT-A1556%2F26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-29T07:12:22.745Z",
 "notice": {
 "areas": [
@@ -278852,6 +278869,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NZZO-B5727%2F26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-24T01:54:22.021Z",
 "link_seen": [
 "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a"
@@ -293089,6 +293107,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-SCIZ-W4084%2F26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-20T18:20:22.561Z",
 "notice": {
 "areas": [
@@ -321290,6 +321309,73 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/notam-ZDC-12%2F246-26": {
+"lastmod": "2026-12-13T14:59:25.312Z",
+"link_seen": [
+"launch-haste-blizzard"
+],
+"notice": {
+"areas": [
+[
+[
+37.85,
+-75.5167
+],
+[
+37.9167,
+-75.35
+],
+[
+37.9667,
+-74.8667
+],
+[
+37.6333,
+-74.8667
+],
+[
+37.55,
+-75.0333
+],
+[
+37.7,
+-75.5167
+],
+[
+37.85,
+-75.5167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-16T23:15:00.000Z",
+"start": "2026-12-16T17:30:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZDC-12/246-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-haste-blizzard",
+"title": "Blizzard"
+}
+],
+"markers": [],
+"name": "12/246",
+"page": "https://space-notices.com/notice/notam-ZDC-12%2F246-26",
+"raw": "!CARF 12/246 ZDC AIRSPACE DCC BLIZZARD - WFF STNR ALT RESERVATION AREA A WI AN AREA DEFINED AS 375100N0753100W TO 375500N0752100W TO 375800N0745200W TO 373800N0745200W TO 373300N0750200W TO 374200N0753100W TO POINT OF ORIGIN SFC-UNL 2612161730-2612162315",
+"reason": "BLIZZARD - WFF",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83427771",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-13T14:59:25.312Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/notam-ZGSD-G5051%2F26": {
 "gone": "2026-11-12",
 "lastmod": "2026-11-12T08:05:05.606Z",
@@ -333422,6 +333508,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZJX-11%2F349-26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-27T12:14:39.993Z",
 "link_seen": [
 "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a"
@@ -333497,6 +333584,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZJX-11%2F370-26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-28T11:24:32.039Z",
 "link_seen": [
 "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a"
@@ -333572,6 +333660,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZJX-11%2F377-26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-29T11:08:41.390Z",
 "link_seen": [
 "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a"
@@ -344145,6 +344234,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F343-26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-26T11:56:27.307Z",
 "notice": {
 "areas": [
@@ -344225,6 +344315,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F344-26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-26T11:56:17.750Z",
 "notice": {
 "areas": [
@@ -344281,6 +344372,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F352-26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-27T12:14:34.404Z",
 "notice": {
 "areas": [
@@ -344361,6 +344453,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F353-26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-27T12:14:17.569Z",
 "notice": {
 "areas": [
@@ -344657,6 +344750,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F369-26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-28T11:20:25.760Z",
 "notice": {
 "areas": [
@@ -344737,6 +344831,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F373-26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-28T11:20:17.552Z",
 "notice": {
 "areas": [
@@ -344793,6 +344888,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F379-26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-29T11:26:17.633Z",
 "notice": {
 "areas": [
@@ -344849,6 +344945,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F380-26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-29T11:26:25.270Z",
 "notice": {
 "areas": [
@@ -364435,6 +364532,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZMA-11%2F350-26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-27T12:14:49.158Z",
 "link_seen": [
 "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a"
@@ -364494,6 +364592,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZMA-11%2F367-26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-28T11:24:38.568Z",
 "link_seen": [
 "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a"
@@ -364553,6 +364652,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZMA-11%2F378-26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-29T11:38:37.553Z",
 "link_seen": [
 "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a"
@@ -365486,6 +365586,65 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-13T10:49:47.110Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZNY-12%2F242-26": {
+"lastmod": "2026-12-13T14:59:06.640Z",
+"link_seen": [
+"launch-haste-blizzard"
+],
+"notice": {
+"areas": [
+[
+[
+36.6833,
+-71.7667
+],
+[
+34.6,
+-69.2167
+],
+[
+33.5333,
+-70.1
+],
+[
+35.5833,
+-72.6667
+],
+[
+36.6833,
+-71.7667
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-16T23:15:00.000Z",
+"start": "2026-12-16T17:30:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZNY-12/242-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-haste-blizzard",
+"title": "Blizzard"
+}
+],
+"markers": [],
+"name": "12/242",
+"page": "https://space-notices.com/notice/notam-ZNY-12%2F242-26",
+"raw": "!CARF 12/242 ZNY AIRSPACE DCC BLIZZARD - WFF STNR ALT RESERVATION AREA B WI AN AREA DEFINED AS 364100N0714600W TO 343600N0691300W TO 333200N0700600W TO 353500N0724000W TO POINT OF ORIGIN SFC-UNL 2612161730-2612162315",
+"reason": "BLIZZARD - WFF",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83427754",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-13T14:59:06.640Z"
 },
 "via": "sitemap"
 },
@@ -368873,6 +369032,65 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-10T14:53:35.821Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZSHA-A6505%2F26": {
+"lastmod": "2026-12-14T03:01:06.559Z",
+"link_seen": [
+"launch-kinetica-1-unknown-payload-987c220c"
+],
+"notice": {
+"areas": [
+[
+[
+34.4,
+121.8667
+],
+[
+34.2167,
+121.6167
+],
+[
+34.4333,
+121.3833
+],
+[
+34.6167,
+121.65
+],
+[
+34.4,
+121.8667
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-16T04:28:00.000Z",
+"start": "2026-12-16T03:12:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZSHA-A6505/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-kinetica-1-unknown-payload-987c220c",
+"title": "Unknown Payload"
+}
+],
+"markers": [],
+"name": "A6505/26",
+"page": "https://space-notices.com/notice/notam-ZSHA-A6505%2F26",
+"raw": "A6505/26 NOTAMN\r\nQ)ZSHA/QRDCA/IV/BO/W/000/999/3425N12138E012\r\nA)ZSHA B)2612160312 C)2612160428 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\r\nN3424E12152-N3413E12137-N3426E12123-N3437E12139, \r\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL",
+"reason": "A TEMPORARY DANGER AREA",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83432708",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-14T03:01:06.559Z"
 },
 "via": "sitemap"
 },
@@ -377902,6 +378120,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZWY-11%2F351-26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-27T12:14:56.580Z",
 "link_seen": [
 "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a"
@@ -377977,6 +378196,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZWY-11%2F368-26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-28T11:20:45.489Z",
 "link_seen": [
 "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a"
@@ -378052,6 +378272,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZWY-11%2F376-26": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-29T11:08:27.851Z",
 "link_seen": [
 "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a"
@@ -378369,6 +378590,124 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-13T10:49:30.675Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZWY-12%2F244-26": {
+"lastmod": "2026-12-13T14:59:31.264Z",
+"link_seen": [
+"launch-haste-blizzard"
+],
+"notice": {
+"areas": [
+[
+[
+36.6833,
+-71.7667
+],
+[
+34.6,
+-69.2167
+],
+[
+33.5333,
+-70.1
+],
+[
+35.5833,
+-72.6667
+],
+[
+36.6833,
+-71.7667
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-16T23:15:00.000Z",
+"start": "2026-12-16T17:30:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZWY-12/244-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-haste-blizzard",
+"title": "Blizzard"
+}
+],
+"markers": [],
+"name": "12/244",
+"page": "https://space-notices.com/notice/notam-ZWY-12%2F244-26",
+"raw": "!CARF 12/244 ZWY AIRSPACE DCC BLIZZARD - WFF STNR ALT RESERVATION AREA B WI AN AREA DEFINED AS 364100N0714600W TO 343600N0691300W TO 333200N0700600W TO 353500N0724000W TO POINT OF ORIGIN AREA OUTSIDE US CONTROLLED AIRSPACE IS FOR INFO ONLY SFC-UNL 2612161730-2612162315",
+"reason": "BLIZZARD - WFF",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83427772",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-13T14:59:31.264Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZWY-12%2F245-26": {
+"lastmod": "2026-12-13T14:59:15.312Z",
+"link_seen": [
+"launch-haste-blizzard"
+],
+"notice": {
+"areas": [
+[
+[
+31.5833,
+-64.4167
+],
+[
+26.9167,
+-58.6833
+],
+[
+25.2833,
+-59.9
+],
+[
+29.9167,
+-65.8167
+],
+[
+31.5833,
+-64.4167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-16T23:15:00.000Z",
+"start": "2026-12-16T17:30:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZWY-12/245-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-haste-blizzard",
+"title": "Blizzard"
+}
+],
+"markers": [],
+"name": "12/245",
+"page": "https://space-notices.com/notice/notam-ZWY-12%2F245-26",
+"raw": "!CARF 12/245 ZWY AIRSPACE DCC BLIZZARD - WFF STNR ALT RESERVATION AREA C WI AN AREA DEFINED AS 313500N0642500W TO 265500N0584100W TO 251700N0595400W TO 295500N0654900W TO POINT OF ORIGIN AREA OUTSIDE US CONTROLLED AIRSPACE IS FOR INFO ONLY SFC-UNL 2612161730-2612162315",
+"reason": "BLIZZARD - WFF",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83427770",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-13T14:59:15.312Z"
 },
 "via": "sitemap"
 },
@@ -392970,6 +393309,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/tfr-ZJX-6%2F9857": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-27T00:32:41.549Z",
 "link_seen": [
 "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a"
@@ -393157,6 +393497,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/tfr-ZJX-6%2F9859": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-27T00:32:44.095Z",
 "link_seen": [
 "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a"
@@ -393344,6 +393685,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/tfr-ZJX-6%2F9862": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-27T00:33:51.307Z",
 "link_seen": [
 "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a"
@@ -403200,6 +403542,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/tfr-ZMA-6%2F9856": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-27T00:31:55.227Z",
 "link_seen": [
 "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a"
@@ -403387,6 +403730,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/tfr-ZMA-6%2F9860": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-27T00:32:50.161Z",
 "link_seen": [
 "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a"
@@ -403574,6 +403918,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/tfr-ZMA-6%2F9861": {
+"gone": "2026-12-14",
 "lastmod": "2026-11-27T00:32:55.197Z",
 "link_seen": [
 "launch-f9-cygnus-crs-2-ng-25-ss-james-jim-a"
