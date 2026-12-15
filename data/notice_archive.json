@@ -1,5 +1,5 @@
 {
-"count": 3126,
+"count": 3143,
 "notices": [
 {
 "areas": [
@@ -277851,166 +277851,6 @@
 "areas": [
 [
 [
-6.7833,
-108.6
-],
-[
-6.6833,
-109.0667
-],
-[
-5.6167,
-108.8
-],
-[
-5.7333,
-108.35
-],
-[
-6.7833,
-108.6
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-01T02:13:00.000Z",
-"start": "2026-12-01T01:40:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-WSJC-A3591/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-kinetica-1-tiangang-group-01",
-"title": "Tiangang Group 01"
-}
-],
-"markers": [],
-"name": "A3591/26",
-"page": "https://space-notices.com/notice/notam-WSJC-A3591%2F26",
-"raw": "A3591/26 NOTAMN\r\nQ)WSJC/QRALW/IV/BO/W/000/999/0621N10844E037\r\nA)WSJC B)2612010140 C)2612010213\r\nE)UNBURNED DEBRIS EXPECTED TO FALL WI\r\n0647N10836E-0641N10904E-0537N10848E-0544N10821E-0647N10836E\r\nDUE TO AEROSPACE FLT ACT BY CHINA. RMK/ATS ROUTE L625 BTN GUTUP AND\r\nAKMON NOT AVBL.\r\nF)SFC G)UNL",
-"reason": "UNBURNED DEBRIS EXPECTED TO FALL DUE TO AEROSPACE FLT ACT BY CHINA",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83198781",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-11-24T14:09:50.638Z"
-},
-{
-"areas": [
-[
-[
-6.9333,
-108.6
-],
-[
-6.8167,
-109.1
-],
-[
-5.75,
-108.8333
-],
-[
-5.8667,
-108.3833
-],
-[
-6.9333,
-108.6333
-],
-[
-6.9333,
-108.6
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-01T02:28:00.000Z",
-"start": "2026-12-01T01:41:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-WSJC-A3590/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-kinetica-1-tiangang-group-01",
-"title": "Tiangang Group 01"
-}
-],
-"markers": [],
-"name": "A3590/26",
-"page": "https://space-notices.com/notice/notam-WSJC-A3590%2F26",
-"raw": "A3590/26 NOTAMN\r\nQ)WSJC/QRALW/IV/BO/W/000/999/0621N10844E037\r\nA)WSJC B)2612010141 C)2612010228\r\nE)UNBURNED DEBRIS EXPECTED TO FALL WI\r\n0656N10836E-0649N10906E-0545N10850E-0552N10823E-0656N10838E\r\nDUE TO AEROSPACE FLT ACT BY CHINA. RMK/ATS ROUTE L625 BTN GUTUP AND\r\nAKMON NOT AVBL.\r\nF)SFC G)UNL",
-"reason": "UNBURNED DEBRIS EXPECTED TO FALL WI",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83198768",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-11-24T14:09:53.291Z"
-},
-{
-"areas": [
-[
-[
--38.6667,
-95.7167
-],
-[
--38.8333,
-96.3833
-],
-[
--42.2667,
-94.9
-],
-[
--42.1,
-94.2167
-],
-[
--38.6667,
-95.7167
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-01T02:30:00.000Z",
-"start": "2026-12-01T01:42:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-YMMM-F4755/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-kinetica-1-tiangang-group-01",
-"title": "Tiangang Group 01"
-}
-],
-"markers": [],
-"name": "F4755/26",
-"page": "https://space-notices.com/notice/notam-YMMM-F4755%2F26",
-"raw": "F4755/26 NOTAMN\r\nQ) YMMM/QWMLW/IV/BO/W/000/999/4028S09519E120\r\nA) YMMM\r\nB) 2612010142 C) 2612010230\r\nE) CHINESE AEROSPACE FLIGHT ACTIVITIES WILL TAKE PLACE\r\nFLW RECEIVED FROM CIVIL AVIATION ADMINISTRATION OF CHINA:\r\nDUE TO AEROSPACE FLIGHT ACTIVITIES, THE FLIGHT SAFETY OF THE AIRCRAFT\r\nIN THE FOLLOWING AREA MAY BE AFFECTED:\r\n3840S09543E, 3850S09623E, 4216S09454E, 4206S09413E.\r\nF) SFC G) UNL",
-"reason": "CHINESE AEROSPACE FLIGHT ACTIVITIES WILL TAKE PLACE",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83195542",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-11-26T11:52:02.114Z"
-},
-{
-"areas": [
-[
-[
 36.6,
 97.8167
 ],
@@ -278058,242 +277898,6 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-11-26T11:52:02.114Z"
-},
-{
-"areas": [
-[
-[
-38.75,
-88.9667
-],
-[
-39.2167,
-88.1833
-],
-[
-39.45,
-88.4167
-],
-[
-38.9833,
-89.2
-],
-[
-38.75,
-88.9667
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-01T03:40:00.000Z",
-"start": "2026-12-01T02:15:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-ZWUQ-A6239/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-kinetica-1-tiangang-group-01",
-"title": "Tiangang Group 01"
-}
-],
-"markers": [],
-"name": "A6239/26",
-"page": "https://space-notices.com/notice/notam-ZWUQ-A6239%2F26",
-"raw": "A6239/26 NOTAMN\r\nQ)ZWUQ/QRDCA/IV/BO/W/000/999/3906N08842E025\r\nA)ZWUQ B)2612010215 C)2612010340 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\r\nN384521E0885852-N391349E0881104-N392754E0882511-N385933E0891242, \r\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL",
-"reason": "A TEMPORARY DANGER AREA",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83229193",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-11-27T09:26:23.804Z"
-},
-{
-"areas": [
-[
-[
-5.7,
-108.8833
-],
-[
-5.8,
-108.45
-],
-[
-6.85,
-108.7
-],
-[
-6.75,
-109.15
-],
-[
-5.7,
-108.8833
-]
-]
-],
-"cancelled": true,
-"dates": [
-{
-"end": "2026-11-29T04:00:00.000Z",
-"start": "2026-11-29T01:00:00.000Z"
-},
-{
-"end": "2026-11-30T04:00:00.000Z",
-"start": "2026-11-30T01:00:00.000Z"
-},
-{
-"end": "2026-12-01T04:00:00.000Z",
-"start": "2026-12-01T01:00:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-WSJC-A3532/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-kinetica-1-tiangang-group-01",
-"title": "Tiangang Group 01"
-}
-],
-"markers": [],
-"name": "A3532/26",
-"page": "https://space-notices.com/notice/notam-WSJC-A3532%2F26",
-"raw": "A3532/26 NOTAMN\r\nQ)WSJC/QRALW/IV/BO/W/000/999/0617N10848E036\r\nA)WSJC B)2611290100 C)2612010400\r\nD)NOV 29 30 0100-0400, DEC 01 0100-0400\r\nE)UNBURNED DEBRIS EXPECTED TO FALL WI\r\n0542N10853E-0548N10827E-0651N10842E-0645N10909E-0542N10853E\r\nDUE TO AEROSPACE FLT ACT BY CHINA. RMK/ATS ROUTE L625 BTN GUTUP AND\r\nAKMON NOT AVBL.\r\nF)SFC G)UNL",
-"reason": "UNBURNED DEBRIS EXPECTED TO FALL WI DUE TO AEROSPACE FLT ACT BY CHINA",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83141689",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-11-20T11:42:12.393Z"
-},
-{
-"areas": [
-[
-[
-5.5,
-108.8333
-],
-[
-5.6167,
-108.4
-],
-[
-6.65,
-108.65
-],
-[
-6.55,
-109.1
-],
-[
-5.5,
-108.8333
-]
-]
-],
-"cancelled": true,
-"dates": [
-{
-"end": "2026-11-29T04:00:00.000Z",
-"start": "2026-11-29T01:00:00.000Z"
-},
-{
-"end": "2026-11-30T04:00:00.000Z",
-"start": "2026-11-30T01:00:00.000Z"
-},
-{
-"end": "2026-12-01T04:00:00.000Z",
-"start": "2026-12-01T01:00:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-WSJC-A3533/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-kinetica-1-tiangang-group-01",
-"title": "Tiangang Group 01"
-}
-],
-"markers": [],
-"name": "A3533/26",
-"page": "https://space-notices.com/notice/notam-WSJC-A3533%2F26",
-"raw": "A3533/26 NOTAMN\r\nQ)WSJC/QRALW/IV/BO/W/000/999/0605N10845E036\r\nA)WSJC B)2611290100 C)2612010400\r\nD)NOV 29 30 0100-0400, DEC 01 0100-0400\r\nE)UNBURNED DEBRIS EXPECTED TO FALL WI\r\n0530N10850E-0537N10824E-0639N10839E-0633N10906E-0530N10850E DUE TO\r\nAEROSPACE FLT ACT BY CHINA. RMK/ATS ROUTE L625 BTN GUTUP AND AKMON\r\nNOT AVBL.\r\nF)SFC G)UNL",
-"reason": "UNBURNED DEBRIS EXPECTED TO FALL DUE TO AEROSPACE FLT ACT BY CHINA",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83141719",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-11-20T11:42:06.229Z"
-},
-{
-"areas": [
-[
-[
--39.75,
-95.6
-],
-[
--41.55,
-95.2167
-],
-[
--41.3833,
-94.5333
-],
-[
--37.95,
-95.9833
-],
-[
--38.1167,
-96.6333
-],
-[
--39.75,
-95.6
-]
-]
-],
-"cancelled": true,
-"dates": [
-{
-"end": "2026-11-29T04:00:00.000Z",
-"start": "2026-11-29T01:00:00.000Z"
-},
-{
-"end": "2026-11-30T04:00:00.000Z",
-"start": "2026-11-30T01:00:00.000Z"
-},
-{
-"end": "2026-12-01T04:00:00.000Z",
-"start": "2026-12-01T01:00:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-YMMM-E4399/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-kinetica-1-tiangang-group-01",
-"title": "Tiangang Group 01"
-}
-],
-"markers": [],
-"name": "E4399/26",
-"page": "https://space-notices.com/notice/notam-YMMM-E4399%2F26",
-"raw": "E4399/26 NOTAMN\r\nQ) YMMM/QRDCA/IV/BO/W/000/999/3941S09524E120\r\nA) YMMM\r\nB) 2611290100 C) 2612010400\r\nD) DAILY 0100-0400\r\nE) TEMPO DANGER AREA ACT\r\nDUE CHINESE AEROSPACE FLIGHT ACTIVITIES\r\nFLW RECEIVED FM CIVIL AVIATION ADMINISTRATION OF CHINA:\r\nTHE FLIGHT SAFETY OF ACFT MAY BE AFFECTED IN THE FOLLOWING &apos;AREA TZ&apos;\r\nAREA BOUNDED BY: \r\n3945S 09536E - 4133S 09513E - 4123S 09432E - \r\n3757S 09559E - 3807S 09638E - 3945S 09536E\r\nF) SFC G) UNL",
-"reason": "DUE CHINESE AEROSPACE FLIGHT ACTIVITIES",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83153577",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-11-20T10:59:44.328Z"
 },
 {
 "areas": [
@@ -290213,7 +289817,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-12-15T04:46:00.000Z",
@@ -290238,7 +289842,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83401093",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-11T04:44:07.063Z"
+"updated": "2026-12-14T22:12:43.299Z"
 },
 {
 "areas": [
@@ -291325,7 +290929,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83447398",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-14T16:18:33.296Z"
+"updated": "2026-12-14T22:12:35.948Z"
 },
 {
 "areas": [
@@ -292379,6 +291983,66 @@
 "areas": [
 [
 [
+10.5,
+-46.5833
+],
+[
+12.5833,
+-48.75
+],
+[
+13.45,
+-48.8
+],
+[
+16.3167,
+-45.3333
+],
+[
+16.3,
+-44.5
+],
+[
+12.4333,
+-40.9
+],
+[
+10.5,
+-46.5833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-17T00:35:00.000Z",
+"start": "2026-12-16T17:30:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-TTZP-A2078/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-haste-blizzard",
+"title": "Blizzard"
+}
+],
+"markers": [],
+"name": "A2078/26",
+"page": "https://space-notices.com/notice/notam-TTZP-A2078%2F26",
+"raw": "A2078/26 NOTAMN\r\nQ) TTZP/QRDCA/IV/BO/W/000/999/1450N05112W999\r\nA) TTZP\r\nB) 2612161730 C) 2612170035\r\nE) DANGER AREA ACTIVATED WITHIN TTZP DUE TO ROCKET LAB BLIZZARD\r\nLAUNCH. THE PIARCO ACC STRONGLY CAUTIONS AIRCRAFT NOT TO OPERATE\r\nWITHIN THE DANGER AREA BOUNDED BY THE FOLLOWING COORDINATES:\r\n1030N04635W - 1235N04845W - 1327N04848W - 1619N04520W - 1618N04430W\r\n- 1226N04054W - 1030N04635W\r\nBACK UP DATES: 261217\r\nF) SFC G) UNL",
+"reason": "ROCKET LAB BLIZZARD LAUNCH",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83456510",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-15T12:13:42.964Z"
+},
+{
+"areas": [
+[
+[
 40.2833,
 101.9333
 ],
@@ -292582,6 +292246,134 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-14T11:58:18.105Z"
+},
+{
+"areas": [
+[
+[
+32.7167,
+-119.5167
+],
+[
+32.75,
+-119.4667
+],
+[
+33.2167,
+-119.65
+],
+[
+34.1167,
+-120.1167
+],
+[
+34.5667,
+-120.3833
+],
+[
+34.6667,
+-120.5
+],
+[
+34.65,
+-120.6333
+],
+[
+34.5333,
+-120.6333
+],
+[
+34.3333,
+-120.5333
+],
+[
+32.9,
+-119.7
+],
+[
+32.7167,
+-119.5167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-17T06:43:00.000Z",
+"start": "2026-12-17T02:21:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/272-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-ussf-491",
+"title": "USSF-491"
+}
+],
+"markers": [],
+"name": "12/272",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F272-26",
+"raw": "!CARF 12/272 ZLA AIRSPACE DCC SX R-8 26-81 STNR ALT RESERVATION \nAREA A WI AN AREA DEFINED AS 324300N1193100W TO 324500N1192800W TO 331300N1193900W TO 340700N1200700W TO 343400N1202300W TO 344000N1203000W TO 343900N1203800W TO 343200N1203800W TO 342000N1203200W TO 325400N1194200W TO POINT OF ORIGIN SFC-UNL 2612170221-2612170643",
+"reason": "SX R-8 26-81",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83448840",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-15T00:04:12.323Z"
+},
+{
+"areas": [
+[
+[
+32.45,
+-119.3833
+],
+[
+32.5,
+-119.3167
+],
+[
+31.7333,
+-118.8333
+],
+[
+31.6333,
+-119.05
+],
+[
+32.45,
+-119.3833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-17T06:45:00.000Z",
+"start": "2026-12-17T02:21:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/273-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-ussf-491",
+"title": "USSF-491"
+}
+],
+"markers": [],
+"name": "12/273",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F273-26",
+"raw": "!CARF 12/273 ZLA AIRSPACE DCC SX R-8 26-81 STNR ALT RESERVATION \nAREA B WI AN AREA DEFINED AS 322700N1192300W TO 323000N1191900W TO 314400N1185000W TO 313800N1190300W TO POINT OF ORIGIN SFC-UNL 2612170221-2612170645",
+"reason": "SX R-8 26-81",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83448859",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-15T00:04:00.876Z"
 },
 {
 "areas": [
@@ -293739,6 +293531,222 @@
 "areas": [
 [
 [
+37.85,
+-75.5167
+],
+[
+37.9167,
+-75.35
+],
+[
+37.9667,
+-74.8667
+],
+[
+37.6333,
+-74.8667
+],
+[
+37.55,
+-75.0333
+],
+[
+37.7,
+-75.5167
+],
+[
+37.85,
+-75.5167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-17T23:15:00.000Z",
+"start": "2026-12-17T17:30:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZDC-12/279-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-haste-blizzard",
+"title": "Blizzard"
+}
+],
+"markers": [],
+"name": "12/279",
+"page": "https://space-notices.com/notice/notam-ZDC-12%2F279-26",
+"raw": "!CARF 12/279 ZDC AIRSPACE DCC BLIZZARD - WFF STNR ALT RESERVATION \nAREA A WI AN AREA DEFINED AS 375100N0753100W TO 375500N0752100W TO 375800N0745200W TO 373800N0745200W TO 373300N0750200W TO 374200N0753100W TO POINT OF ORIGIN SFC-UNL 2612171730-2612172315",
+"reason": "BLIZZARD - WFF",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83455755",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-15T11:26:39.214Z"
+},
+{
+"areas": [
+[
+[
+36.6833,
+-71.7667
+],
+[
+34.6,
+-69.2167
+],
+[
+33.5333,
+-70.1
+],
+[
+35.5833,
+-72.6667
+],
+[
+36.6833,
+-71.7667
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-17T23:15:00.000Z",
+"start": "2026-12-17T17:30:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZNY-12/283-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-haste-blizzard",
+"title": "Blizzard"
+}
+],
+"markers": [],
+"name": "12/283",
+"page": "https://space-notices.com/notice/notam-ZNY-12%2F283-26",
+"raw": "!CARF 12/283 ZNY AIRSPACE DCC BLIZZARD - WFF STNR ALT RESERVATION \nAREA B WI AN AREA DEFINED AS 364100N0714600W TO 343600N0691300W TO 333200N0700600W TO 353500N0724000W TO POINT OF ORIGIN SFC-UNL 2612171730-2612172315",
+"reason": "BLIZZARD - WFF",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83455772",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-15T11:26:51.032Z"
+},
+{
+"areas": [
+[
+[
+31.5833,
+-64.4167
+],
+[
+26.9167,
+-58.6833
+],
+[
+25.2833,
+-59.9
+],
+[
+29.9167,
+-65.8167
+],
+[
+31.5833,
+-64.4167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-17T23:15:00.000Z",
+"start": "2026-12-17T17:30:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZWY-12/281-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-haste-blizzard",
+"title": "Blizzard"
+}
+],
+"markers": [],
+"name": "12/281",
+"page": "https://space-notices.com/notice/notam-ZWY-12%2F281-26",
+"raw": "!CARF 12/281 ZWY AIRSPACE DCC BLIZZARD - WFF STNR ALT RESERVATION AREA C WI AN AREA DEFINED AS 313500N0642500W TO 265500N0584100W TO 251700N0595400W TO 295500N0654900W TO POINT OF ORIGIN AREA OUTSIDE US CONTROLLED AIRSPACE IS FOR INFO ONLY SFC-UNL 2612171730-2612172315",
+"reason": "BLIZZARD - WFF",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83455744",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-15T11:26:30.779Z"
+},
+{
+"areas": [
+[
+[
+36.6833,
+-71.7667
+],
+[
+34.6,
+-69.2167
+],
+[
+33.5333,
+-70.1
+],
+[
+35.5833,
+-72.6667
+],
+[
+36.6833,
+-71.7667
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-17T23:15:00.000Z",
+"start": "2026-12-17T17:30:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZWY-12/282-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-haste-blizzard",
+"title": "Blizzard"
+}
+],
+"markers": [],
+"name": "12/282",
+"page": "https://space-notices.com/notice/notam-ZWY-12%2F282-26",
+"raw": "!CARF 12/282 ZWY AIRSPACE DCC BLIZZARD - WFF STNR ALT RESERVATION \nAREA B WI AN AREA DEFINED AS 364100N0714600W TO 343600N0691300W TO 333200N0700600W TO 353500N0724000W TO POINT OF ORIGIN AREA OUTSIDE US CONTROLLED AIRSPACE IS FOR INFO ONLY SFC-UNL 2612171730-2612172315",
+"reason": "BLIZZARD - WFF",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83455764",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-15T11:26:43.823Z"
+},
+{
+"areas": [
+[
+[
 37.95,
 -75.45
 ],
@@ -293912,10 +293920,6 @@
 "cancelled": false,
 "dates": [
 {
-"end": "2026-12-16T00:34:00.000Z",
-"start": "2026-12-15T17:30:00.000Z"
-},
-{
 "end": "2026-12-17T00:34:00.000Z",
 "start": "2026-12-16T17:30:00.000Z"
 },
@@ -293936,13 +293940,13 @@
 "markers": [],
 "name": "Cadena OIS Advisory 2934",
 "page": "https://space-notices.com/notice/infopage-cadenaois-advisory-2934",
-"raw": "Backup Launch Day\t15 DEC\t1730Z-0034Z\nBackup Launch Day\t16 DEC\t1730Z-0034Z\nBackup Launch Day\t17 DEC\t1730Z-0034Z\n",
+"raw": "Backup Launch Day\t16 DEC\t1730Z-0034Z\nBackup Launch Day\t17 DEC\t1730Z-0034Z\n",
 "reason": "Rocket Lab Blizzard",
 "source": {
 "link": "https://compass.atfm.aero/vpublic_anspdetail.jsp?view=4",
 "name": "Cadena OIS"
 },
-"updated": "2026-12-14T12:54:57.079Z"
+"updated": "2026-12-15T14:46:57.242Z"
 },
 {
 "areas": [],
@@ -294221,6 +294225,134 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-08T13:42:45.440Z"
+},
+{
+"areas": [
+[
+[
+32.7167,
+-119.5167
+],
+[
+32.75,
+-119.4667
+],
+[
+33.2167,
+-119.65
+],
+[
+34.1167,
+-120.1167
+],
+[
+34.5667,
+-120.3833
+],
+[
+34.6667,
+-120.5
+],
+[
+34.65,
+-120.6333
+],
+[
+34.5333,
+-120.6333
+],
+[
+34.3333,
+-120.5333
+],
+[
+32.9,
+-119.7
+],
+[
+32.7167,
+-119.5167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-18T06:29:00.000Z",
+"start": "2026-12-18T02:07:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/288-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-ussf-491",
+"title": "USSF-491"
+}
+],
+"markers": [],
+"name": "12/288",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F288-26",
+"raw": "!CARF 12/288 ZLA AIRSPACE DCC SX R-8 26-81 STNR ALT RESERVATION AREA A WI AN AREA DEFINED AS 324300N1193100W TO 324500N1192800W TO 331300N1193900W TO 340700N1200700W TO 343400N1202300W TO 344000N1203000W TO 343900N1203800W TO 343200N1203800W TO 342000N1203200W TO 325400N1194200W TO POINT OF ORIGIN SFC-UNL 2612180207-2612180629",
+"reason": "SX R-8 26-81",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83455854",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-15T12:14:11.993Z"
+},
+{
+"areas": [
+[
+[
+32.45,
+-119.3833
+],
+[
+32.5,
+-119.3167
+],
+[
+31.7333,
+-118.8333
+],
+[
+31.6333,
+-119.05
+],
+[
+32.45,
+-119.3833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-18T06:31:00.000Z",
+"start": "2026-12-18T02:07:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/287-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-ussf-491",
+"title": "USSF-491"
+}
+],
+"markers": [],
+"name": "12/287",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F287-26",
+"raw": "!CARF 12/287 ZLA AIRSPACE DCC SX R-8 26-81 STNR ALT RESERVATION AREA B WI AN AREA DEFINED AS 322700N1192300W TO 323000N1191900W TO 314400N1185000W TO 313800N1190300W TO POINT OF ORIGIN SFC-UNL 2612180207-2612180631",
+"reason": "SX R-8 26-81",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83455829",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-15T12:14:05.099Z"
 },
 {
 "areas": [],
@@ -295298,6 +295430,134 @@
 "updated": "2026-12-09T13:41:35.093Z"
 },
 {
+"areas": [
+[
+[
+32.7167,
+-119.5167
+],
+[
+32.75,
+-119.4667
+],
+[
+33.2167,
+-119.65
+],
+[
+34.1167,
+-120.1167
+],
+[
+34.5667,
+-120.3833
+],
+[
+34.6667,
+-120.5
+],
+[
+34.65,
+-120.6333
+],
+[
+34.5333,
+-120.6333
+],
+[
+34.3333,
+-120.5333
+],
+[
+32.9,
+-119.7
+],
+[
+32.7167,
+-119.5167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-19T06:16:00.000Z",
+"start": "2026-12-19T01:54:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/293-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-ussf-491",
+"title": "USSF-491"
+}
+],
+"markers": [],
+"name": "12/293",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F293-26",
+"raw": "!CARF 12/293 ZLA AIRSPACE DCC SX R-8 26-81 STNR ALT RESERVATION AREA A WI AN AREA DEFINED AS 324300N1193100W TO 324500N1192800W TO 331300N1193900W TO 340700N1200700W TO 343400N1202300W TO 344000N1203000W TO 343900N1203800W TO 343200N1203800W TO 342000N1203200W TO 325400N1194200W TO POINT OF ORIGIN SFC-UNL 2612190154-2612190616",
+"reason": "SX R-8 26-81",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83457720",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-15T13:32:47.579Z"
+},
+{
+"areas": [
+[
+[
+32.45,
+-119.3833
+],
+[
+32.5,
+-119.3167
+],
+[
+31.7333,
+-118.8333
+],
+[
+31.6333,
+-119.05
+],
+[
+32.45,
+-119.3833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-19T06:18:00.000Z",
+"start": "2026-12-19T01:54:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/294-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-ussf-491",
+"title": "USSF-491"
+}
+],
+"markers": [],
+"name": "12/294",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F294-26",
+"raw": "!CARF 12/294 ZLA AIRSPACE DCC SX R-8 26-81 STNR ALT RESERVATION \nAREA B WI AN AREA DEFINED AS 322700N1192300W TO 323000N1191900W TO 314400N1185000W TO 313800N1190300W TO POINT OF ORIGIN SFC-UNL 2612190154-2612190618",
+"reason": "SX R-8 26-81",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83457751",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-15T13:32:45.127Z"
+},
+{
 "areas": [],
 "cancelled": false,
 "dates": [
@@ -295413,6 +295673,96 @@
 "name": "US Coast Guard"
 },
 "updated": "2026-12-07T19:22:02.292Z"
+},
+{
+"areas": [
+[
+[
+14.8167,
+-64.8833
+],
+[
+12.3833,
+-59.6667
+],
+[
+11.0833,
+-57.1
+],
+[
+10.3,
+-57.0167
+],
+[
+11.35,
+-61.0833
+],
+[
+11.5833,
+-61.6
+],
+[
+12.5167,
+-63.4333
+],
+[
+14.8167,
+-64.8833
+]
+],
+[
+[
+11.8833,
+-57.1833
+],
+[
+10.7667,
+-55.05
+],
+[
+9.2,
+-55.4833
+],
+[
+9.6,
+-57.0
+],
+[
+10.1333,
+-57.0
+],
+[
+11.8833,
+-57.1833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-21T00:35:00.000Z",
+"start": "2026-12-20T21:00:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-TTZP-A2079/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "A2079/26",
+"page": "https://space-notices.com/notice/notam-TTZP-A2079%2F26",
+"raw": "A2079/26 NOTAMN\r\nQ) TTZP/QRDCA/IV/BO/W/000/999/1450N05112W999\r\nA) TTZP\r\nB) 2612202100 C) 2612210035\r\nE) DANGER AREA ACTIVATED WITHIN TTZP DUE TO THE SPACE X STARSHIP\r\nFLIGHT 16 LAUNCH. THE PIARCO ACC STRONGLY CAUTIONS AIRCRAFT NOT TO\r\nOPERATE WITHIN THE FOLLOWING AREAS:\r\nAREA 1 CONTINENTAL: 1449N06453W - 1223N05940W - 1105N05706W -\r\n1018N05701W - 1121N06105W - 1135N06136W - 1231N06326W - 1449N06453W\r\nAREA 2 OCEANIC: 1153N05711W - 1046N05503W - 0912N05529W -\r\n0936N05700W - 1008N05700W - 1153N05711W\r\nBACK UP DATES: 261221 261222 261223\r\nF) SFC G) UNL",
+"reason": "DANGER AREA ACTIVATED WITHIN TTZP DUE TO THE SPACE X STARSHIP FLIGHT 16 LAUNCH.",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83456692",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-15T12:22:43.317Z"
 },
 {
 "areas": [],
@@ -295900,6 +296250,186 @@
 "name": "US Coast Guard"
 },
 "updated": "2026-12-09T18:00:47.740Z"
+},
+{
+"areas": [
+[
+[
+32.0833,
+-119.1333
+],
+[
+32.5,
+-119.3
+],
+[
+33.25,
+-119.6333
+],
+[
+34.2,
+-120.1
+],
+[
+34.5167,
+-120.3
+],
+[
+34.6667,
+-120.6333
+],
+[
+34.6,
+-120.65
+],
+[
+34.45,
+-120.6167
+],
+[
+34.3167,
+-120.5667
+],
+[
+32.0833,
+-119.15
+],
+[
+32.0833,
+-119.1333
+]
+],
+[
+[
+30.7667,
+-118.25
+],
+[
+31.3833,
+-118.7833
+],
+[
+30.4333,
+-118.5167
+],
+[
+29.5833,
+-118.2
+],
+[
+29.8667,
+-117.9
+],
+[
+29.8,
+-117.65
+],
+[
+30.7667,
+-118.25
+]
+],
+[
+[
+29.0333,
+-117.9833
+],
+[
+29.25,
+-118.0333
+],
+[
+29.4,
+-118.1333
+],
+[
+29.5833,
+-118.2
+],
+[
+29.8667,
+-117.9
+],
+[
+29.8,
+-117.65
+],
+[
+29.6,
+-117.2667
+],
+[
+28.8333,
+-117.3167
+],
+[
+28.25,
+-117.3167
+],
+[
+28.2667,
+-117.35
+],
+[
+28.8333,
+-117.8167
+],
+[
+29.0333,
+-117.9833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-16T06:59:00.000Z",
+"start": "2026-12-16T02:35:00.000Z"
+},
+{
+"end": "2026-12-17T06:45:00.000Z",
+"start": "2026-12-17T02:21:00.000Z"
+},
+{
+"end": "2026-12-18T06:31:00.000Z",
+"start": "2026-12-18T02:07:00.000Z"
+},
+{
+"end": "2026-12-19T06:18:00.000Z",
+"start": "2026-12-19T01:54:00.000Z"
+},
+{
+"end": "2026-12-20T06:04:00.000Z",
+"start": "2026-12-20T01:40:00.000Z"
+},
+{
+"end": "2026-12-21T05:50:00.000Z",
+"start": "2026-12-21T01:26:00.000Z"
+},
+{
+"end": "2026-12-22T05:36:00.000Z",
+"start": "2026-12-22T01:12:00.000Z"
+}
+],
+"height": null,
+"id": "nav-warning-NAVAREA XII 880/26",
+"kind": "NAVWARNING",
+"launches": [
+{
+"id": "launch-f9-ussf-491",
+"title": "USSF-491"
+}
+],
+"markers": [],
+"name": "NAVAREA XII 880/26",
+"page": "https://space-notices.com/notice/nav-warning-NAVAREA%20XII%20880%2F26",
+"raw": "091745Z DEC 26\nNAVAREA XII 880/26.\nNORTH PACIFIC.\nCALIFORNIA.\n1. HAZARDOUS OPERATIONS, ROCKET LAUNCHING:\n   A. 160235Z TO 160658Z DEC, ALTERNATE\n      170221Z TO 170644Z, 180207Z TO 180630Z,\n      190154Z TO 190617Z, 200140Z TO 200603Z,\n      210126Z TO 210549Z AND \n      220112Z TO 220535Z DEC IN AREA BOUND BY\n      32-05.00N 119-08.00W, 32-30.00N 119-18.00W,\n      33-15.00N 119-38.00W, 34-12.00N 120-06.00W,\n      34-31.00N 120-18.00W, 34-40.00N 120-38.00W,\n      34-36.00N 120-39.00W, 34-27.00N 120-37.00W,\n      34-19.00N 120-34.00W, 32-05.00N 119-09.00W.\n   B.160235Z TO 160659Z DEC, ALTERNATE\n      170221Z TO 170645Z, 180207Z TO 180631Z,\n      190154Z TO 190618Z, 200140Z TO 200604Z,\n      210126Z TO 210550Z AND \n      220112Z TO 220536Z DEC IN AREA BOUND BY\n      30-46.00N 118-15.00W, 31-23.00N 118-47.00W,\n      30-26.00N 118-31.00W, 29-35.00N 118-12.00W,\n      29-52.00N 117-54.00W, 29-48.00N 117-39.00W.\n   C. 160235Z TO 160718Z DEC, ALTERNATE\n      170221Z TO 170704Z, 180207Z TO 180650Z,\n      190154Z TO 190637Z, 200140Z TO 200623Z,\n      210126Z TO 210609Z AND \n      220112Z TO 220555Z DEC IN AREA BOUND BY\n      29-02.00N 117-59.00W, 29-15.00N 118-02.00W,\n      29-24.00N 118-08.00W, 29-35.00N 118-12.00W,\n      29-52.00N 117-54.00W, 29-48.00N 117-39.00W,\n      29-36.00N 117-16.00W, 28-50.00N 117-19.00W,\n      28-15.00N 117-19.00W, 28-16.00N 117-21.00W,\n      28-50.00N 117-49.00W.\n2. CANCEL THIS MSG 220655Z DEC 26.",
+"reason": "HAZARDOUS OPERATIONS, ROCKET LAUNCHING",
+"source": {
+"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=12&msgSqncNumber=880&createdOn=26&category=14&output=html",
+"name": "US National Geospatial-Intelligence Agency"
+},
+"updated": "2026-12-15T15:20:41.179Z"
 },
 {
 "areas": [
@@ -297867,6 +298397,98 @@
 "areas": [
 [
 [
+-41.2833,
+83.6167
+],
+[
+-47.35,
+100.3167
+],
+[
+-50.4667,
+120.1333
+],
+[
+-49.9167,
+141.0333
+],
+[
+-52.6333,
+140.0333
+],
+[
+-53.1167,
+119.0
+],
+[
+-50.0,
+99.1833
+],
+[
+-44.0,
+82.75
+],
+[
+-41.2833,
+83.6167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-19T14:30:00.000Z",
+"start": "2026-12-19T11:14:00.000Z"
+},
+{
+"end": "2026-12-20T14:03:00.000Z",
+"start": "2026-12-20T10:47:00.000Z"
+},
+{
+"end": "2026-12-21T13:41:00.000Z",
+"start": "2026-12-21T10:25:00.000Z"
+},
+{
+"end": "2026-12-22T13:26:00.000Z",
+"start": "2026-12-22T10:10:00.000Z"
+},
+{
+"end": "2026-12-23T12:59:00.000Z",
+"start": "2026-12-23T09:43:00.000Z"
+},
+{
+"end": "2026-12-24T12:37:00.000Z",
+"start": "2026-12-24T09:21:00.000Z"
+},
+{
+"end": "2026-12-25T12:22:00.000Z",
+"start": "2026-12-25T09:06:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-YMMM-F5117/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-amazon-leo-lf-04",
+"title": "Amazon Leo (LF-04)"
+}
+],
+"markers": [],
+"name": "F5117/26",
+"page": "https://space-notices.com/notice/notam-YMMM-F5117%2F26",
+"raw": "F5117/26 NOTAMN\r\nQ) YMMM/QWMLW/IV/BO/W/000/999/5248S11202E999\r\nA) YMMM\r\nB) 2612191114 C) 2612251222\r\nD) 2612191114 TO 2612191430\r\n   2612201047 TO 2612201403\r\n   2612211025 TO 2612211341\r\n   2612221010 TO 2612221326\r\n   2612230943 TO 2612231259\r\n   2612240921 TO 2612241237\r\n   2612250906 TO 2612251222\r\nE) ROCKET LAUNCH WILL TAKE PLACE\r\nFLW RECEIVED FROM GOVERNMENT OF UNITED STATES OF AMERICA:\r\nHAZARDOUS OPS WILL BE CONDUCTED FOR ATMOSPHERIC RE-ENTRY AND\r\nSPLASHDOWN OF SPACEX KF-4 ROCKET STAGE 2 RE-ENTRY WI THE FOLLOWING\r\nAREA:\r\n4117S 08337E\r\n4721S 10019E\r\n5028S 12008E\r\n4955S 14102E\r\n5238S 14002E\r\n5307S 11900E\r\n5000S 09911E \r\n4400S 08245E TO BEGINNING\r\nF) SFC G) UNL",
+"reason": "ATMOSPHERIC RE-ENTRY AND SPLASHDOWN OF SPACEX KF-4 ROCKET STAGE 2 RE-ENTRY",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83451651",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-15T04:37:35.463Z"
+},
+{
+"areas": [
+[
+[
 32.083333,
 -119.133333
 ],
@@ -298042,6 +298664,186 @@
 "name": "US Coast Guard"
 },
 "updated": "2026-12-14T18:30:33.619Z"
+},
+{
+"areas": [
+[
+[
+32.0833,
+-119.1333
+],
+[
+32.5,
+-119.3
+],
+[
+33.25,
+-119.6333
+],
+[
+34.2,
+-120.1
+],
+[
+34.5167,
+-120.3
+],
+[
+34.6667,
+-120.6333
+],
+[
+34.6,
+-120.65
+],
+[
+34.45,
+-120.6167
+],
+[
+34.3167,
+-120.5667
+],
+[
+32.0833,
+-119.15
+],
+[
+32.0833,
+-119.1333
+]
+],
+[
+[
+30.7667,
+-118.25
+],
+[
+31.3833,
+-118.7833
+],
+[
+30.4333,
+-118.5167
+],
+[
+29.5833,
+-118.2
+],
+[
+29.8667,
+-117.9
+],
+[
+29.8,
+-117.65
+],
+[
+30.7667,
+-118.25
+]
+],
+[
+[
+29.0333,
+-117.9833
+],
+[
+29.25,
+-118.0333
+],
+[
+29.4,
+-118.1333
+],
+[
+29.5833,
+-118.2
+],
+[
+29.8667,
+-117.9
+],
+[
+29.8,
+-117.65
+],
+[
+29.6,
+-117.2667
+],
+[
+28.8333,
+-117.3167
+],
+[
+28.25,
+-117.3167
+],
+[
+28.2667,
+-117.35
+],
+[
+28.8333,
+-117.8167
+],
+[
+29.0333,
+-117.9833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-19T20:59:00.000Z",
+"start": "2026-12-19T16:35:00.000Z"
+},
+{
+"end": "2026-12-21T01:09:00.000Z",
+"start": "2026-12-20T20:45:00.000Z"
+},
+{
+"end": "2026-12-22T00:54:00.000Z",
+"start": "2026-12-21T20:30:00.000Z"
+},
+{
+"end": "2026-12-23T00:40:00.000Z",
+"start": "2026-12-22T20:16:00.000Z"
+},
+{
+"end": "2026-12-24T00:26:00.000Z",
+"start": "2026-12-23T20:02:00.000Z"
+},
+{
+"end": "2026-12-25T00:11:00.000Z",
+"start": "2026-12-24T19:47:00.000Z"
+},
+{
+"end": "2026-12-25T23:57:00.000Z",
+"start": "2026-12-25T19:33:00.000Z"
+}
+],
+"height": null,
+"id": "nav-warning-NAVAREA XII 887/26",
+"kind": "NAVWARNING",
+"launches": [
+{
+"id": "launch-f9-starlink-15-21",
+"title": "Starlink Group 15-21"
+}
+],
+"markers": [],
+"name": "NAVAREA XII 887/26",
+"page": "https://space-notices.com/notice/nav-warning-NAVAREA%20XII%20887%2F26",
+"raw": "122122Z DEC 26\nNAVAREA XII 887/26.\nNORTH PACIFIC.\nCALIFORNIA.\n1. HAZARDOUS OPERATIONS, ROCKET LAUNCHING:\n   A. 191635Z TO 192058Z DEC, ALTERNATE\n      202045Z TO 210108Z, 212030Z TO 220053Z,\n      222016Z TO 230039Z, 232002Z TO 240025Z,\n      241947Z TO 250010Z AND \n      251933Z TO 252356Z DEC IN AREA BOUND BY\n      32-05.00N 119-08.00W, 32-30.00N 119-18.00W,\n      33-15.00N 119-38.00W, 34-12.00N 120-06.00W,\n      34-31.00N 120-18.00W, 34-40.00N 120-38.00W,\n      34-36.00N 120-39.00W, 34-27.00N 120-37.00W,\n      34-19.00N 120-34.00W, 32-05.00N 119-09.00W.\n   B. 191635Z TO 192059Z DEC, ALTERNATE\n      202045Z TO 210109Z, 212030Z TO 220054Z,\n      222016Z TO 230040Z, 232002Z TO 240026Z,\n      241947Z TO 250011Z AND \n      251933Z TO 252357Z DEC IN AREA BOUND BY\n      30-46.00N 118-15.00W, 31-23.00N 118-47.00W,\n      30-26.00N 118-31.00W, 29-35.00N 118-12.00W,\n      29-52.00N 117-54.00W, 29-48.00N 117-39.00W.\n   C. 191635Z TO 192118Z DEC, ALTERNATE\n      202045Z TO 210128Z, 212030Z TO 220113Z,\n      222016Z TO 230059Z, 232002Z TO 240045Z,\n      241947Z TO 250030Z AND \n      251933Z TO 260016Z DEC IN AREA BOUND BY\n      29-02.00N 117-59.00W, 29-15.00N 118-02.00W,\n      29-24.00N 118-08.00W, 29-35.00N 118-12.00W,\n      29-52.00N 117-54.00W, 29-48.00N 117-39.00W,\n      29-36.00N 117-16.00W, 28-50.00N 117-19.00W,\n      28-15.00N 117-19.00W, 28-16.00N 117-21.00W,\n      28-50.00N 117-49.00W.\n2. CANCEL NAVAREA XII 879/26\n3. CANCEL THIS MSG 260116Z DEC 26.",
+"reason": "HAZARDOUS OPERATIONS, ROCKET LAUNCHING",
+"source": {
+"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=12&msgSqncNumber=887&createdOn=26&category=14&output=html",
+"name": "US National Geospatial-Intelligence Agency"
+},
+"updated": "2026-12-15T15:20:30.522Z"
 },
 {
 "areas": [
@@ -298843,6 +299645,54 @@
 "areas": [
 [
 [
+27.0667,
+-53.3333
+],
+[
+24.0667,
+-52.9333
+],
+[
+24.0,
+-53.7
+],
+[
+27.0667,
+-53.3333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-27T01:50:00.000Z",
+"start": "2026-12-18T00:34:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZWY-12/307-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-ariane-62-metop-sg-b1",
+"title": "Metop-SG B1"
+}
+],
+"markers": [],
+"name": "12/307",
+"page": "https://space-notices.com/notice/notam-ZWY-12%2F307-26",
+"raw": "!CARF 12/307 ZWY AIRSPACE DUE TO A FRENCH GUIANA SPACE CENTER LAUNCH, ARIANE6 VA272, ZNY OCEANIC CTA/FIR ZNY WILL NOT ACCEPT IFR FLIGHTS WI AN AREA DEFINED AS 270000N0540800 TO 270400N0532000W TO 240400N0525600W TO240000N0534200W TO POINT OF ORIGIN.\nSFC-UNL\nDLY 0034-0150\n2612180034-2612270150",
+"reason": "FRENCH GUIANA SPACE CENTER LAUNCH, ARIANE6 VA272",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83459486",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-15T15:11:31.568Z"
+},
+{
+"areas": [
+[
+[
 23.9333,
 144.6167
 ],
@@ -299427,6 +300277,94 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-14T14:55:35.321Z"
+},
+{
+"areas": [
+[
+[
+-30.0,
+-121.8833
+],
+[
+-30.0,
+-120.0
+],
+[
+-28.7167,
+-120.0
+],
+[
+-38.35,
+-115.0667
+],
+[
+-49.15,
+-107.3667
+],
+[
+-59.15,
+-95.5667
+],
+[
+-59.9667,
+-99.0833
+],
+[
+-44.5667,
+-114.2167
+],
+[
+-30.0,
+-121.8833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-23T02:41:00.000Z",
+"start": "2026-12-22T22:03:00.000Z"
+},
+{
+"end": "2026-12-24T02:27:00.000Z",
+"start": "2026-12-23T21:49:00.000Z"
+},
+{
+"end": "2026-12-25T02:12:00.000Z",
+"start": "2026-12-24T21:34:00.000Z"
+},
+{
+"end": "2026-12-26T01:58:00.000Z",
+"start": "2026-12-25T21:20:00.000Z"
+},
+{
+"end": "2026-12-28T01:29:00.000Z",
+"start": "2026-12-27T20:51:00.000Z"
+},
+{
+"end": "2026-12-29T01:15:00.000Z",
+"start": "2026-12-28T20:37:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-SCIZ-R0256/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-starlink-15-21",
+"title": "Starlink Group 15-21"
+}
+],
+"markers": [],
+"name": "R0256/26",
+"page": "https://space-notices.com/notice/notam-SCIZ-R0256%2F26",
+"raw": "R0256/26 NOTAMN \r\nQ)SCIZ/QRDCA/IV/BO/W/000/999/3000S12153W500\r\nA)SCIZ B)2612222203 C)2612290115\r\nD)22 2203-0241, 23 2149-0227, 24 2134-0212, 25 2120-0158, 26\r\n2106-0144, 27 2051-0129, 28 2037-0115\r\nE)ZONE ...D... ACT DUE TO SPACEX STARLINK 15-21 STAGE2. BOUNDED BY\r\nCOORD:\r\n3000S/12153W\r\n3000S/12000W\r\n2843S/12000W\r\n3821S/11504W\r\n4909S/10722W\r\n5909S/09534W\r\n5958S/09905W\r\n4434S/11413W\r\n3000S/12153W\r\nINSTRUCTIONS: SANTIAGO OCEANICO CONTROL 10024KHZ\r\nF)SFC G)UNL",
+"reason": "SPACEX STARLINK 15-21 STAGE2",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83461012",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-15T16:24:35.470Z"
 },
 {
 "areas": [
@@ -300428,6 +301366,594 @@
 "areas": [
 [
 [
+26.1,
+-97.06666
+],
+[
+26.01666,
+-97.21666
+],
+[
+25.96666,
+-97.21666
+],
+[
+25.8,
+-97.08333
+],
+[
+25.68333,
+-96.78333
+],
+[
+25.03333,
+-95.08333
+],
+[
+24.48333,
+-94.13333
+],
+[
+24.33333,
+-93.53333
+],
+[
+24.41666,
+-92.86666
+],
+[
+24.75,
+-92.71666
+],
+[
+25.2,
+-92.96666
+],
+[
+25.51666,
+-93.86666
+],
+[
+25.7,
+-95.4
+],
+[
+26.03333,
+-96.53333
+],
+[
+26.06666,
+-96.81666
+],
+[
+26.1,
+-97.06666
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-20T22:55:00.000Z",
+"start": "2026-12-20T21:00:00.000Z"
+},
+{
+"end": "2026-12-21T22:55:00.000Z",
+"start": "2026-12-21T21:00:00.000Z"
+},
+{
+"end": "2026-12-22T22:55:00.000Z",
+"start": "2026-12-22T21:00:00.000Z"
+},
+{
+"end": "2027-01-04T22:55:00.000Z",
+"start": "2027-01-04T21:00:00.000Z"
+},
+{
+"end": "2027-01-05T22:55:00.000Z",
+"start": "2027-01-05T21:00:00.000Z"
+},
+{
+"end": "2027-01-06T22:55:00.000Z",
+"start": "2027-01-06T21:00:00.000Z"
+},
+{
+"end": "2027-01-07T22:55:00.000Z",
+"start": "2027-01-07T21:00:00.000Z"
+}
+],
+"height": null,
+"id": "lnm-60391",
+"kind": "LNM",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "60391",
+"page": "https://space-notices.com/notice/lnm-60391",
+"raw": "Gulf of America - Hazardous Space Operations --- On December 20, 2026, between 2100Z and 2255Z, rocket launching operations are scheduled to take place near Boca Chica, TX.  Back-up launch dates and times include the following: • 212100Z DEC 26 to 212255Z DEC 26 • 222100Z DEC 26 to 222255Z DEC 26  • 042100Z JAN 27 to 042255Z JAN 27  • 052100Z JAN 27 to 052255Z JAN 27 • 062100Z JAN 27 to 062255Z JAN 27 • 072100Z JAN 27 to 072255Z JAN 27 • Navigation hazards from rocket launching activity may include, free falling debris and/or descending vehicles or vehicle components, under various means of control.  Vessels should operate in a heightened state of awareness during the launch time and avoid all waters within rocket flight trajectories originating from the launch site near Boca Chica/Starbase, Texas, and extending across the Gulf.  To ensure range clearance, mariners are requested to avoid the high-risk hazard area three hours prior to the launch window.  For additional information regarding the launch, mariners can contact the U.S. Coast Guard Sector Corpus Christi Command Center at (800) 874-2143 or access: www.navcen.uscg.gov/msi",
+"reason": "Rocket launching operations are scheduled to take place near Boca Chica, TX",
+"source": {
+"link": "https://www.navcen.uscg.gov/msi",
+"name": "US Coast Guard"
+},
+"updated": "2026-12-15T13:15:30.717Z"
+},
+{
+"areas": [
+[
+[
+25.2,
+-92.9667
+],
+[
+25.5167,
+-93.8667
+],
+[
+25.7,
+-95.4
+],
+[
+26.0333,
+-96.5333
+],
+[
+26.0667,
+-96.8167
+],
+[
+26.1,
+-97.0667
+],
+[
+26.0167,
+-97.2167
+],
+[
+25.9667,
+-97.2167
+],
+[
+25.8,
+-97.0833
+],
+[
+25.6833,
+-96.7833
+],
+[
+25.0333,
+-95.0833
+],
+[
+24.4833,
+-94.1333
+],
+[
+24.3333,
+-93.5333
+],
+[
+24.4167,
+-92.8667
+],
+[
+24.75,
+-92.7167
+],
+[
+25.2,
+-92.9667
+]
+],
+[
+[
+25.9667,
+-97.2167
+],
+[
+26.0167,
+-97.2167
+],
+[
+26.1,
+-97.0667
+],
+[
+26.1,
+-96.8167
+],
+[
+26.0167,
+-95.2
+],
+[
+25.6833,
+-93.4833
+],
+[
+25.1833,
+-91.9833
+],
+[
+23.5333,
+-88.8667
+],
+[
+23.35,
+-88.4833
+],
+[
+22.5167,
+-86.4833
+],
+[
+21.6833,
+-85.1167
+],
+[
+21.6333,
+-84.9833
+],
+[
+21.55,
+-84.5333
+],
+[
+21.4333,
+-83.8167
+],
+[
+20.9833,
+-82.6333
+],
+[
+20.7167,
+-81.7
+],
+[
+20.6,
+-83.2333
+],
+[
+21.1,
+-84.9
+],
+[
+21.7167,
+-86.7
+],
+[
+21.9833,
+-87.4333
+],
+[
+22.2667,
+-89.3167
+],
+[
+22.2667,
+-89.7333
+],
+[
+22.35,
+-91.6833
+],
+[
+23.2667,
+-93.4833
+],
+[
+24.6,
+-95.3167
+],
+[
+25.6333,
+-96.8167
+],
+[
+25.8,
+-97.0833
+],
+[
+25.9667,
+-97.2167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-20T22:55:00.000Z",
+"start": "2026-12-20T21:00:00.000Z"
+},
+{
+"end": "2026-12-21T22:55:00.000Z",
+"start": "2026-12-21T21:00:00.000Z"
+},
+{
+"end": "2026-12-22T22:55:00.000Z",
+"start": "2026-12-22T21:00:00.000Z"
+},
+{
+"end": "2027-01-04T22:55:00.000Z",
+"start": "2027-01-04T21:00:00.000Z"
+},
+{
+"end": "2027-01-05T22:55:00.000Z",
+"start": "2027-01-05T21:00:00.000Z"
+},
+{
+"end": "2027-01-06T22:55:00.000Z",
+"start": "2027-01-06T21:00:00.000Z"
+},
+{
+"end": "2027-01-07T22:55:00.000Z",
+"start": "2027-01-07T21:00:00.000Z"
+}
+],
+"height": null,
+"id": "lnm-60396",
+"kind": "LNM",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "60396",
+"page": "https://space-notices.com/notice/lnm-60396",
+"raw": "Gulf of America - Caribbean Sea --- Space launch operations, which may be hazardous to surface vessels, will be conducted within portions of the following hazard areas for Starship Flight 16:\nA.  High Risk Hazard Area:\n25-12-00N 092-58-00W,\n25-31-00N 093-52-00W,\n25-42-00N 095-24-00W,\n26-02-00N 096-32-00W,\n26-04-00N 096-49-00W,\n26-06-00N 097-04-00W,\n26-01-00N 097-13-00W,\n25-58-00N 097-13-00W,\n25-48-00N 097-05-00W,\n25-41-00N 096-47-00W,\n25-02-00N 095-05-00W,\n24-29-00N 094-08-00W,\n24-20-00N 093-32-00W,\n24-25-00N 092-52-00W and\n24-45-00N 092-43-00W.\nB.  Hazard Area:\n25-58-00N 097-13-00W,\n26-01-00N 097-13-00W,\n26-06-00N 097-04-00W,\n26-06-00N 096-49-00W,\n26-01-00N 095-12-00W,\n25-41-00N 093-29-00W,\n25-11-00N 091-59-00W,\n23-32-00N 088-52-00W,\n23-21-00N 088-29-00W,\n22-31-00N 086-29-00W,\n21-41-00N 085-07-00W,\n21-38-00N 084-59-00W,\n21-33-00N 084-32-00W,\n21-26-00N 083-49-00W,\n20-59-00N 082-38-00W,\n20-43-00N 081-42-00W,\n20-36-00N 083-14-00W,\n21-06-00N 084-54-00W,\n21-43-00N 086-42-00W,\n21-59-00N 087-26-00W,\n22-16-00N 089-19-00W,\n22-16-00N 089-44-00W,\n22-21-00N 091-41-00W,\n23-16-00N 093-29-00W,\n24-36-00N 095-19-00W,\n25-38-00N 096-49-00W and\n25-48-00N 097-05-00W.\nPrimary and backup launch day hazard periods include:\n • 20/2100Z Dec 26 to 20/2255Z Dec 26\n • 21/2100Z Dec 26 to 21/2255Z Dec 26\n • 22/2100Z Dec 26 to 22/2255Z Dec 26\n • 04/2100Z Jan 27 to 04/2255Z Jan 27\n • 05/2100Z Jan 27 to 05/2255Z Jan 27\n • 06/2100Z Jan 27 to 06/2255Z Jan 27\n • 07/2100Z Jan 27 to 07/2255Z Jan 27\n•  Navigation hazards within the hazard areas may include free falling debris and/or descending vehicles or vehicle components under various means of control. Mariners should avoid waters within the defined hazard areas during the scheduled launch window. The high risk hazard area should be avoided three hours prior to the earliest launch to ensure range clearance. For additional information, contact the U.S. Coast Guard Sector Corpus Christi Command Center at (800) 874-2143.",
+"reason": "Space launch operations for Starship Flight 16",
+"source": {
+"link": "https://www.navcen.uscg.gov/msi",
+"name": "US Coast Guard"
+},
+"updated": "2026-12-15T13:15:39.249Z"
+},
+{
+"areas": [
+[
+[
+25.2,
+-92.9667
+],
+[
+25.5167,
+-93.8667
+],
+[
+25.7,
+-95.4
+],
+[
+26.0333,
+-96.5333
+],
+[
+26.0667,
+-96.8167
+],
+[
+26.1,
+-97.0667
+],
+[
+26.0167,
+-97.2167
+],
+[
+25.9667,
+-97.2167
+],
+[
+25.8,
+-97.0833
+],
+[
+25.6833,
+-96.7833
+],
+[
+25.0333,
+-95.0833
+],
+[
+24.4833,
+-94.1333
+],
+[
+24.3333,
+-93.5333
+],
+[
+24.4167,
+-92.8667
+],
+[
+24.75,
+-92.7167
+],
+[
+25.2,
+-92.9667
+]
+],
+[
+[
+25.9667,
+-97.2167
+],
+[
+26.0167,
+-97.2167
+],
+[
+26.1,
+-97.0667
+],
+[
+26.1,
+-96.8167
+],
+[
+26.0167,
+-95.2
+],
+[
+25.6833,
+-93.4833
+],
+[
+25.1833,
+-91.9833
+],
+[
+23.5333,
+-88.8667
+],
+[
+23.35,
+-88.4833
+],
+[
+22.5167,
+-86.4833
+],
+[
+21.6833,
+-85.1167
+],
+[
+21.6333,
+-84.9833
+],
+[
+21.55,
+-84.5333
+],
+[
+21.4333,
+-83.8167
+],
+[
+20.9833,
+-82.6333
+],
+[
+20.7167,
+-81.7
+],
+[
+20.6,
+-83.2333
+],
+[
+21.1,
+-84.9
+],
+[
+21.7167,
+-86.7
+],
+[
+21.9833,
+-87.4333
+],
+[
+22.2667,
+-89.3167
+],
+[
+22.2667,
+-89.7333
+],
+[
+22.35,
+-91.6833
+],
+[
+23.2667,
+-93.4833
+],
+[
+24.6,
+-95.3167
+],
+[
+25.6333,
+-96.8167
+],
+[
+25.8,
+-97.0833
+],
+[
+25.9667,
+-97.2167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-20T22:55:00.000Z",
+"start": "2026-12-20T21:00:00.000Z"
+},
+{
+"end": "2026-12-21T22:55:00.000Z",
+"start": "2026-12-21T21:00:00.000Z"
+},
+{
+"end": "2026-12-22T22:55:00.000Z",
+"start": "2026-12-22T21:00:00.000Z"
+},
+{
+"end": "2027-01-04T22:55:00.000Z",
+"start": "2027-01-04T21:00:00.000Z"
+},
+{
+"end": "2027-01-05T22:55:00.000Z",
+"start": "2027-01-05T21:00:00.000Z"
+},
+{
+"end": "2027-01-06T22:55:00.000Z",
+"start": "2027-01-06T21:00:00.000Z"
+},
+{
+"end": "2027-01-07T22:55:00.000Z",
+"start": "2027-01-07T21:00:00.000Z"
+}
+],
+"height": null,
+"id": "nav-warning-NAVAREA IV 2021/26",
+"kind": "NAVWARNING",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "NAVAREA IV 2021/26",
+"page": "https://space-notices.com/notice/nav-warning-NAVAREA%20IV%202021%2F26",
+"raw": "150519Z DEC 26\nNAVAREA IV 2021/26.\nGULF OF AMERICA.\nCARIBBEAN SEA.\nTEXAS.\n1. HAZARDOUS OPERATIONS, ROCKET LAUNCHING \n   202100Z TO 202255Z DEC, ALTERNATE \n   2100Z TO 2255Z DAILY 21 AND 22 DEC \n   AND 04 THRU 07 JAN 27 IN AREAS BOUND BY:\n   A. 25-58.00N 097-13.00W, 26-01.00N 097-13.00W,\n      26-06.00N 097-04.00W, 26-06.00N 096-49.00W,\n      26-01.00N 095-12.00W, 25-41.00N 093-29.00W,\n      25-11.00N 091-59.00W, 23-32.00N 088-52.00W,\n      23-21.00N 088-29.00W, 22-31.00N 086-29.00W,\n      21-41.00N 085-07.00W, 21-38.00N 084-59.00W,\n      21-33.00N 084-32.00W, 21-26.00N 083-49.00W,\n      20-59.00N 082-38.00W, 20-43.00N 081-42.00W,\n      20-36.00N 083-14.00W, 21-06.00N 084-54.00W,\n      21-43.00N 086-42.00W, 21-59.00N 087-26.00W,\n      22-16.00N 089-19.00W, 22-16.00N 089-44.00W,\n      22-21.00N 091-41.00W, 23-16.00N 093-29.00W,\n      24-36.00N 095-19.00W, 25-38.00N 096-49.00W,\n      25-48.00N 097-05.00W.\n   B. 25-12.00N 092-58.00W, 25-31.00N 093-52.00W,\n      25-42.00N 095-24.00W, 26-02.00N 096-32.00W,\n      26-04.00N 096-49.00W, 26-06.00N 097-04.00W,\n      26-01.00N 097-13.00W, 25-58.00N 097-13.00W,\n      25-48.00N 097-05.00W, 25-41.00N 096-47.00W,\n      25-02.00N 095-05.00W, 24-29.00N 094-08.00W,\n      24-20.00N 093-32.00W, 24-25.00N 092-52.00W,\n      24-45.00N 092-43.00W.\n2. CANCEL THIS MSG 072355Z JAN 27.//\n\n",
+"reason": "HAZARDOUS OPERATIONS, ROCKET LAUNCHING",
+"source": {
+"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=4&msgSqncNumber=2021&createdOn=26&category=14&output=html",
+"name": "US National Geospatial-Intelligence Agency"
+},
+"updated": "2026-12-15T05:22:56.456Z"
+},
+{
+"areas": [
+[
+[
 21.3,
 -86.0
 ],
@@ -300635,6 +302161,446 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-14T16:18:10.412Z"
+},
+{
+"areas": [
+[
+[
+-24.9667,
+70.9333
+],
+[
+-23.05,
+76.9833
+],
+[
+-21.75,
+80.95
+],
+[
+-18.9333,
+87.7
+],
+[
+-16.2333,
+93.6167
+],
+[
+-15.2667,
+95.4333
+],
+[
+-15.3,
+95.5167
+],
+[
+-15.4167,
+95.8333
+],
+[
+-15.5,
+96.2
+],
+[
+-15.5667,
+96.5667
+],
+[
+-15.55,
+97.2333
+],
+[
+-15.5,
+97.55
+],
+[
+-15.4667,
+97.7
+],
+[
+-15.4333,
+97.8333
+],
+[
+-15.4,
+97.9667
+],
+[
+-15.3667,
+98.05
+],
+[
+-15.3167,
+98.1833
+],
+[
+-15.3,
+98.2333
+],
+[
+-15.9333,
+98.5167
+],
+[
+-17.0667,
+96.6333
+],
+[
+-19.9333,
+91.0333
+],
+[
+-23.0333,
+84.1
+],
+[
+-24.9833,
+79.1
+],
+[
+-27.4833,
+72.1333
+],
+[
+-24.9667,
+70.9333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-20T23:30:00.000Z",
+"start": "2026-12-20T21:08:00.000Z"
+},
+{
+"end": "2026-12-21T23:30:00.000Z",
+"start": "2026-12-21T21:08:00.000Z"
+},
+{
+"end": "2026-12-22T23:30:00.000Z",
+"start": "2026-12-22T21:08:00.000Z"
+},
+{
+"end": "2027-01-07T23:59:00.000Z",
+"start": "2027-01-04T00:00:00.000Z"
+}
+],
+"height": null,
+"id": "nav-warning-HYDROPAC 3710/26",
+"kind": "NAVWARNING",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "HYDROPAC 3710/26",
+"page": "https://space-notices.com/notice/nav-warning-HYDROPAC%203710%2F26",
+"raw": "150531Z DEC 26\nHYDROPAC 3710/26.\nINDIAN OCEAN.\n1. HAZARDOUS OPERATIONS, SPACE DEBRIS\n   2108Z TO 2330Z DAILY 20 THRU 22 DEC \n   AND 04 THRU 07 JAN 27 IN AREA BOUND BY\n   24-58.00S 070-56.00E, 23-03.00S 076-59.00E,\n   21-45.00S 080-57.00E, 18-56.00S 087-42.00E,\n   16-14.00S 093-37.00E, 15-16.00S 095-26.00E,\n   15-18.00S 095-31.00E, 15-25.00S 095-50.00E,\n   15-30.00S 096-12.00E, 15-34.00S 096-34.00E,\n   15-33.00S 097-14.00E, 15-30.00S 097-33.00E,\n   15-28.00S 097-42.00E, 15-26.00S 097-50.00E,\n   15-24.00S 097-58.00E, 15-22.00S 098-03.00E,\n   15-19.00S 098-11.00E, 15-18.00S 098-14.00E,\n   15-56.00S 098-31.00E, 17-04.00S 096-38.00E,\n   19-56.00S 091-02.00E, 23-02.00S 084-06.00E,\n   24-59.00S 079-06.00E, 27-29.00S 072-08.00E.\n2. CANCEL THIS MSG 080030Z JAN 27.//\n\n",
+"reason": "HAZARDOUS OPERATIONS, SPACE DEBRIS",
+"source": {
+"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=P&msgSqncNumber=3710&createdOn=26&category=14&output=html",
+"name": "US National Geospatial-Intelligence Agency"
+},
+"updated": "2026-12-15T09:00:09.727Z"
+},
+{
+"areas": [
+[
+[
+23.9333,
+144.6167
+],
+[
+26.15,
+151.2333
+],
+[
+27.7667,
+156.6
+],
+[
+29.4667,
+165.1667
+],
+[
+30.7167,
+172.7333
+],
+[
+31.1667,
+178.0
+],
+[
+31.2667,
+-175.0167
+],
+[
+31.35,
+-171.45
+],
+[
+30.55,
+-161.25
+],
+[
+29.6167,
+-155.6667
+],
+[
+28.8167,
+-151.5833
+],
+[
+26.8833,
+-145.4333
+],
+[
+26.8333,
+-145.4667
+],
+[
+24.05,
+-154.5333
+],
+[
+23.7667,
+-156.1833
+],
+[
+24.8667,
+-159.3167
+],
+[
+27.6333,
+-167.8167
+],
+[
+29.3833,
+-175.0
+],
+[
+29.5833,
+-176.6
+],
+[
+29.6167,
+-179.9667
+],
+[
+29.4667,
+176.2167
+],
+[
+29.1833,
+170.1667
+],
+[
+28.2,
+163.75
+],
+[
+26.65,
+156.2833
+],
+[
+23.45,
+144.8167
+],
+[
+23.9333,
+144.6167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-21T03:16:00.000Z",
+"start": "2026-12-20T23:45:00.000Z"
+},
+{
+"end": "2026-12-22T03:16:00.000Z",
+"start": "2026-12-21T23:45:00.000Z"
+},
+{
+"end": "2026-12-23T03:16:00.000Z",
+"start": "2026-12-22T23:45:00.000Z"
+},
+{
+"end": "2027-01-07T23:59:00.000Z",
+"start": "2027-01-04T00:00:00.000Z"
+}
+],
+"height": null,
+"id": "nav-warning-HYDROPAC 3711/26",
+"kind": "NAVWARNING",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "HYDROPAC 3711/26",
+"page": "https://space-notices.com/notice/nav-warning-HYDROPAC%203711%2F26",
+"raw": "150609Z DEC 26\nHYDROPAC 3711/26.\nNORTH PACIFIC.\nMIDWAY ISLANDS.\n1. HAZARDOUS OPERATIONS, SPACE DEBRIS\n   2345Z TO 0316Z DAILY 20 THRU 22 DEC \n   AND 04 THRU 07 JAN 27 IN AREA BOUND BY\n   23-56.00N 144-37.00E, 26-09.00N 151-14.00E,\n   27-46.00N 156-36.00E, 29-28.00N 165-10.00E,\n   30-43.00N 172-44.00E, 31-10.00N 178-00.00E,\n   31-16.00N 175-01.00W, 31-21.00N 171-27.00W,\n   30-33.00N 161-15.00W, 29-37.00N 155-40.00W,\n   28-49.00N 151-35.00W, 26-53.00N 145-26.00W,\n   26-50.00N 145-28.00W, 24-03.00N 154-32.00W,\n   23-46.00N 156-11.00W, 24-52.00N 159-19.00W,\n   27-38.00N 167-49.00W, 29-23.00N 175-00.00W,\n   29-35.00N 176-36.00W, 29-37.00N 179-58.00W,\n   29-28.00N 176-13.00E, 29-11.00N 170-10.00E,\n   28-12.00N 163-45.00E, 26-39.00N 156-17.00E,\n   23-27.00N 144-49.00E.\n2. CANCEL THIS MSG 080416Z JAN 27.//\n\n\n",
+"reason": "HAZARDOUS OPERATIONS, SPACE DEBRIS",
+"source": {
+"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=P&msgSqncNumber=3711&createdOn=26&category=14&output=html",
+"name": "US National Geospatial-Intelligence Agency"
+},
+"updated": "2026-12-15T09:00:13.682Z"
+},
+{
+"areas": [
+[
+[
+23.9333,
+144.6167
+],
+[
+26.15,
+151.2333
+],
+[
+27.7667,
+156.6
+],
+[
+29.4667,
+165.1667
+],
+[
+30.7167,
+172.7333
+],
+[
+31.1667,
+178.0
+],
+[
+31.2667,
+-175.0167
+],
+[
+31.35,
+-171.45
+],
+[
+30.55,
+-161.25
+],
+[
+29.6167,
+-155.6667
+],
+[
+28.8167,
+-151.5833
+],
+[
+26.8833,
+-145.4333
+],
+[
+26.8333,
+-145.4667
+],
+[
+24.05,
+-154.5333
+],
+[
+23.7667,
+-156.1833
+],
+[
+24.8667,
+-159.3167
+],
+[
+27.6333,
+-167.8167
+],
+[
+29.3833,
+-175.0
+],
+[
+29.5833,
+-176.6
+],
+[
+29.6167,
+-179.9667
+],
+[
+29.4667,
+176.2167
+],
+[
+29.1833,
+170.1667
+],
+[
+28.2,
+163.75
+],
+[
+26.65,
+156.2833
+],
+[
+23.45,
+144.8167
+],
+[
+23.9333,
+144.6167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-21T03:16:00.000Z",
+"start": "2026-12-20T23:45:00.000Z"
+},
+{
+"end": "2026-12-22T03:16:00.000Z",
+"start": "2026-12-21T23:45:00.000Z"
+},
+{
+"end": "2026-12-23T03:16:00.000Z",
+"start": "2026-12-22T23:45:00.000Z"
+},
+{
+"end": "2027-01-07T23:59:00.000Z",
+"start": "2027-01-04T00:00:00.000Z"
+}
+],
+"height": null,
+"id": "nav-warning-NAVAREA XII 890/26",
+"kind": "NAVWARNING",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "NAVAREA XII 890/26",
+"page": "https://space-notices.com/notice/nav-warning-NAVAREA%20XII%20890%2F26",
+"raw": "122351Z DEC 26\nNAVAREA XII 890/26.\nNORTH PACIFIC.\nMIDWAY ISLANDS.\n1. HAZARDOUS OPERATIONS, SPACE DEBRIS\n   2345Z TO 0316Z DAILY 20 THRU 22 DEC \n   AND 04 THRU 07 JAN 27 IN AREA BOUND BY\n   23-56.00N 144-37.00E, 26-09.00N 151-14.00E,\n   27-46.00N 156-36.00E, 29-28.00N 165-10.00E,\n   30-43.00N 172-44.00E, 31-10.00N 178-00.00E,\n   31-16.00N 175-01.00W, 31-21.00N 171-27.00W,\n   30-33.00N 161-15.00W, 29-37.00N 155-40.00W,\n   28-49.00N 151-35.00W, 26-53.00N 145-26.00W,\n   26-50.00N 145-28.00W, 24-03.00N 154-32.00W,\n   23-46.00N 156-11.00W, 24-52.00N 159-19.00W,\n   27-38.00N 167-49.00W, 29-23.00N 175-00.00W,\n   29-35.00N 176-36.00W, 29-37.00N 179-58.00W,\n   29-28.00N 176-13.00E, 29-11.00N 170-10.00E,\n   28-12.00N 163-45.00E, 26-39.00N 156-17.00E,\n   23-27.00N 144-49.00E.\n2. CANCEL THIS MSG 080416Z JAN 27.",
+"reason": "HAZARDOUS OPERATIONS, SPACE DEBRIS",
+"source": {
+"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=12&msgSqncNumber=890&createdOn=26&category=14&output=html",
+"name": "US National Geospatial-Intelligence Agency"
+},
+"updated": "2026-12-15T15:20:36.451Z"
 },
 {
 "areas": [
@@ -300907,6 +302873,126 @@
 "name": "US Coast Guard"
 },
 "updated": "2026-12-14T20:00:44.335Z"
+},
+{
+"areas": [
+[
+[
+25.9333,
+-97.15
+],
+[
+25.9333,
+-97.0833
+],
+[
+25.95,
+-96.4667
+],
+[
+25.9833,
+-96.4167
+],
+[
+26.1667,
+-96.3667
+],
+[
+26.3333,
+-96.8667
+],
+[
+26.7667,
+-97.4667
+],
+[
+26.6,
+-97.45
+],
+[
+26.3667,
+-97.2167
+],
+[
+26.2333,
+-97.15
+],
+[
+26.1,
+-97.1333
+],
+[
+26.0667,
+-97.15
+],
+[
+26.05,
+-97.1833
+],
+[
+26.0167,
+-97.2167
+],
+[
+25.9667,
+-97.2
+],
+[
+25.9333,
+-97.15
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-21T22:29:00.000Z",
+"start": "2026-12-21T19:23:00.000Z"
+},
+{
+"end": "2026-12-22T22:29:00.000Z",
+"start": "2026-12-22T19:23:00.000Z"
+},
+{
+"end": "2026-12-23T22:29:00.000Z",
+"start": "2026-12-23T19:23:00.000Z"
+},
+{
+"end": "2027-01-05T22:29:00.000Z",
+"start": "2027-01-05T19:23:00.000Z"
+},
+{
+"end": "2027-01-06T22:29:00.000Z",
+"start": "2027-01-06T19:23:00.000Z"
+},
+{
+"end": "2027-01-07T22:29:00.000Z",
+"start": "2027-01-07T19:23:00.000Z"
+},
+{
+"end": "2027-01-08T22:29:00.000Z",
+"start": "2027-01-08T19:23:00.000Z"
+}
+],
+"height": null,
+"id": "lnm-60401",
+"kind": "LNM",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "60401",
+"page": "https://space-notices.com/notice/lnm-60401",
+"raw": "Gulf of America - Laguna Madre - Hazardous Space Operations --- Space reentry operations, which may be hazardous to surface vessels, may take place within portions of the following hazard area for Starship Flight 16:\nA.  Reentry Hazard Area:\n25-56-00N 097-09-00W,\n25-56-00N 097-05-00W,\n25-57-00N 096-28-00W,\n25-59-00N 096-25-00W,\n26-10-00N 096-22-00W,\n26-20-00N 096-52-00W,\n26-46-00N 097-28-00W,\n26-36-00N 097-27-00W,\n26-22-00N 097-13-00W,\n26-14-00N 097-09-00W,\n26-06-00N 097-08-00W,\n26-04-00N 097-09-00W,\n26-03-00N 097-11-00W,\n26-01-00N 097-13-00W and\n25-58-00N 097-12-00W.\nPrimary and backup reentry day hazard periods include:\n • 21/1923Z Dec 26 to 21/2229Z Dec 26\n • 22/1923Z Dec 26 to 22/2229Z Dec 26\n • 23/1923Z Dec 26 to 23/2229Z Dec 26\n • 05/1923Z Jan 27 to 05/2229Z Jan 27\n • 06/1923Z Jan 27 to 06/2229Z Jan 27\n • 07/1923Z Jan 27 to 07/2229Z Jan 27\n • 08/1923Z Jan 27 to 08/2229Z Jan 27\n•  The primary Starship vehicle landing area is Starbase Tower 2, located at approximate position 25-59-49.1N 097-09-29.2W.  The alternate landing includes a splashdown within portions of the Reentry Hazard Area.  Navigation hazards within the Reentry Hazard Area may include free falling debris and/or descending vehicles or vehicle components under various means of control. Mariners should avoid waters within the defined Reentry Hazard Area during the scheduled reentry window. For additional information, contact the U.S. Coast Guard Sector Corpus Christi Command Center at (800) 874-2143.",
+"reason": "Hazardous Space Operations for Starship Flight 16",
+"source": {
+"link": "https://www.navcen.uscg.gov/msi",
+"name": "US Coast Guard"
+},
+"updated": "2026-12-15T13:15:48.858Z"
 },
 {
 "areas": [
