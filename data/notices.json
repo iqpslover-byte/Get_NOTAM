@@ -1,6 +1,6 @@
 {
-"count": 497,
-"generated_utc": "2026-12-17T07:48:18Z",
+"count": 502,
+"generated_utc": "2026-12-17T15:24:39Z",
 "notices": [
 {
 "areas": [],
@@ -24648,6 +24648,110 @@
 "areas": [
 [
 [
+38.9667,
+90.2167
+],
+[
+39.0667,
+89.6
+],
+[
+38.9,
+89.55
+],
+[
+38.7833,
+90.1667
+],
+[
+38.9667,
+90.2167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-19T10:23:00.000Z",
+"start": "2026-12-19T05:30:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZWUQ-A6578/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "collection-chinese-unknown",
+"title": "Chinese Notices"
+}
+],
+"markers": [],
+"name": "A6578/26",
+"page": "https://space-notices.com/notice/notam-ZWUQ-A6578%2F26",
+"raw": "A6578/26 NOTAMN\r\nQ)ZWUQ/QRDCA/IV/BO/W/000/999/3856N08953E016\r\nA)ZWUQ B)2612190530 C)2612191023 \r\nD)0530-0646,0856-1023\r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY: \r\nN385814E0901323-N390448E0893640-N385416E0893336-N384743E0901014 \r\nBAC\r\nK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL",
+"reason": "A TEMPORARY DANGER AREA ESTABLISHED",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83489578",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-17T10:28:42.403Z"
+},
+{
+"areas": [
+[
+[
+39.2,
+88.8333
+],
+[
+39.2333,
+88.65
+],
+[
+39.0667,
+88.5833
+],
+[
+39.0333,
+88.7833
+],
+[
+39.2,
+88.8333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-19T10:23:00.000Z",
+"start": "2026-12-19T05:30:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZWUQ-A6579/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "collection-chinese-unknown",
+"title": "Chinese Notices"
+}
+],
+"markers": [],
+"name": "A6579/26",
+"page": "https://space-notices.com/notice/notam-ZWUQ-A6579%2F26",
+"raw": "A6579/26 NOTAMN\r\nQ)ZWUQ/QRDCA/IV/BO/W/000/999/3908N08843E007\r\nA)ZWUQ B)2612190530 C)2612191023 \r\nD)0530-0646,0856-1023\r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY: \r\nN391237E0885057-N391437E0883945-N390414E0883558-N390213E0884712 \r\n,BACK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL",
+"reason": "A TEMPORARY DANGER AREA ESTABLISHED",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83489589",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-17T10:28:42.403Z"
+},
+{
+"areas": [
+[
+[
 28.6,
 -80.6333
 ],
@@ -26476,6 +26580,58 @@
 "updated": "2026-12-15T12:22:43.317Z"
 },
 {
+"areas": [
+[
+[
+12.9667,
+116.1333
+],
+[
+13.3,
+116.5833
+],
+[
+12.4333,
+117.2667
+],
+[
+12.0833,
+116.8167
+],
+[
+12.9667,
+116.1333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-21T01:00:00.000Z",
+"start": "2026-12-21T00:35:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-RPHI-B6683/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "collection-chinese-unknown",
+"title": "Chinese Notices"
+}
+],
+"markers": [],
+"name": "B6683/26",
+"page": "https://space-notices.com/notice/notam-RPHI-B6683%2F26",
+"raw": "B6683/26 NOTAMN\r\nQ) RPHI/QWMLW/IV/BO /W /000/999/1242N11642E039\r\nA) RPHI B) 2612210035 C) 2612210100\r\nE) SPECIAL OPS (AEROSPACE FLT ACT) WILL BE CONDUCTED BY CHINA. \r\nEST FALL AREA OF UNBURNED DEBRIS WI:\r\n125800N 1160800E - \r\n131800N 1163500E - \r\n122600N 1171600E - \r\n120500N 1164900E - \r\n125800N 1160800E\r\n(181NM NORTHWEST OF RPVP).\r\nF) SFC G) UNL",
+"reason": "SPECIAL OPS (AEROSPACE FLT ACT) WILL BE CONDUCTED BY CHINA",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83488809",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-17T09:26:24.367Z"
+},
+{
 "areas": [],
 "cancelled": false,
 "dates": [
@@ -27017,6 +27173,58 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-16T01:59:50.780Z"
+},
+{
+"areas": [
+[
+[
+39.7833,
+101.4833
+],
+[
+39.95,
+101.75
+],
+[
+39.6667,
+102.0667
+],
+[
+39.4833,
+101.8
+],
+[
+39.7833,
+101.4833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-21T18:50:00.000Z",
+"start": "2026-12-21T18:28:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLHW-A6576/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "collection-chinese-unknown",
+"title": "Chinese Notices"
+}
+],
+"markers": [],
+"name": "A6576/26",
+"page": "https://space-notices.com/notice/notam-ZLHW-A6576%2F26",
+"raw": "A6576/26 NOTAMN\r\nQ)ZLHW/QRDCA/IV/BO/W/000/999/3943N10146E014\r\nA)ZLHW B)2612211828 C)2612211850 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED \r\nBY:N394700E1012900-N395700E1014500-N394000E1020400-N392900E1014800,\r\n BACK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL",
+"reason": "A TEMPORARY DANGER AREA ESTABLISHED",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83488403",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-17T09:26:20.079Z"
 },
 {
 "areas": [
@@ -29283,6 +29491,58 @@
 "name": "US National Geospatial-Intelligence Agency"
 },
 "updated": "2026-12-14T13:48:03.979Z"
+},
+{
+"areas": [
+[
+[
+18.45,
+111.0333
+],
+[
+18.8833,
+111.65
+],
+[
+18.3167,
+112.1333
+],
+[
+17.8667,
+111.4833
+],
+[
+18.45,
+111.0333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-24T14:46:00.000Z",
+"start": "2026-12-24T14:21:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZJSA-A6577/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "collection-chinese-unknown",
+"title": "Chinese Notices"
+}
+],
+"markers": [],
+"name": "A6577/26",
+"page": "https://space-notices.com/notice/notam-ZJSA-A6577%2F26",
+"raw": "A6577/26 NOTAMN\r\nQ)ZJSA/QRDCA/IV/BO/W/000/999/1822N11134E032\r\nA)ZJSA B)2612241421 C)2612241446 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY: \r\nN182700E1110200-N185300E1113900-N181900E1120800-N175200E1112900,BAC\r\nK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL",
+"reason": "A TEMPORARY DANGER AREA ESTABLISHED",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83488427",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-17T09:08:01.073Z"
 },
 {
 "areas": [],
@@ -39967,8 +40227,8 @@
 "updated": "2026-10-12T14:08:59.809Z"
 }
 ],
-"pending": 12,
+"pending": 14,
 "source": "space-notices.com",
 "source_url": "https://space-notices.com",
-"total_known": 4163
+"total_known": 4168
 }
