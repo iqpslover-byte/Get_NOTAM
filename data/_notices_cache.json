@@ -20406,6 +20406,46 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-starship-flight-16-reentry": {
+"lastmod": "2026-12-17T22:27:35.530Z",
+"link_seen": [
+"launch-starship-starlink-31-3-starship-flight-16"
+],
+"notice": {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-21T22:29:00.000Z",
+"start": "2026-12-21T19:11:00.000Z"
+},
+{
+"end": "2026-12-22T22:29:00.000Z",
+"start": "2026-12-22T19:11:00.000Z"
+}
+],
+"height": null,
+"id": "infopage-faa-operations-advisory-spacex-starship-flight-16-reentry",
+"kind": "INFOPAGE",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "FAA Operations Advisory",
+"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-starship-flight-16-reentry",
+"raw": "SPACEX STARSHIP FLIGHT-16 REENTRY\nPRIMARY:\t12/21/26\t1911Z-2229Z\nBACKUP:\t\t12/22/26\t1911Z-2229Z",
+"reason": "SPACEX STARSHIP FLIGHT-16 REENTRY",
+"source": {
+"link": "https://www.fly.faa.gov/adv/adv_spt",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-17T22:27:35.530Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-starship-flight13": {
 "lastmod": "2026-07-23T21:42:01.846Z",
 "notice": {
@@ -253213,6 +253253,81 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/notam-MDCS-A0792%2F26": {
+"lastmod": "2026-12-17T22:27:36.353Z",
+"link_seen": [
+"launch-starship-starlink-31-3-starship-flight-16"
+],
+"notice": {
+"areas": [
+[
+[
+17.3667,
+-71.7
+],
+[
+16.4,
+-69.1667
+],
+[
+16.0,
+-68.1833
+],
+[
+16.0,
+-70.4833
+],
+[
+16.4333,
+-71.6667
+],
+[
+17.0,
+-71.6667
+],
+[
+17.3667,
+-71.7
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-20T22:55:00.000Z",
+"start": "2026-12-20T21:00:00.000Z"
+},
+{
+"end": "2026-12-21T22:55:00.000Z",
+"start": "2026-12-21T21:00:00.000Z"
+},
+{
+"end": "2026-12-22T22:55:00.000Z",
+"start": "2026-12-22T21:00:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-MDCS-A0792/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "A0792/26",
+"page": "https://space-notices.com/notice/notam-MDCS-A0792%2F26",
+"raw": "A0792/26 NOTAMN\r\nQ) MDCS/QRDCA/IV/BO/W/000/999/1822N06957W999\r\nA) MDCS B) 2612202100 C) 2612222255\r\nD) 2100-2255\r\nE) DEBRIS RESPONSE AREA AIRSPACE RESERVATION\r\nDUE TO SPACEX STARSHIP FLT-16 LAUNCH.\r\nAREA BOUNDED BY COORD:\r\n172200N0714200W \r\n162400N0691000W \r\n160000N0681100W \r\n160000N0702900W \r\n162600N0714000W \r\n170000N0714000W \r\n172200N0714200W\r\nFLT PERMITTED WI AREA.\r\nAREA WILL BE ACT ONLY IN EVENT OF\r\nFAILURE OR MALFUNCTION DURING LAUNCH.\r\nCONTINGENCY MEASURES, GROUND DELAYS\r\nAND ENROUTE HOLDING MAY BE IMPLEMENTED\r\nAS REQUIRED BY ATC.ALL ACFT OPERATING WI AFFECTED AREA\r\nSHALL COMPLY WITH ATC INSTRUCTIONS.\r\nCTN ADZ.\r\nF) SFC G) UNL",
+"reason": "DEBRIS RESPONSE AREA AIRSPACE RESERVATION DUE TO SPACEX STARSHIP FLT-16 LAUNCH",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83502784",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-17T22:27:36.353Z"
+},
+"via": "entry"
+},
 "https://space-notices.com/notice/notam-MHCC-A1432%2F26": {
 "lastmod": "2026-07-15T16:58:11.052Z",
 "link_seen": [
@@ -285130,6 +285245,65 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/notam-NZZO-B6116%2F26": {
+"lastmod": "2026-12-17T21:18:38.265Z",
+"link_seen": [
+"launch-vega-c-iride-1"
+],
+"notice": {
+"areas": [
+[
+[
+-42.8333,
+-131.0
+],
+[
+-44.1667,
+-131.0
+],
+[
+-48.7333,
+-150.2
+],
+[
+-47.8167,
+-150.5167
+],
+[
+-42.8333,
+-131.0
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-23T12:00:00.000Z",
+"start": "2026-12-23T10:40:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-NZZO-B6116/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-vega-c-iride-1",
+"title": "IRIDE 1"
+}
+],
+"markers": [],
+"name": "B6116/26",
+"page": "https://space-notices.com/notice/notam-NZZO-B6116%2F26",
+"raw": "B6116/26 NOTAMN\r\nQ) NZZO/QRDCA/IV/BO /W /000/999/4610S14006W444\r\nA) NZZO B) 2612231040 C) 2612231200\r\nE) TEMPO DANGER AREA NZD023 (AUCKLAND OCEANIC FIR) IS PRESCRIBED AS\r\nFLW - ALL THAT AIRSPACE BOUNDED BY A LINE JOINING:\r\n42 50 S 131 00 W\r\n44 10 S 131 00 W\r\n48 44 S 150 12 W\r\n47 49 S 150 31 W\r\n42 50 S 131 00 W\r\nACTIVITY: SPACE DEBRIS RETURN\r\nUSING AGENCY: FOREIGN SPACE AGENCY\r\nPRESCRIBED PURSUANT TO CIVIL AVIATION RULE PART 71 UNDER A DELEGATED\r\nAUTHORITY ISSUED BY THE DIRECTOR OF CIVIL AVIATION\r\nF) SFC G) UNL",
+"reason": "SPACE DEBRIS RETURN",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83500928",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-17T21:18:38.265Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/notam-PAZA-A2547%2F26": {
 "gone": "2026-09-30",
 "lastmod": "2026-09-08T16:26:05.114Z",
@@ -299468,6 +299642,169 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-16T18:59:10.480Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-SCIZ-W4445%2F26": {
+"lastmod": "2026-12-17T22:22:06.341Z",
+"link_seen": [
+"launch-starship-starlink-31-3-starship-flight-16"
+],
+"notice": {
+"areas": [
+[
+[
+-19.85,
+-149.0
+],
+[
+-19.3833,
+-148.8167
+],
+[
+-24.9667,
+-133.1667
+],
+[
+-26.9667,
+-124.6
+],
+[
+-27.85,
+-121.3667
+],
+[
+-27.15,
+-117.3
+],
+[
+-27.15,
+-112.9333
+],
+[
+-27.4333,
+-109.3
+],
+[
+-27.0167,
+-106.0833
+],
+[
+-26.85,
+-101.5833
+],
+[
+-26.5333,
+-99.2
+],
+[
+-25.2833,
+-91.9333
+],
+[
+-23.9,
+-83.7833
+],
+[
+-27.3,
+-82.8167
+],
+[
+-30.35,
+-82.7833
+],
+[
+-31.0833,
+-85.2833
+],
+[
+-30.75,
+-87.5833
+],
+[
+-30.9667,
+-93.1
+],
+[
+-31.5167,
+-102.1
+],
+[
+-31.25,
+-106.8833
+],
+[
+-30.6,
+-113.0167
+],
+[
+-29.3167,
+-119.3
+],
+[
+-28.1,
+-125.1
+],
+[
+-25.9,
+-133.9833
+],
+[
+-19.85,
+-149.0
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-21T09:52:00.000Z",
+"start": "2026-12-21T06:27:00.000Z"
+},
+{
+"end": "2026-12-22T09:52:00.000Z",
+"start": "2026-12-22T06:27:00.000Z"
+},
+{
+"end": "2026-12-23T09:52:00.000Z",
+"start": "2026-12-23T06:27:00.000Z"
+},
+{
+"end": "2027-01-05T09:52:00.000Z",
+"start": "2027-01-05T06:27:00.000Z"
+},
+{
+"end": "2027-01-06T09:52:00.000Z",
+"start": "2027-01-06T06:27:00.000Z"
+},
+{
+"end": "2027-01-07T09:52:00.000Z",
+"start": "2027-01-07T06:27:00.000Z"
+},
+{
+"end": "2027-01-08T09:52:00.000Z",
+"start": "2027-01-08T06:27:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-SCIZ-W4445/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "W4445/26",
+"page": "https://space-notices.com/notice/notam-SCIZ-W4445%2F26",
+"raw": "W4445/26 NOTAMN \r\nQ)SCIZ/QXXXX/IV/NBO/W/000/999/2707S11655W999\r\nA)SCIZ B)2612210627 C)2701080952\r\nD)DEC 21-23 JAN 05-08 0627-0952\r\nE)ZONE...D...ACT DUE TO SPACEX STARSHIP FLT-16 STAGE 2.BOUNDED BY: \r\n1951S/14900W \r\n1923S/14849W \r\n2458S/13310W \r\n2658S/12436W \r\n2751S/12122W \r\n2709S/11718W \r\n2709S/11256W \r\n2726S/10918W \r\n2701S/10605W \r\n2651S/10135W \r\n2632S/09912W \r\n2517S/09156W \r\n2354S/08347W \r\n2718S/08249W \r\n3021S/08247W \r\n3105S/08517W \r\n3045S/08735W \r\n3058S/09306W \r\n3131S/10206W \r\n3115S/10653W \r\n3036S/11301W \r\n2919S/11918W \r\n2806S/12506W \r\n2554S/13359W \r\n1951S/14900W\r\nINSTRUCTIONS: SANTIAGO OCEANICO CONTROL 10024HKZ\r\nF)SFC G)UNL",
+"reason": "SPACEX STARSHIP FLT-16 STAGE 2",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83501807",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-17T22:22:06.341Z"
 },
 "via": "sitemap"
 },
@@ -390501,6 +390838,42 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/starbase-road-delay-7d5fb911-1795-484b-b679-ba4f7418f5a4": {
+"lastmod": "2026-12-17T20:28:35.983Z",
+"link_seen": [
+"collection-starbase-tx-construction-testing"
+],
+"notice": {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-18T10:00:00.000Z",
+"start": "2026-12-18T07:00:00.000Z"
+}
+],
+"height": null,
+"id": "starbase-road-delay-7d5fb911-1795-484b-b679-ba4f7418f5a4",
+"kind": "ROAD_DELAY",
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
+"markers": [],
+"name": "Dec 18 Production -> Pad",
+"page": "https://space-notices.com/notice/starbase-road-delay-7d5fb911-1795-484b-b679-ba4f7418f5a4",
+"raw": "Description: Production to Pad\nDate: December 18 1:00 AM to December 18 4:00 AM",
+"reason": "Production to Pad",
+"source": {
+"link": "https://www.starbase.texas.gov/beach-road-access",
+"name": "City of Starbase"
+},
+"updated": "2026-12-17T20:28:35.983Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/starbase-road-delay-82e38af3-4ad2-4464-a343-34064030f6a6": {
 "lastmod": "2026-10-27T23:26:30.894Z",
 "notice": {
@@ -391197,6 +391570,42 @@
 "name": "City of Starbase"
 },
 "updated": "2026-11-23T16:19:00.891Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/starbase-road-delay-fe33ae0b-035b-48de-861f-616fffda1a95": {
+"lastmod": "2026-12-17T20:27:30.945Z",
+"link_seen": [
+"collection-starbase-tx-construction-testing"
+],
+"notice": {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-18T22:00:00.000Z",
+"start": "2026-12-18T18:00:00.000Z"
+}
+],
+"height": null,
+"id": "starbase-road-delay-fe33ae0b-035b-48de-861f-616fffda1a95",
+"kind": "ROAD_DELAY",
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
+"markers": [],
+"name": "Dec 18 Production -> Pad",
+"page": "https://space-notices.com/notice/starbase-road-delay-fe33ae0b-035b-48de-861f-616fffda1a95",
+"raw": "Description: Production to Pad\nDate: December 18 12:00 PM to December 18 4:00 PM",
+"reason": "Production to Pad",
+"source": {
+"link": "https://www.starbase.texas.gov/beach-road-access",
+"name": "City of Starbase"
+},
+"updated": "2026-12-17T20:27:30.945Z"
 },
 "via": "sitemap"
 },
