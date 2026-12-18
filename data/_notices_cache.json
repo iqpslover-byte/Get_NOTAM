@@ -18861,7 +18861,10 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-cadenaois-advisory-2936": {
-"lastmod": "2026-12-09T13:40:56.661Z",
+"lastmod": "2026-12-18T11:58:58.551Z",
+"link_seen": [
+"launch-f9-starlink-15-21"
+],
 "notice": {
 "areas": [],
 "cancelled": false,
@@ -18913,7 +18916,7 @@
 "link": "https://compass.atfm.aero/vpublic_anspdetail.jsp?view=4",
 "name": "Cadena OIS"
 },
-"updated": "2026-12-09T13:40:56.661Z"
+"updated": "2026-12-18T11:58:58.551Z"
 },
 "via": "sitemap"
 },
@@ -19034,6 +19037,66 @@
 "name": "Cadena OIS"
 },
 "updated": "2026-12-16T16:34:56.530Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/infopage-cadenaois-advisory-2949": {
+"lastmod": "2026-12-18T12:06:56.647Z",
+"link_seen": [
+"launch-f9-nrol-195"
+],
+"notice": {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-03T13:33:00.000Z",
+"start": "2027-01-03T08:50:00.000Z"
+},
+{
+"end": "2027-01-04T13:19:00.000Z",
+"start": "2027-01-04T08:36:00.000Z"
+},
+{
+"end": "2027-01-05T13:06:00.000Z",
+"start": "2027-01-05T08:23:00.000Z"
+},
+{
+"end": "2027-01-06T12:52:00.000Z",
+"start": "2027-01-06T08:09:00.000Z"
+},
+{
+"end": "2027-01-07T12:38:00.000Z",
+"start": "2027-01-07T07:55:00.000Z"
+},
+{
+"end": "2027-01-08T12:24:00.000Z",
+"start": "2027-01-08T07:41:00.000Z"
+},
+{
+"end": "2027-01-09T12:10:00.000Z",
+"start": "2027-01-09T07:27:00.000Z"
+}
+],
+"height": null,
+"id": "infopage-cadenaois-advisory-2949",
+"kind": "INFOPAGE",
+"launches": [
+{
+"id": "launch-f9-nrol-195",
+"title": "NROL-195"
+}
+],
+"markers": [],
+"name": "Cadena OIS Advisory 2949",
+"page": "https://space-notices.com/notice/infopage-cadenaois-advisory-2949",
+"raw": "Primary Launch Day\t03 JAN\t0850Z-1333Z\nBackup Launch Day\t04 JAN\t0836Z-1319Z\nBackup Launch Day\t05 JAN\t0823Z-1306Z\nBackup Launch Day\t06 JAN\t0809Z-1252Z\nBackup Launch Day\t07 JAN\t0755Z-1238Z\nBackup Launch Day\t08 JAN\t0741Z-1224Z\nBackup Launch Day\t09 JAN\t0727Z-1210Z\n",
+"reason": "SpaceX NROL-195",
+"source": {
+"link": "https://compass.atfm.aero/vpublic_anspdetail.jsp?view=4",
+"name": "Cadena OIS"
+},
+"updated": "2026-12-18T12:06:56.647Z"
 },
 "via": "sitemap"
 },
@@ -118312,6 +118375,7 @@
 "via": "backfill"
 },
 "https://space-notices.com/notice/nav-warning-HYDROPAC%203521%2F26": {
+"gone": "2026-12-18",
 "lastmod": "2026-11-28T14:06:53.394Z",
 "notice": {
 "areas": [
@@ -324643,6 +324707,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZAK-11%2F356-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-11-28T11:02:26.853Z",
 "notice": {
 "areas": [
@@ -324715,6 +324780,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZAK-11%2F358-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-11-28T14:06:29.362Z",
 "notice": {
 "areas": [
@@ -324771,6 +324837,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZAK-11%2F362-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-11-28T11:03:32.294Z",
 "notice": {
 "areas": [
@@ -324827,6 +324894,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZAK-11%2F363-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-11-28T11:03:19.010Z",
 "notice": {
 "areas": [
@@ -324883,6 +324951,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZAK-11%2F381-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-11-30T11:24:17.616Z",
 "notice": {
 "areas": [
@@ -324955,6 +325024,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZAK-11%2F384-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-11-30T11:24:31.453Z",
 "notice": {
 "areas": [
@@ -325011,6 +325081,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZAK-11%2F385-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-11-30T11:24:23.501Z",
 "notice": {
 "areas": [
@@ -325067,6 +325138,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZAK-11%2F386-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-11-30T11:25:24.422Z",
 "notice": {
 "areas": [
@@ -325123,6 +325195,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZAK-12%2F012-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-12-02T12:10:17.543Z",
 "notice": {
 "areas": [
@@ -325179,6 +325252,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZAK-12%2F014-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-12-02T12:28:32.419Z",
 "notice": {
 "areas": [
@@ -325235,6 +325309,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZAK-12%2F016-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-12-02T12:28:54.360Z",
 "notice": {
 "areas": [
@@ -325291,6 +325366,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZAK-12%2F019-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-12-02T12:29:12.644Z",
 "notice": {
 "areas": [
@@ -342255,6 +342331,148 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/notam-ZJX-12%2F348-26": {
+"lastmod": "2026-12-18T12:07:02.697Z",
+"link_seen": [
+"launch-f9-amazon-leo-lf-04"
+],
+"notice": {
+"areas": [
+[
+[
+28.6,
+-80.6333
+],
+[
+29.1167,
+-80.1167
+],
+[
+29.0,
+-79.9667
+],
+[
+28.5833,
+-80.3667
+],
+[
+28.4833,
+-80.5667
+],
+[
+28.5167,
+-80.6333
+],
+[
+28.6,
+-80.6333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-20T11:49:00.000Z",
+"start": "2026-12-20T08:22:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZJX-12/348-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-amazon-leo-lf-04",
+"title": "Amazon Leo (LF-04)"
+}
+],
+"markers": [],
+"name": "12/348",
+"page": "https://space-notices.com/notice/notam-ZJX-12%2F348-26",
+"raw": "!CARF 12/348 ZJX AIRSPACE DCC EROP X4151 F9 KF-4 STNR ALT RESERVATION AREA A WI AN AREA DEFINED AS 283600N0803800W TO 290700N0800700W TO 290000N0795800W TO 283500N0802200W TO 282900N0803400W TO 283100N0803800W TO POINT OF ORIGIN SFC-UNL CAUTION SPACE LAUNCH/HAZARDOUS OPS AND POSSIBILITY OF FALLING SPACE DEBRIS 2612200822-2612201149",
+"reason": "EROP X4151 F9 KF-4",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83511225",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-18T12:07:02.697Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZJX-12%2F351-26": {
+"lastmod": "2026-12-18T11:16:37.767Z",
+"link_seen": [
+"launch-f9-amazon-leo-lf-04"
+],
+"notice": {
+"areas": [
+[
+[
+31.65,
+-77.75
+],
+[
+33.5,
+-75.55
+],
+[
+33.6167,
+-75.35
+],
+[
+33.5833,
+-74.7833
+],
+[
+33.4667,
+-74.6167
+],
+[
+33.1167,
+-74.6333
+],
+[
+33.0,
+-74.8333
+],
+[
+31.3,
+-77.3833
+],
+[
+31.65,
+-77.75
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-20T11:49:00.000Z",
+"start": "2026-12-20T08:22:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZJX-12/351-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-amazon-leo-lf-04",
+"title": "Amazon Leo (LF-04)"
+}
+],
+"markers": [],
+"name": "12/351",
+"page": "https://space-notices.com/notice/notam-ZJX-12%2F351-26",
+"raw": "!CARF 12/351 ZJX AIRSPACE DCC EROP X4151 F9 KF-4 STNR ALT RESERVATION AREA B WI AN AREA DEFINED AS 313900N0774500W TO 333000N0753300W TO 333700N0752100W TO 333500N0744700W TO 332800N0743700W TO 330700N0743800W TO 330000N0745000W TO 311800N0772300W TO POINT OF ORIGIN SFC-UNL CAUTION SPACE LAUNCH/HAZARDOUS OPS AND POSSIBILITY OF FALLING SPACE DEBRIS 2612200822-2612201149",
+"reason": "EROP X4151 F9 KF-4",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83511377",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-18T11:16:37.767Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/notam-ZLA-09%2F081-26": {
 "gone": "2026-09-25",
 "lastmod": "2026-09-08T10:12:31.561Z",
@@ -352790,6 +353008,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F355-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-11-28T11:02:31.550Z",
 "notice": {
 "areas": [
@@ -352862,6 +353081,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F364-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-11-28T14:06:39.217Z",
 "notice": {
 "areas": [
@@ -352918,6 +353138,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F365-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-11-28T14:06:33.491Z",
 "notice": {
 "areas": [
@@ -352974,6 +353195,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F366-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-11-28T11:02:44.154Z",
 "notice": {
 "areas": [
@@ -353306,6 +353528,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F383-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-11-30T11:24:41.978Z",
 "notice": {
 "areas": [
@@ -353362,6 +353585,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F387-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-11-30T11:25:17.546Z",
 "notice": {
 "areas": [
@@ -353418,6 +353642,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F388-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-11-30T11:25:12.784Z",
 "notice": {
 "areas": [
@@ -353490,6 +353715,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-11%2F389-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-11-30T11:24:55.111Z",
 "notice": {
 "areas": [
@@ -353682,6 +353908,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-12%2F013-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-12-02T12:10:28.724Z",
 "notice": {
 "areas": [
@@ -353738,6 +353965,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-12%2F015-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-12-02T12:28:17.539Z",
 "notice": {
 "areas": [
@@ -353794,6 +354022,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-12%2F017-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-12-02T12:28:46.174Z",
 "notice": {
 "areas": [
@@ -353850,6 +354079,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-12%2F018-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-12-02T12:29:01.177Z",
 "notice": {
 "areas": [
@@ -356474,6 +356704,142 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-16T14:22:30.888Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZLA-12%2F344-26": {
+"lastmod": "2026-12-18T10:58:52.916Z",
+"notice": {
+"areas": [
+[
+[
+32.7167,
+-119.5167
+],
+[
+32.75,
+-119.4667
+],
+[
+33.2167,
+-119.65
+],
+[
+34.1167,
+-120.1167
+],
+[
+34.5667,
+-120.3833
+],
+[
+34.6667,
+-120.5
+],
+[
+34.65,
+-120.6333
+],
+[
+34.5333,
+-120.6333
+],
+[
+34.3333,
+-120.5333
+],
+[
+32.9,
+-119.7
+],
+[
+32.7167,
+-119.5167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-21T01:07:00.000Z",
+"start": "2026-12-20T20:45:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/344-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-starlink-15-21",
+"title": "Starlink Group 15-21"
+}
+],
+"markers": [],
+"name": "12/344",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F344-26",
+"raw": "!CARF 12/344 ZLA AIRSPACE DCC SX STARLINK 15-21 26-82 STNR ALT RESERVATION AREA A WI AN AREA DEFINED AS 324300N1193100W TO 324500N1192800W TO 331300N1193900W TO 340700N1200700W TO 343400N1202300W TO 344000N1203000W TO 343900N1203800W TO 343200N1203800W TO 342000N1203200W TO 325400N1194200W TO POINT OF ORIGIN SFC-UNL 2612202045-2612210107",
+"reason": "SX STARLINK 15-21 26-82",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83511124",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-18T10:58:52.916Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZLA-12%2F346-26": {
+"lastmod": "2026-12-18T10:58:44.926Z",
+"notice": {
+"areas": [
+[
+[
+31.6333,
+-119.05
+],
+[
+32.45,
+-119.3833
+],
+[
+32.5,
+-119.3167
+],
+[
+31.7333,
+-118.8333
+],
+[
+31.6333,
+-119.05
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-21T01:09:00.000Z",
+"start": "2026-12-20T20:45:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/346-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-starlink-15-21",
+"title": "Starlink Group 15-21"
+}
+],
+"markers": [],
+"name": "12/346",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F346-26",
+"raw": "!CARF 12/346 ZLA AIRSPACE DCC SX STARLINK 15-21 26-82 STNR ALT RESERVATION AREA B WI AN AREA DEFINED AS 313800N1190300W TO 322700N1192300W TO 323000N1191900W TO 314400N1185000W TO POINT OF ORIGIN SFC-UNL 2612202045-2612210109",
+"reason": "SX STARLINK 15-21 26-82",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83511180",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-18T10:58:44.926Z"
 },
 "via": "sitemap"
 },
@@ -374467,6 +374833,73 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/notam-ZMA-12%2F347-26": {
+"lastmod": "2026-12-18T11:07:36.895Z",
+"link_seen": [
+"launch-f9-amazon-leo-lf-04"
+],
+"notice": {
+"areas": [
+[
+[
+28.6,
+-80.6333
+],
+[
+29.1167,
+-80.1167
+],
+[
+29.0,
+-79.9667
+],
+[
+28.5833,
+-80.3667
+],
+[
+28.4833,
+-80.5667
+],
+[
+28.5167,
+-80.6333
+],
+[
+28.6,
+-80.6333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-20T11:49:00.000Z",
+"start": "2026-12-20T08:22:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZMA-12/347-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-amazon-leo-lf-04",
+"title": "Amazon Leo (LF-04)"
+}
+],
+"markers": [],
+"name": "12/347",
+"page": "https://space-notices.com/notice/notam-ZMA-12%2F347-26",
+"raw": "!CARF 12/347 ZMA AIRSPACE DCC EROP X4151 F9 KF-4 STNR ALT RESERVATION AREA A WI AN AREA DEFINED AS 283600N0803800W TO 290700N0800700W TO 290000N0795800W TO 283500N0802200W TO 282900N0803400W TO 283100N0803800W TO POINT OF ORIGIN SFC-UNL CAUTION SPACE LAUNCH/HAZARDOUS OPS AND POSSIBILITY OF FALLING SPACE DEBRIS 2612200822-2612201149",
+"reason": "EROP X4151 F9 KF-4",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83511236",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-18T11:07:36.895Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/notam-ZNY-09%2F367-26": {
 "gone": "2026-10-16",
 "lastmod": "2026-09-30T12:13:44.696Z",
@@ -375423,6 +375856,81 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-16T14:13:47.597Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZNY-12%2F349-26": {
+"lastmod": "2026-12-18T12:06:59.683Z",
+"link_seen": [
+"launch-f9-amazon-leo-lf-04"
+],
+"notice": {
+"areas": [
+[
+[
+31.65,
+-77.75
+],
+[
+33.5,
+-75.55
+],
+[
+33.6167,
+-75.35
+],
+[
+33.5833,
+-74.7833
+],
+[
+33.4667,
+-74.6167
+],
+[
+33.1167,
+-74.6333
+],
+[
+33.0,
+-74.8333
+],
+[
+31.3,
+-77.3833
+],
+[
+31.65,
+-77.75
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-20T11:49:00.000Z",
+"start": "2026-12-20T08:22:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZNY-12/349-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-amazon-leo-lf-04",
+"title": "Amazon Leo (LF-04)"
+}
+],
+"markers": [],
+"name": "12/349",
+"page": "https://space-notices.com/notice/notam-ZNY-12%2F349-26",
+"raw": "!CARF 12/349 ZNY AIRSPACE DCC EROP X4151 F9 KF-4 STNR ALT RESERVATION AREA B WI AN AREA DEFINED AS 313900N0774500W TO 333000N0753300W TO 333700N0752100W TO 333500N0744700W TO 332800N0743700W TO 330700N0743800W TO 330000N0745000W TO 311800N0772300W TO POINT OF ORIGIN SFC-UNL CAUTION SPACE LAUNCH/HAZARDOUS OPS AND POSSIBILITY OF FALLING SPACE DEBRIS 2612200822-2612201149",
+"reason": "EROP X4151 F9 KF-4",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83511365",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-18T12:06:59.683Z"
 },
 "via": "sitemap"
 },
@@ -377132,6 +377640,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZOA-11%2F357-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-11-28T14:06:24.291Z",
 "notice": {
 "areas": [
@@ -377204,6 +377713,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZOA-11%2F382-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-11-30T11:24:50.595Z",
 "notice": {
 "areas": [
@@ -377276,6 +377786,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZOA-12%2F020-26": {
+"gone": "2026-12-18",
 "lastmod": "2026-12-02T12:29:07.297Z",
 "notice": {
 "areas": [
@@ -389034,6 +389545,81 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/notam-ZWY-12%2F350-26": {
+"lastmod": "2026-12-18T11:16:42.150Z",
+"link_seen": [
+"launch-f9-amazon-leo-lf-04"
+],
+"notice": {
+"areas": [
+[
+[
+31.65,
+-77.75
+],
+[
+33.5,
+-75.55
+],
+[
+33.6167,
+-75.35
+],
+[
+33.5833,
+-74.7833
+],
+[
+33.4667,
+-74.6167
+],
+[
+33.1167,
+-74.6333
+],
+[
+33.0,
+-74.8333
+],
+[
+31.3,
+-77.3833
+],
+[
+31.65,
+-77.75
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-20T11:49:00.000Z",
+"start": "2026-12-20T08:22:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZWY-12/350-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-amazon-leo-lf-04",
+"title": "Amazon Leo (LF-04)"
+}
+],
+"markers": [],
+"name": "12/350",
+"page": "https://space-notices.com/notice/notam-ZWY-12%2F350-26",
+"raw": "!CARF 12/350 ZWY AIRSPACE DCC EROP X4151 F9 KF-4 STNR ALT RESERVATION AREA B WI AN AREA DEFINED AS 313900N0774500W TO 333000N0753300W TO 333700N0752100W TO 333500N0744700W TO 332800N0743700W TO 330700N0743800W TO 330000N0745000W TO 311800N0772300W TO POINT OF ORIGIN. SFC-UNL CAUTION SPACE LAUNCH/HAZARDOUS OPS AND POSSIBILITY OF FALLING SPACE DEBRIS 2612200822-2612201149",
+"reason": "EROP X4151 F9 KF-4",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83511380",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-18T11:16:42.150Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/notam-ZYSH-A4011%2F26": {
 "lastmod": "2026-08-28T02:38:08.044Z",
 "notice": {
@@ -391279,6 +391865,39 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/starbase-road-delay-28a5e20f-a13f-4567-9860-5edbb33eac85": {
+"lastmod": "2026-12-18T07:08:31.548Z",
+"notice": {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-18T10:00:00.000Z",
+"start": "2026-12-18T07:00:00.000Z"
+}
+],
+"height": null,
+"id": "starbase-road-delay-28a5e20f-a13f-4567-9860-5edbb33eac85",
+"kind": "ROAD_DELAY",
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
+"markers": [],
+"name": "Dec 18 Production -> Pad",
+"page": "https://space-notices.com/notice/starbase-road-delay-28a5e20f-a13f-4567-9860-5edbb33eac85",
+"raw": "Description: Production to Pad\nDate: December 18 1:00 AM to December 18 4:00 AM",
+"reason": "Production to Pad",
+"source": {
+"link": "https://www.starbase.texas.gov/beach-road-access",
+"name": "City of Starbase"
+},
+"updated": "2026-12-18T07:08:31.548Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/starbase-road-delay-2e6eb31c-5cd1-42cf-8e6e-8d863590b699": {
 "lastmod": "2026-10-27T23:26:30.865Z",
 "notice": {
@@ -391745,10 +392364,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/starbase-road-delay-7d5fb911-1795-484b-b679-ba4f7418f5a4": {
-"lastmod": "2026-12-17T20:28:35.983Z",
-"link_seen": [
-"collection-starbase-tx-construction-testing"
-],
+"lastmod": "2026-12-18T06:38:31.271Z",
 "notice": {
 "areas": [],
 "cancelled": false,
@@ -391776,7 +392392,7 @@
 "link": "https://www.starbase.texas.gov/beach-road-access",
 "name": "City of Starbase"
 },
-"updated": "2026-12-17T20:28:35.983Z"
+"updated": "2026-12-18T06:38:31.271Z"
 },
 "via": "sitemap"
 },
@@ -397213,6 +397829,265 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-07-08T13:56:01.321Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/tfr-ZHU-6%2F4156": {
+"lastmod": "2026-12-18T12:06:54.969Z",
+"notice": {
+"areas": [
+[
+[
+25.9333,
+-97.1667
+],
+[
+26.0167,
+-97.2
+],
+[
+26.0667,
+-97.1167
+],
+[
+26.1,
+-96.9167
+],
+[
+26.0,
+-96.9167
+],
+[
+26.0,
+-97.0
+],
+[
+25.9333,
+-97.1667
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-21T22:29:00.000Z",
+"start": "2026-12-21T19:08:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "tfr-ZHU-6/4156",
+"kind": "TFR",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "FDC 6/4156",
+"page": "https://space-notices.com/notice/tfr-ZHU-6%2F4156",
+"raw": "!FDC 6/4156 ZHU TX..AIRSPACE STARBASE, TX..TEMPORARY FLIGHT RESTRICTIONS. PURSUANT TO 14 CFR SECTION 91.143, SPACE OPS AREA, ACFT OPS ARE PROHIBITED WI AN AREA DEFINED AS 255600N0971000W (BRO078011.3) TO 260100N0971200W (BRO051011) TO 260400N0970700W (BRO050016.4) TO 260600N0965500W (BRO058026.9) TO 260000N0965500W (BRO071025.2) TO 260000N0970000W (BRO068020.8) TO POINT OF ORIGIN SFC-UNL EFFECTIVE 2612211908 UTC (1308 LOCAL 12/21/26) UNTIL 2612212229 UTC (1629 LOCAL 12/21/26). SPACE OPS AREA: ACFT OPS ARE PROHIBITIED. EXCLUDING AIRSPACE OVER INTERNATIONAL WATERS. UAS OPR WHO DO NOT COMPLY WITH APPLICABLE AIRSPACE RESTRICTIONS ARE WARNED THAT PURSUANT TO 10 U.S.C.SECTION 130I AND 6 U.S.C.SECTION 124N, THE DEPARTMENT OF DEFENSE (DOD), THE DEPARTMENT OF HOMELAND SECURITY (DHS) OR THE DEPARTMENT OF JUSTICE (DOJ) MAY TAKE SECURITY ACTION THAT RESULTS IN THE INTERFERENCE, DISRUPTION, SEIZURE, DAMAGING, OR DESTRUCTION OF UNMANNED ACFT DEEMED TO POSE A CREDIBLE SAFETY OR SECURITY THREAT TO PROTECTED PERSONNEL, FAC, OR ASSETS. THE HOUSTON /ZHU/ ARTCC, TEL 281-230-5560, IS THE CDN FAC. 2612211908-2612212229",
+"reason": "SPACE OPS AREA",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83511945",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-18T12:06:54.969Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/tfr-ZHU-6%2F4157": {
+"lastmod": "2026-12-18T12:06:48.498Z",
+"notice": {
+"areas": [
+[
+[
+25.9333,
+-97.1667
+],
+[
+26.0167,
+-97.2
+],
+[
+26.0667,
+-97.1167
+],
+[
+26.1,
+-96.9167
+],
+[
+26.0,
+-96.9167
+],
+[
+26.0,
+-97.0
+],
+[
+25.9333,
+-97.1667
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-21T22:55:00.000Z",
+"start": "2026-12-21T20:45:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "tfr-ZHU-6/4157",
+"kind": "TFR",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "FDC 6/4157",
+"page": "https://space-notices.com/notice/tfr-ZHU-6%2F4157",
+"raw": "!FDC 6/4157 ZHU TX..AIRSPACE STARBASE, TX..TEMPORARY FLIGHT RESTRICTIONS. PURSUANT TO 14 CFR SECTION 91.143, SPACE OPS AREA, ACFT OPS ARE PROHIBITED WI AN AREA DEFINED AS 255600N0971000W (BRO078011.3) TO 260100N0971200W (BRO051011) TO 260400N0970700W (BRO050016.4) TO 260600N0965500W (BRO058026.9) TO 260000N0965500W (BRO071025.2) TO 260000N0970000W (BRO068020.8) TO POINT OF ORIGIN SFC-UNL EFFECTIVE 2612212045 UTC (1445 LOCAL 12/21/26) UNTIL 2612212255 UTC (1655 LOCAL 12/21/26). SPACE OPS AREA: ACFT OPS ARE PROHIBITIED. EXCLUDING AIRSPACE OVER INTERNATIONAL WATERS. UAS OPR WHO DO NOT COMPLY WITH APPLICABLE AIRSPACE RESTRICTIONS ARE WARNED THAT PURSUANT TO 10 U.S.C.SECTION 130I AND 6 U.S.C.SECTION 124N, THE DEPARTMENT OF DEFENSE (DOD), THE DEPARTMENT OF HOMELAND SECURITY (DHS) OR THE DEPARTMENT OF JUSTICE (DOJ) MAY TAKE SECURITY ACTION THAT RESULTS IN THE INTERFERENCE, DISRUPTION, SEIZURE, DAMAGING, OR DESTRUCTION OF UNMANNED ACFT DEEMED TO POSE A CREDIBLE SAFETY OR SECURITY THREAT TO PROTECTED PERSONNEL, FAC, OR ASSETS. THE HOUSTON /ZHU/ ARTCC, TEL 281-230-5560, IS THE CDN FAC. 2612212045-2612212255",
+"reason": "SPACE OPS AREA",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83511964",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-18T12:06:48.498Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/tfr-ZHU-6%2F4158": {
+"lastmod": "2026-12-18T12:06:52.518Z",
+"notice": {
+"areas": [
+[
+[
+25.9333,
+-97.1667
+],
+[
+26.0167,
+-97.2
+],
+[
+26.0667,
+-97.1167
+],
+[
+26.1,
+-96.9167
+],
+[
+26.0,
+-96.9167
+],
+[
+26.0,
+-97.0
+],
+[
+25.9333,
+-97.1667
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-22T22:29:00.000Z",
+"start": "2026-12-22T19:08:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "tfr-ZHU-6/4158",
+"kind": "TFR",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "FDC 6/4158",
+"page": "https://space-notices.com/notice/tfr-ZHU-6%2F4158",
+"raw": "!FDC 6/4158 ZHU TX..AIRSPACE STARBASE, TX..TEMPORARY FLIGHT RESTRICTIONS. PURSUANT TO 14 CFR SECTION 91.143, SPACE OPS AREA, ACFT OPS ARE PROHIBITED WI AN AREA DEFINED AS 255600N0971000W (BRO078011.3) TO 260100N0971200W (BRO051011) TO 260400N0970700W (BRO050016.4) TO 260600N0965500W (BRO058026.9) TO 260000N0965500W (BRO071025.2) TO 260000N0970000W (BRO068020.8) TO POINT OF ORIGIN SFC-UNL EFFECTIVE 2612221908 UTC (1308 LOCAL 12/22/26) UNTIL 2612222229 UTC (1629 LOCAL 12/22/26). SPACE OPS AREA: ACFT OPS ARE PROHIBITIED. EXCLUDING AIRSPACE OVER INTERNATIONAL WATERS. UAS OPR WHO DO NOT COMPLY WITH APPLICABLE AIRSPACE RESTRICTIONS ARE WARNED THAT PURSUANT TO 10 U.S.C.SECTION 130I AND 6 U.S.C.SECTION 124N, THE DEPARTMENT OF DEFENSE (DOD), THE DEPARTMENT OF HOMELAND SECURITY (DHS) OR THE DEPARTMENT OF JUSTICE (DOJ) MAY TAKE SECURITY ACTION THAT RESULTS IN THE INTERFERENCE, DISRUPTION, SEIZURE, DAMAGING, OR DESTRUCTION OF UNMANNED ACFT DEEMED TO POSE A CREDIBLE SAFETY OR SECURITY THREAT TO PROTECTED PERSONNEL, FAC, OR ASSETS. THE HOUSTON /ZHU/ ARTCC, TEL 281-230-5560, IS THE CDN FAC. 2612221908-2612222229",
+"reason": "SPACE OPS AREA",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83511960",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-18T12:06:52.518Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/tfr-ZHU-6%2F4159": {
+"lastmod": "2026-12-18T12:00:51.231Z",
+"link_seen": [
+"launch-starship-starlink-31-3-starship-flight-16"
+],
+"notice": {
+"areas": [
+[
+[
+25.9333,
+-97.1667
+],
+[
+26.0167,
+-97.2
+],
+[
+26.0667,
+-97.1167
+],
+[
+26.1,
+-96.9167
+],
+[
+26.0,
+-96.9167
+],
+[
+26.0,
+-97.0
+],
+[
+25.9333,
+-97.1667
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-20T22:55:00.000Z",
+"start": "2026-12-20T20:45:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "tfr-ZHU-6/4159",
+"kind": "TFR",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "FDC 6/4159",
+"page": "https://space-notices.com/notice/tfr-ZHU-6%2F4159",
+"raw": "!FDC 6/4159 ZHU TX..AIRSPACE STARBASE, TX..TEMPORARY FLIGHT RESTRICTIONS. PURSUANT TO 14 CFR SECTION 91.143, SPACE OPS AREA, ACFT OPS ARE PROHIBITED WI AN AREA DEFINED AS 255600N0971000W (BRO078011.3) TO 260100N0971200W (BRO051011) TO 260400N0970700W (BRO050016.4) TO 260600N0965500W (BRO058026.9) TO 260000N0965500W (BRO071025.2) TO 260000N0970000W (BRO068020.8) TO POINT OF ORIGIN. SFC-UNL EFFECTIVE 2612202045 UTC (1445 LOCAL 12/20/26) UNTIL 2612202255 UTC (1655 LOCAL 12/20/26). SPACE OPS AREA: ACFT OPS ARE PROHIBITIED. EXCLUDING AIRSPACE OVER INTERNATIONAL WATERS. UAS OPR WHO DO NOT COMPLY WITH APPLICABLE AIRSPACE RESTRICTIONS ARE WARNED THAT PURSUANT TO 10 U.S.C. SECTION 130I AND 6 U.S.C. SECTION 124N, THE DEPARTMENT OF DEFENSE (DOD), THE DEPARTMENT OF HOMELAND SECURITY (DHS) OR THE DEPARTMENT OF JUSTICE (DOJ) MAY TAKE SECURITY ACTION THAT RESULTS IN THE INTERFERENCE, DISRUPTION, SEIZURE, DAMAGING, OR DESTRUCTION OF UNMANNED ACFT DEEMED TO POSE A CREDIBLE SAFETY OR SECURITY THREAT TO PROTECTED PERSONNEL, FAC, OR ASSETS. HOUSTON /ZHU/ ARTCC TEL 281-230-5560 IS THE FAA CDN FAC. 2612202045-2612202255",
+"reason": "SPACE OPS AREA",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83511994",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-18T12:00:51.231Z"
 },
 "via": "sitemap"
 },
