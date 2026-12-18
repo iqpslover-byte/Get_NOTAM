@@ -1,5 +1,5 @@
 {
-"count": 3193,
+"count": 3200,
 "notices": [
 {
 "areas": [
@@ -189526,7 +189526,137 @@
 "link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=P&msgSqncNumber=3720&createdOn=26&category=14&output=html",
 "name": "US National Geospatial-Intelligence Agency"
 },
-"updated": "2026-12-16T19:27:19.361Z"
+"updated": "2026-12-18T03:03:06.340Z"
+},
+{
+"areas": [
+[
+[
+-39.2,
+177.8
+],
+[
+-39.2,
+177.95
+],
+[
+-39.25,
+178.6
+],
+[
+-39.5,
+178.5
+],
+[
+-39.4,
+177.75
+],
+[
+-39.2,
+177.8
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-01-03T06:15:00.000Z",
+"start": "2026-12-20T23:45:00.000Z"
+}
+],
+"height": null,
+"id": "nav-warning-HYDROPAC 3750/26",
+"kind": "NAVWARNING",
+"launches": [
+{
+"id": "launch-electron-loxsat-1",
+"title": "LOXSAT 1"
+}
+],
+"markers": [],
+"name": "HYDROPAC 3750/26",
+"page": "https://space-notices.com/notice/nav-warning-HYDROPAC%203750%2F26",
+"raw": "180217Z DEC 26\nHYDROPAC 3750/26.\nSOUTH PACIFIC.\nNEW ZEALAND.\n1. HAZARDOUS OPERATIONS, ROCKET LAUNCHING \n   202345Z DEC TO 030615Z JAN 27\n   IN AREA BOUND BY\n   39-12.00S 177-48.00E, 39-12.00S 177-57.00E,\n   39-15.00S 178-36.00E, 39-30.00S 178-30.00E,\n   39-24.00S 177-45.00E.\n2. CANCEL THIS MSG 030715Z JAN 27.\n",
+"reason": "HAZARDOUS OPERATIONS, ROCKET LAUNCHING",
+"source": {
+"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=P&msgSqncNumber=3750&createdOn=26&category=14&output=html",
+"name": "US National Geospatial-Intelligence Agency"
+},
+"updated": "2026-12-18T02:37:15.657Z"
+},
+{
+"areas": [
+[
+[
+-39.1,
+-176.6
+],
+[
+-39.2,
+-172.1
+],
+[
+-40.8,
+-172.1
+],
+[
+-40.7,
+-176.7
+],
+[
+-39.1,
+-176.6
+]
+],
+[
+[
+-39.1,
+-163.2
+],
+[
+-38.6,
+-158.3
+],
+[
+-40.2,
+-157.9
+],
+[
+-40.7,
+-163.0
+],
+[
+-39.1,
+-163.2
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-01-03T06:15:00.000Z",
+"start": "2026-12-20T23:45:00.000Z"
+}
+],
+"height": null,
+"id": "nav-warning-HYDROPAC 3751/26",
+"kind": "NAVWARNING",
+"launches": [
+{
+"id": "launch-electron-loxsat-1",
+"title": "LOXSAT 1"
+}
+],
+"markers": [],
+"name": "HYDROPAC 3751/26",
+"page": "https://space-notices.com/notice/nav-warning-HYDROPAC%203751%2F26",
+"raw": "180229Z DEC 26\nHYDROPAC 3751/26.\nSOUTH PACIFIC.\n1. HAZARDOUS OPERATIONS, SPACE DEBRIS\n   202345Z DEC TO 030615Z JAN 27\n   IN AREAS BOUND BY:\n   A. 39-06.00S 176-36.00W, 39-12.00S 172-06.00W,\n      40-48.00S 172-06.00W, 40-42.00S 176-42.00W.\n   B. 39-06.00S 163-12.00W, 38-36.00S 158-18.00W,\n      40-12.00S 157-54.00W, 40-42.00S 163-00.00W.\n2. CANCEL THIS MSG 030715Z JAN 27.\n",
+"reason": "HAZARDOUS OPERATIONS, SPACE DEBRIS",
+"source": {
+"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=P&msgSqncNumber=3751&createdOn=26&category=14&output=html",
+"name": "US National Geospatial-Intelligence Agency"
+},
+"updated": "2026-12-18T02:37:24.863Z"
 },
 {
 "areas": [
@@ -299301,7 +299431,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83502784",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-17T22:27:36.353Z"
+"updated": "2026-12-17T23:30:06.718Z"
 },
 {
 "areas": [
@@ -299866,6 +299996,66 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-17T21:18:38.265Z"
+},
+{
+"areas": [
+[
+[
+-9.9,
+137.3333
+],
+[
+-9.5167,
+137.95
+],
+[
+-13.3833,
+140.3833
+],
+[
+-13.7667,
+139.75
+],
+[
+-9.9,
+137.3333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-21T19:08:00.000Z",
+"start": "2026-12-21T18:31:00.000Z"
+},
+{
+"end": "2026-12-22T19:30:00.000Z",
+"start": "2026-12-22T18:00:00.000Z"
+},
+{
+"end": "2026-12-23T19:30:00.000Z",
+"start": "2026-12-23T18:00:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-YBBB-D9067/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "collection-chinese-unknown",
+"title": "Chinese Notices"
+}
+],
+"markers": [],
+"name": "D9067/26",
+"page": "https://space-notices.com/notice/notam-YBBB-D9067%2F26",
+"raw": "D9067/26 NOTAMN\r\nQ) YBBB/QRDCA/IV/BO/W/000/999/1140S13852E150\r\nA) YBBB\r\nB) 2612211831 C) 2612231930\r\nD) 2612211831 TO 2612211908\r\n   2612221800 TO 2612221930\r\n   2612231800 TO 2612231930\r\nE) TEMPO DANGER AREA ACT\r\nDUE CHINESE AEROSPACE FLIGHT ACTIVITIES WILL TAKE PLACE\r\nFLW RECEIVED FM CIVIL AVIATION ADMINISTRATION OF CHINA:\r\nTHE FLIGHT SAFETY OF ACFT MAY BE AFFECTED IN THE FOLLOWING &apos;AREA PS&apos;\r\nBOUNDED BY: 0954S 13720E - 0931S 13757E - 1323S 14023E - \r\n1346S 13945E - 0954S 13720E\r\nCTC OFFICE OF AIRSPACE REGULATION TEL: 02 6217 1177 OPTION 5\r\nF) SFC G) UNL",
+"reason": "DUE CHINESE AEROSPACE FLIGHT ACTIVITIES WILL TAKE PLACE",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83504045",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-18T00:07:35.791Z"
 },
 {
 "areas": [
@@ -302628,6 +302818,86 @@
 "areas": [
 [
 [
+-13.2667,
+91.5167
+],
+[
+-13.6167,
+93.2
+],
+[
+-38.4333,
+87.1167
+],
+[
+-38.0333,
+85.0167
+],
+[
+-13.2667,
+91.5167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-20T04:11:00.000Z",
+"start": "2026-12-20T02:55:00.000Z"
+},
+{
+"end": "2026-12-21T04:11:00.000Z",
+"start": "2026-12-21T02:55:00.000Z"
+},
+{
+"end": "2026-12-22T04:11:00.000Z",
+"start": "2026-12-22T02:55:00.000Z"
+},
+{
+"end": "2026-12-23T04:11:00.000Z",
+"start": "2026-12-23T02:55:00.000Z"
+},
+{
+"end": "2026-12-24T04:11:00.000Z",
+"start": "2026-12-24T02:55:00.000Z"
+},
+{
+"end": "2026-12-25T04:11:00.000Z",
+"start": "2026-12-25T02:55:00.000Z"
+},
+{
+"end": "2026-12-26T04:11:00.000Z",
+"start": "2026-12-26T02:55:00.000Z"
+},
+{
+"end": "2026-12-27T04:11:00.000Z",
+"start": "2026-12-27T02:55:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-YMMM-E4705/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-ariane-62-metop-sg-b1",
+"title": "Metop-SG B1"
+}
+],
+"markers": [],
+"name": "E4705/26",
+"page": "https://space-notices.com/notice/notam-YMMM-E4705%2F26",
+"raw": "E4705/26 NOTAMN\r\nQ) YMMM/QRDCA/IV/BO/W/000/999/2549S08906E768\r\nA) YMMM\r\nB) 2612200255 C) 2612270411\r\nD) DAILY 0255-0411\r\nE) TEMPO DANGER AREA ACT\r\nARIANE6 VA272 ROCKET LAUNCH FM FRENCH GUIANA WILL TAKE PLACE\r\nWITH DEBRIS FALLING AREA ZD WILL IMPACT THE MELBOURNE FLIGHT\r\nINFORMATION REGION (FIR) BOUNDED BY THE FOLLOWING COORDINATES:\r\n1316S 9131E - 1337S 9312E - 3826S 8707E - 3802S 8501E - 1316S 9131E\r\nF) SFC G) UNL",
+"reason": "ARIANE6 VA272 ROCKET LAUNCH",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83507626",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-18T03:48:39.777Z"
+},
+{
+"areas": [
+[
+[
 -19.3833,
 -148.8167
 ],
@@ -304328,6 +304598,96 @@
 "name": "Texas Commission on Environmental Quality"
 },
 "updated": "2026-11-20T23:03:59.662Z"
+},
+{
+"areas": [
+[
+[
+26.2833,
+132.3167
+],
+[
+27.25,
+131.1167
+],
+[
+27.7833,
+131.6667
+],
+[
+26.8167,
+132.85
+],
+[
+26.2833,
+132.3167
+]
+],
+[
+[
+25.95,
+132.7333
+],
+[
+26.9333,
+131.55
+],
+[
+27.4667,
+132.1
+],
+[
+26.5,
+133.2833
+],
+[
+25.95,
+132.7333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-27T04:00:00.000Z",
+"start": "2026-12-27T00:00:00.000Z"
+},
+{
+"end": "2026-12-28T04:00:00.000Z",
+"start": "2026-12-28T00:00:00.000Z"
+},
+{
+"end": "2026-12-29T04:00:00.000Z",
+"start": "2026-12-29T00:00:00.000Z"
+},
+{
+"end": "2026-12-30T04:00:00.000Z",
+"start": "2026-12-30T00:00:00.000Z"
+},
+{
+"end": "2026-12-31T04:00:00.000Z",
+"start": "2026-12-31T00:00:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-RJJJ-P6410/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "collection-chinese-unknown",
+"title": "Chinese Notices"
+}
+],
+"markers": [],
+"name": "P6410/26",
+"page": "https://space-notices.com/notice/notam-RJJJ-P6410%2F26",
+"raw": "P6410/26 NOTAMN\r\nQ)RJJJ/QXXXX/IV/NBO/E/000/999/2652N13212E063\r\nA)RJJJ B)2612270000 C)2612310400\r\nD)0000/0400\r\nE)DUE TO AN AEROSPACE FLIGHT ACTIVITY, THE FLIGHT SAFETY OF THE\r\nAIRCRAFT IN FOLLOWING AREA MAY BE AFFECTED THRU DEC 27-31 2026.\r\n\r\nAREA1:\r\n2617N13219E - 2715N13107E - 2747N13140E - 2649N13251E - 2617N13219E\r\n\r\nAREA2:\r\n2557N13244E - 2656N13133E - 2728N13206E - 2630N13317E - 2557N13244E\r\n\r\nALTITUDE:\r\nSFC - UNL\r\n\r\nRMK: ATC WILL NOT CLEAR IFR FLT THRU THIS AREA FOR THE FLIGHT SAFETY.\r\nTHE EXACT AFFECTED DATE AND TIME WILL BE NOTIFIED BY FURTHER NOTAM\r\nRJJJ.\r\nF)SFC G)UNL",
+"reason": "AN AEROSPACE FLIGHT ACTIVITY",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83507153",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-18T03:16:35.471Z"
 },
 {
 "areas": [
@@ -308248,6 +308608,518 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-16T18:59:10.480Z"
+},
+{
+"areas": [
+[
+[
+8.1333,
+-49.3333
+],
+[
+8.1,
+-49.3
+],
+[
+7.55,
+-49.95
+],
+[
+7.5833,
+-49.9833
+],
+[
+8.1333,
+-49.3333
+]
+],
+[
+[
+18.2167,
+-39.7
+],
+[
+18.0333,
+-39.5
+],
+[
+15.7667,
+-41.9167
+],
+[
+15.9667,
+-42.1167
+],
+[
+18.2167,
+-39.7
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-23T10:14:00.000Z",
+"start": "2026-12-23T08:44:00.000Z"
+},
+{
+"end": "2026-12-24T10:14:00.000Z",
+"start": "2026-12-24T08:44:00.000Z"
+},
+{
+"end": "2026-12-25T10:14:00.000Z",
+"start": "2026-12-25T08:44:00.000Z"
+},
+{
+"end": "2026-12-26T10:14:00.000Z",
+"start": "2026-12-26T08:44:00.000Z"
+},
+{
+"end": "2026-12-27T10:14:00.000Z",
+"start": "2026-12-27T08:44:00.000Z"
+},
+{
+"end": "2026-12-28T10:14:00.000Z",
+"start": "2026-12-28T08:44:00.000Z"
+},
+{
+"end": "2026-12-29T10:14:00.000Z",
+"start": "2026-12-29T08:44:00.000Z"
+},
+{
+"end": "2026-12-30T10:14:00.000Z",
+"start": "2026-12-30T08:44:00.000Z"
+},
+{
+"end": "2026-12-31T10:14:00.000Z",
+"start": "2026-12-31T08:44:00.000Z"
+},
+{
+"end": "2027-01-01T10:14:00.000Z",
+"start": "2027-01-01T08:44:00.000Z"
+},
+{
+"end": "2027-01-02T10:14:00.000Z",
+"start": "2027-01-02T08:44:00.000Z"
+},
+{
+"end": "2027-01-03T10:14:00.000Z",
+"start": "2027-01-03T08:44:00.000Z"
+},
+{
+"end": "2027-01-04T10:14:00.000Z",
+"start": "2027-01-04T08:44:00.000Z"
+},
+{
+"end": "2027-01-05T10:14:00.000Z",
+"start": "2027-01-05T08:44:00.000Z"
+},
+{
+"end": "2027-01-06T10:14:00.000Z",
+"start": "2027-01-06T08:44:00.000Z"
+},
+{
+"end": "2027-01-07T10:14:00.000Z",
+"start": "2027-01-07T08:44:00.000Z"
+},
+{
+"end": "2027-01-08T10:14:00.000Z",
+"start": "2027-01-08T08:44:00.000Z"
+},
+{
+"end": "2027-01-09T10:14:00.000Z",
+"start": "2027-01-09T08:44:00.000Z"
+},
+{
+"end": "2027-01-10T10:14:00.000Z",
+"start": "2027-01-10T08:44:00.000Z"
+},
+{
+"end": "2027-01-11T10:14:00.000Z",
+"start": "2027-01-11T08:44:00.000Z"
+},
+{
+"end": "2027-01-12T10:14:00.000Z",
+"start": "2027-01-12T08:44:00.000Z"
+},
+{
+"end": "2027-01-13T10:14:00.000Z",
+"start": "2027-01-13T08:44:00.000Z"
+},
+{
+"end": "2027-01-14T10:14:00.000Z",
+"start": "2027-01-14T08:44:00.000Z"
+},
+{
+"end": "2027-01-15T10:14:00.000Z",
+"start": "2027-01-15T08:44:00.000Z"
+},
+{
+"end": "2027-01-16T10:14:00.000Z",
+"start": "2027-01-16T08:44:00.000Z"
+},
+{
+"end": "2027-01-17T10:14:00.000Z",
+"start": "2027-01-17T08:44:00.000Z"
+},
+{
+"end": "2027-01-18T10:14:00.000Z",
+"start": "2027-01-18T08:44:00.000Z"
+},
+{
+"end": "2027-01-19T10:14:00.000Z",
+"start": "2027-01-19T08:44:00.000Z"
+},
+{
+"end": "2027-01-20T10:14:00.000Z",
+"start": "2027-01-20T08:44:00.000Z"
+},
+{
+"end": "2027-01-21T10:14:00.000Z",
+"start": "2027-01-21T08:44:00.000Z"
+},
+{
+"end": "2027-01-22T10:14:00.000Z",
+"start": "2027-01-22T08:44:00.000Z"
+}
+],
+"height": null,
+"id": "nav-warning-NAVAREA IV 2028/26",
+"kind": "NAVWARNING",
+"launches": [
+{
+"id": "launch-vega-c-iride-1",
+"title": "IRIDE 1"
+}
+],
+"markers": [],
+"name": "NAVAREA IV 2028/26",
+"page": "https://space-notices.com/notice/nav-warning-NAVAREA%20IV%202028%2F26",
+"raw": "180350Z DEC 26\nNAVAREA IV 2028/26.\nNORTH ATLANTIC.\n1. HAZARDOUS OPERATIONS, ROCKET LAUNCHING \n   0844Z TO 1014Z DAILY 23 DEC THRU 22 JAN 27\n   IN AREAS BOUND BY:\n   A. 08-08.00N 049-20.00W, 08-06.00N 049-18.00W,\n      07-33.00N 049-57.00W, 07-35.00N 049-59.00W.\n   B. 18-13.00N 039-42.00W, 18-02.00N 039-30.00W,\n      15-46.00N 041-55.00W, 15-58.00N 042-07.00W.\n2. CANCEL THIS MSG 221114Z JAN 27.\n",
+"reason": "HAZARDOUS OPERATIONS, ROCKET LAUNCHING",
+"source": {
+"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=4&msgSqncNumber=2028&createdOn=26&category=14&output=html",
+"name": "US National Geospatial-Intelligence Agency"
+},
+"updated": "2026-12-18T04:04:57.361Z"
+},
+{
+"areas": [
+[
+[
+-33.6667,
+-112.6667
+],
+[
+-34.4667,
+-111.9
+],
+[
+-48.7333,
+-150.2
+],
+[
+-47.8167,
+-150.5167
+],
+[
+-33.6667,
+-112.6667
+]
+],
+[
+[
+-15.0,
+-117.7667
+],
+[
+-15.7667,
+-116.8333
+],
+[
+-19.55,
+-120.2333
+],
+[
+-18.7667,
+-121.1667
+],
+[
+-15.0,
+-117.7667
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-23T11:59:00.000Z",
+"start": "2026-12-23T10:43:00.000Z"
+},
+{
+"end": "2026-12-23T13:49:00.000Z",
+"start": "2026-12-23T12:33:00.000Z"
+},
+{
+"end": "2026-12-24T11:59:00.000Z",
+"start": "2026-12-24T10:43:00.000Z"
+},
+{
+"end": "2026-12-24T13:49:00.000Z",
+"start": "2026-12-24T12:33:00.000Z"
+},
+{
+"end": "2026-12-25T11:59:00.000Z",
+"start": "2026-12-25T10:43:00.000Z"
+},
+{
+"end": "2026-12-25T13:49:00.000Z",
+"start": "2026-12-25T12:33:00.000Z"
+},
+{
+"end": "2026-12-26T11:59:00.000Z",
+"start": "2026-12-26T10:43:00.000Z"
+},
+{
+"end": "2026-12-26T13:49:00.000Z",
+"start": "2026-12-26T12:33:00.000Z"
+},
+{
+"end": "2026-12-27T11:59:00.000Z",
+"start": "2026-12-27T10:43:00.000Z"
+},
+{
+"end": "2026-12-27T13:49:00.000Z",
+"start": "2026-12-27T12:33:00.000Z"
+},
+{
+"end": "2026-12-28T11:59:00.000Z",
+"start": "2026-12-28T10:43:00.000Z"
+},
+{
+"end": "2026-12-28T13:49:00.000Z",
+"start": "2026-12-28T12:33:00.000Z"
+},
+{
+"end": "2026-12-29T11:59:00.000Z",
+"start": "2026-12-29T10:43:00.000Z"
+},
+{
+"end": "2026-12-29T13:49:00.000Z",
+"start": "2026-12-29T12:33:00.000Z"
+},
+{
+"end": "2026-12-30T11:59:00.000Z",
+"start": "2026-12-30T10:43:00.000Z"
+},
+{
+"end": "2026-12-30T13:49:00.000Z",
+"start": "2026-12-30T12:33:00.000Z"
+},
+{
+"end": "2026-12-31T11:59:00.000Z",
+"start": "2026-12-31T10:43:00.000Z"
+},
+{
+"end": "2026-12-31T13:49:00.000Z",
+"start": "2026-12-31T12:33:00.000Z"
+},
+{
+"end": "2027-01-01T11:59:00.000Z",
+"start": "2027-01-01T10:43:00.000Z"
+},
+{
+"end": "2027-01-01T13:49:00.000Z",
+"start": "2027-01-01T12:33:00.000Z"
+},
+{
+"end": "2027-01-02T11:59:00.000Z",
+"start": "2027-01-02T10:43:00.000Z"
+},
+{
+"end": "2027-01-02T13:49:00.000Z",
+"start": "2027-01-02T12:33:00.000Z"
+},
+{
+"end": "2027-01-03T11:59:00.000Z",
+"start": "2027-01-03T10:43:00.000Z"
+},
+{
+"end": "2027-01-03T13:49:00.000Z",
+"start": "2027-01-03T12:33:00.000Z"
+},
+{
+"end": "2027-01-04T11:59:00.000Z",
+"start": "2027-01-04T10:43:00.000Z"
+},
+{
+"end": "2027-01-04T13:49:00.000Z",
+"start": "2027-01-04T12:33:00.000Z"
+},
+{
+"end": "2027-01-05T11:59:00.000Z",
+"start": "2027-01-05T10:43:00.000Z"
+},
+{
+"end": "2027-01-05T13:49:00.000Z",
+"start": "2027-01-05T12:33:00.000Z"
+},
+{
+"end": "2027-01-06T11:59:00.000Z",
+"start": "2027-01-06T10:43:00.000Z"
+},
+{
+"end": "2027-01-06T13:49:00.000Z",
+"start": "2027-01-06T12:33:00.000Z"
+},
+{
+"end": "2027-01-07T11:59:00.000Z",
+"start": "2027-01-07T10:43:00.000Z"
+},
+{
+"end": "2027-01-07T13:49:00.000Z",
+"start": "2027-01-07T12:33:00.000Z"
+},
+{
+"end": "2027-01-08T11:59:00.000Z",
+"start": "2027-01-08T10:43:00.000Z"
+},
+{
+"end": "2027-01-08T13:49:00.000Z",
+"start": "2027-01-08T12:33:00.000Z"
+},
+{
+"end": "2027-01-09T11:59:00.000Z",
+"start": "2027-01-09T10:43:00.000Z"
+},
+{
+"end": "2027-01-09T13:49:00.000Z",
+"start": "2027-01-09T12:33:00.000Z"
+},
+{
+"end": "2027-01-10T11:59:00.000Z",
+"start": "2027-01-10T10:43:00.000Z"
+},
+{
+"end": "2027-01-10T13:49:00.000Z",
+"start": "2027-01-10T12:33:00.000Z"
+},
+{
+"end": "2027-01-11T11:59:00.000Z",
+"start": "2027-01-11T10:43:00.000Z"
+},
+{
+"end": "2027-01-11T13:49:00.000Z",
+"start": "2027-01-11T12:33:00.000Z"
+},
+{
+"end": "2027-01-12T11:59:00.000Z",
+"start": "2027-01-12T10:43:00.000Z"
+},
+{
+"end": "2027-01-12T13:49:00.000Z",
+"start": "2027-01-12T12:33:00.000Z"
+},
+{
+"end": "2027-01-13T11:59:00.000Z",
+"start": "2027-01-13T10:43:00.000Z"
+},
+{
+"end": "2027-01-13T13:49:00.000Z",
+"start": "2027-01-13T12:33:00.000Z"
+},
+{
+"end": "2027-01-14T11:59:00.000Z",
+"start": "2027-01-14T10:43:00.000Z"
+},
+{
+"end": "2027-01-14T13:49:00.000Z",
+"start": "2027-01-14T12:33:00.000Z"
+},
+{
+"end": "2027-01-15T11:59:00.000Z",
+"start": "2027-01-15T10:43:00.000Z"
+},
+{
+"end": "2027-01-15T13:49:00.000Z",
+"start": "2027-01-15T12:33:00.000Z"
+},
+{
+"end": "2027-01-16T11:59:00.000Z",
+"start": "2027-01-16T10:43:00.000Z"
+},
+{
+"end": "2027-01-16T13:49:00.000Z",
+"start": "2027-01-16T12:33:00.000Z"
+},
+{
+"end": "2027-01-17T11:59:00.000Z",
+"start": "2027-01-17T10:43:00.000Z"
+},
+{
+"end": "2027-01-17T13:49:00.000Z",
+"start": "2027-01-17T12:33:00.000Z"
+},
+{
+"end": "2027-01-18T11:59:00.000Z",
+"start": "2027-01-18T10:43:00.000Z"
+},
+{
+"end": "2027-01-18T13:49:00.000Z",
+"start": "2027-01-18T12:33:00.000Z"
+},
+{
+"end": "2027-01-19T11:59:00.000Z",
+"start": "2027-01-19T10:43:00.000Z"
+},
+{
+"end": "2027-01-19T13:49:00.000Z",
+"start": "2027-01-19T12:33:00.000Z"
+},
+{
+"end": "2027-01-20T11:59:00.000Z",
+"start": "2027-01-20T10:43:00.000Z"
+},
+{
+"end": "2027-01-20T13:49:00.000Z",
+"start": "2027-01-20T12:33:00.000Z"
+},
+{
+"end": "2027-01-21T11:59:00.000Z",
+"start": "2027-01-21T10:43:00.000Z"
+},
+{
+"end": "2027-01-21T13:49:00.000Z",
+"start": "2027-01-21T12:33:00.000Z"
+},
+{
+"end": "2027-01-22T11:59:00.000Z",
+"start": "2027-01-22T10:43:00.000Z"
+},
+{
+"end": "2027-01-22T13:49:00.000Z",
+"start": "2027-01-22T12:33:00.000Z"
+}
+],
+"height": null,
+"id": "nav-warning-HYDROPAC 3753/26",
+"kind": "NAVWARNING",
+"launches": [
+{
+"id": "launch-vega-c-iride-1",
+"title": "IRIDE 1"
+}
+],
+"markers": [],
+"name": "HYDROPAC 3753/26",
+"page": "https://space-notices.com/notice/nav-warning-HYDROPAC%203753%2F26",
+"raw": "180350Z DEC 26\nHYDROPAC 3753/26.\nSOUTH PACIFIC.\n1. HAZARDOUS OPERATIONS, ROCKET LAUNCHING \n   A. 1043Z TO 1159Z DAILY 23 DEC THRU 22 JAN 27\n      IN AREA BOUND BY\n      33-40.00S 112-40.00W, 34-28.00S 111-54.00W,\n      48-44.00S 150-12.00W, 47-49.00S 150-31.00W.\n   B. 1233Z TO 1349Z DAILY 23 DEC THRU 22 JAN 27\n      IN AREA BOUND BY\n      15-00.00S 117-46.00W, 15-46.00S 116-50.00W,\n      19-33.00S 120-14.00W, 18-46.00S 121-10.00W.\n2.  CANCEL THIS MSG 230059Z JAN 27.\n",
+"reason": "HAZARDOUS OPERATIONS, ROCKET LAUNCHING",
+"source": {
+"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=P&msgSqncNumber=3753&createdOn=26&category=14&output=html",
+"name": "US National Geospatial-Intelligence Agency"
+},
+"updated": "2026-12-18T03:56:18.597Z"
 },
 {
 "areas": [],
