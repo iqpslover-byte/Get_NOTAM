@@ -166836,6 +166836,360 @@
 },
 "via": "backfill"
 },
+"https://space-notices.com/notice/nav-warning-NAVAREA%20IV%202032%2F26": {
+"lastmod": "2026-12-19T00:24:44.784Z",
+"link_seen": [
+"launch-ariane-62-metop-sg-b1"
+],
+"notice": {
+"areas": [
+[
+[
+5.45,
+-52.95
+],
+[
+5.2667,
+-52.7333
+],
+[
+5.8333,
+-52.4333
+],
+[
+5.8333,
+-53.05
+],
+[
+5.45,
+-52.95
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-18T01:06:00.000Z",
+"start": "2026-12-18T00:26:00.000Z"
+},
+{
+"end": "2026-12-19T01:06:00.000Z",
+"start": "2026-12-19T00:26:00.000Z"
+},
+{
+"end": "2026-12-20T01:06:00.000Z",
+"start": "2026-12-20T00:26:00.000Z"
+},
+{
+"end": "2026-12-21T01:06:00.000Z",
+"start": "2026-12-21T00:26:00.000Z"
+},
+{
+"end": "2026-12-22T01:06:00.000Z",
+"start": "2026-12-22T00:26:00.000Z"
+},
+{
+"end": "2026-12-23T01:06:00.000Z",
+"start": "2026-12-23T00:26:00.000Z"
+},
+{
+"end": "2026-12-24T01:06:00.000Z",
+"start": "2026-12-24T00:26:00.000Z"
+},
+{
+"end": "2026-12-25T01:06:00.000Z",
+"start": "2026-12-25T00:26:00.000Z"
+},
+{
+"end": "2026-12-26T01:06:00.000Z",
+"start": "2026-12-26T00:26:00.000Z"
+},
+{
+"end": "2026-12-27T01:06:00.000Z",
+"start": "2026-12-27T00:26:00.000Z"
+},
+{
+"end": "2026-12-28T01:06:00.000Z",
+"start": "2026-12-28T00:26:00.000Z"
+},
+{
+"end": "2026-12-29T01:06:00.000Z",
+"start": "2026-12-29T00:26:00.000Z"
+},
+{
+"end": "2026-12-30T01:06:00.000Z",
+"start": "2026-12-30T00:26:00.000Z"
+},
+{
+"end": "2026-12-31T01:06:00.000Z",
+"start": "2026-12-31T00:26:00.000Z"
+},
+{
+"end": "2027-01-01T01:06:00.000Z",
+"start": "2027-01-01T00:26:00.000Z"
+},
+{
+"end": "2027-01-02T01:06:00.000Z",
+"start": "2027-01-02T00:26:00.000Z"
+},
+{
+"end": "2027-01-03T01:06:00.000Z",
+"start": "2027-01-03T00:26:00.000Z"
+},
+{
+"end": "2027-01-04T01:06:00.000Z",
+"start": "2027-01-04T00:26:00.000Z"
+},
+{
+"end": "2027-01-05T01:06:00.000Z",
+"start": "2027-01-05T00:26:00.000Z"
+},
+{
+"end": "2027-01-06T01:06:00.000Z",
+"start": "2027-01-06T00:26:00.000Z"
+},
+{
+"end": "2027-01-07T01:06:00.000Z",
+"start": "2027-01-07T00:26:00.000Z"
+},
+{
+"end": "2027-01-08T01:06:00.000Z",
+"start": "2027-01-08T00:26:00.000Z"
+},
+{
+"end": "2027-01-09T01:06:00.000Z",
+"start": "2027-01-09T00:26:00.000Z"
+},
+{
+"end": "2027-01-10T01:06:00.000Z",
+"start": "2027-01-10T00:26:00.000Z"
+},
+{
+"end": "2027-01-11T01:06:00.000Z",
+"start": "2027-01-11T00:26:00.000Z"
+},
+{
+"end": "2027-01-12T01:06:00.000Z",
+"start": "2027-01-12T00:26:00.000Z"
+},
+{
+"end": "2027-01-13T01:06:00.000Z",
+"start": "2027-01-13T00:26:00.000Z"
+},
+{
+"end": "2027-01-14T01:06:00.000Z",
+"start": "2027-01-14T00:26:00.000Z"
+},
+{
+"end": "2027-01-15T01:06:00.000Z",
+"start": "2027-01-15T00:26:00.000Z"
+},
+{
+"end": "2027-01-16T01:06:00.000Z",
+"start": "2027-01-16T00:26:00.000Z"
+}
+],
+"height": null,
+"id": "nav-warning-NAVAREA IV 2032/26",
+"kind": "NAVWARNING",
+"launches": [
+{
+"id": "launch-ariane-62-metop-sg-b1",
+"title": "Metop-SG B1"
+}
+],
+"markers": [],
+"name": "NAVAREA IV 2032/26",
+"page": "https://space-notices.com/notice/nav-warning-NAVAREA%20IV%202032%2F26",
+"raw": "182327Z DEC 26\nNAVAREA IV 2032/26\nNORTH ATLANTIC.\nFRENCH GUIANA.\n1. HAZARDOUS OPERATIONS, SPACE DEBRIS\n   0026Z TO 0106Z DAILY 18 DEC THRU 16 JAN 27\n   IN AREA BOUND BY\n   05-27.00N 052-57.70W, 05-16.00N 052-44.60W,\n   05-50.00N 052-26.00W, 05-50.00N 053-03.70W.\n2. CANCEL THIS MSG 160206Z JAN 27.\n",
+"reason": "HAZARDOUS OPERATIONS, SPACE DEBRIS",
+"source": {
+"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=4&msgSqncNumber=2032&createdOn=26&category=14&output=html",
+"name": "US National Geospatial-Intelligence Agency"
+},
+"updated": "2026-12-19T00:24:44.784Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/nav-warning-NAVAREA%20IV%202033%2F26": {
+"lastmod": "2026-12-19T00:16:52.797Z",
+"link_seen": [
+"launch-vega-c-iride-1"
+],
+"notice": {
+"areas": [
+[
+[
+5.3833,
+-52.8833
+],
+[
+5.8333,
+-52.7833
+],
+[
+5.8333,
+-51.6833
+],
+[
+5.2,
+-52.6667
+],
+[
+5.3833,
+-52.8833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-23T10:14:00.000Z",
+"start": "2026-12-23T09:34:00.000Z"
+},
+{
+"end": "2026-12-24T10:14:00.000Z",
+"start": "2026-12-24T09:34:00.000Z"
+},
+{
+"end": "2026-12-25T10:14:00.000Z",
+"start": "2026-12-25T09:34:00.000Z"
+},
+{
+"end": "2026-12-26T10:14:00.000Z",
+"start": "2026-12-26T09:34:00.000Z"
+},
+{
+"end": "2026-12-27T10:14:00.000Z",
+"start": "2026-12-27T09:34:00.000Z"
+},
+{
+"end": "2026-12-28T10:14:00.000Z",
+"start": "2026-12-28T09:34:00.000Z"
+},
+{
+"end": "2026-12-29T10:14:00.000Z",
+"start": "2026-12-29T09:34:00.000Z"
+},
+{
+"end": "2026-12-30T10:14:00.000Z",
+"start": "2026-12-30T09:34:00.000Z"
+},
+{
+"end": "2026-12-31T10:14:00.000Z",
+"start": "2026-12-31T09:34:00.000Z"
+},
+{
+"end": "2027-01-01T10:14:00.000Z",
+"start": "2027-01-01T09:34:00.000Z"
+},
+{
+"end": "2027-01-02T10:14:00.000Z",
+"start": "2027-01-02T09:34:00.000Z"
+},
+{
+"end": "2027-01-03T10:14:00.000Z",
+"start": "2027-01-03T09:34:00.000Z"
+},
+{
+"end": "2027-01-04T10:14:00.000Z",
+"start": "2027-01-04T09:34:00.000Z"
+},
+{
+"end": "2027-01-05T10:14:00.000Z",
+"start": "2027-01-05T09:34:00.000Z"
+},
+{
+"end": "2027-01-06T10:14:00.000Z",
+"start": "2027-01-06T09:34:00.000Z"
+},
+{
+"end": "2027-01-07T10:14:00.000Z",
+"start": "2027-01-07T09:34:00.000Z"
+},
+{
+"end": "2027-01-08T10:14:00.000Z",
+"start": "2027-01-08T09:34:00.000Z"
+},
+{
+"end": "2027-01-09T10:14:00.000Z",
+"start": "2027-01-09T09:34:00.000Z"
+},
+{
+"end": "2027-01-10T10:14:00.000Z",
+"start": "2027-01-10T09:34:00.000Z"
+},
+{
+"end": "2027-01-11T10:14:00.000Z",
+"start": "2027-01-11T09:34:00.000Z"
+},
+{
+"end": "2027-01-12T10:14:00.000Z",
+"start": "2027-01-12T09:34:00.000Z"
+},
+{
+"end": "2027-01-13T10:14:00.000Z",
+"start": "2027-01-13T09:34:00.000Z"
+},
+{
+"end": "2027-01-14T10:14:00.000Z",
+"start": "2027-01-14T09:34:00.000Z"
+},
+{
+"end": "2027-01-15T10:14:00.000Z",
+"start": "2027-01-15T09:34:00.000Z"
+},
+{
+"end": "2027-01-16T10:14:00.000Z",
+"start": "2027-01-16T09:34:00.000Z"
+},
+{
+"end": "2027-01-17T10:14:00.000Z",
+"start": "2027-01-17T09:34:00.000Z"
+},
+{
+"end": "2027-01-18T10:14:00.000Z",
+"start": "2027-01-18T09:34:00.000Z"
+},
+{
+"end": "2027-01-19T10:14:00.000Z",
+"start": "2027-01-19T09:34:00.000Z"
+},
+{
+"end": "2027-01-20T10:14:00.000Z",
+"start": "2027-01-20T09:34:00.000Z"
+},
+{
+"end": "2027-01-21T10:14:00.000Z",
+"start": "2027-01-21T09:34:00.000Z"
+},
+{
+"end": "2027-01-22T10:14:00.000Z",
+"start": "2027-01-22T09:34:00.000Z"
+}
+],
+"height": null,
+"id": "nav-warning-NAVAREA IV 2033/26",
+"kind": "NAVWARNING",
+"launches": [
+{
+"id": "launch-vega-c-iride-1",
+"title": "IRIDE 1"
+}
+],
+"markers": [],
+"name": "NAVAREA IV 2033/26",
+"page": "https://space-notices.com/notice/nav-warning-NAVAREA%20IV%202033%2F26",
+"raw": "190010Z DEC 26\nNAVAREA IV 2033/26\nNORTH ATLANTIC.\nFRENCH GUIANA.\n1. HAZARDOUS OPERATIONS, SPACE DEBRIS\n   0934Z TO 1014Z DAILY 23 DEC THRU 22 JAN 27\n   IN AREA BOUND BY\n   05-23.46N 052-53.80W, 05-50.55N 052-47.95W,\n   05-50.55N 051-41.80W, 05-12.60N 052-40.98W.\n2. CANCEL THIS MSG 221114Z JAN 27.\n",
+"reason": "HAZARDOUS OPERATIONS, SPACE DEBRIS",
+"source": {
+"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=4&msgSqncNumber=2033&createdOn=26&category=14&output=html",
+"name": "US National Geospatial-Intelligence Agency"
+},
+"updated": "2026-12-19T00:16:52.797Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/nav-warning-NAVAREA%20IV%20205%2F21": {
 "lastmod": "",
 "notice": {
@@ -257211,7 +257565,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-MMFO-B5982%2F26": {
-"lastmod": "2026-12-18T21:17:35.012Z",
+"lastmod": "2026-12-18T21:26:35.329Z",
 "link_seen": [
 "launch-starship-starlink-31-3-starship-flight-16"
 ],
@@ -257285,9 +257639,9 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83519298",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-18T21:17:35.012Z"
+"updated": "2026-12-18T21:26:35.329Z"
 },
-"via": "entry"
+"via": "sitemap"
 },
 "https://space-notices.com/notice/notam-MMFR-A3041%2F23": {
 "lastmod": "2026-04-23T14:04:24.726Z",
@@ -267666,7 +268020,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-MMFR-B5983%2F26": {
-"lastmod": "2026-12-18T21:17:35.012Z",
+"lastmod": "2026-12-18T22:17:25.111Z",
 "link_seen": [
 "launch-starship-starlink-31-3-starship-flight-16"
 ],
@@ -267768,9 +268122,9 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83519536",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-18T21:17:35.012Z"
+"updated": "2026-12-18T22:17:25.111Z"
 },
-"via": "entry"
+"via": "sitemap"
 },
 "https://space-notices.com/notice/notam-MTEG-A0046%2F26": {
 "lastmod": "2026-09-26T14:10:06.294Z",
