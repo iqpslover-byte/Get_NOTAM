@@ -395136,6 +395136,42 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/starbase-road-delay-71204f7c-29d2-4e7b-a3e3-203fcb73cb1c": {
+"lastmod": "2026-12-19T04:48:31.008Z",
+"link_seen": [
+"collection-starbase-tx-construction-testing"
+],
+"notice": {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-20T10:00:00.000Z",
+"start": "2026-12-20T05:59:00.000Z"
+}
+],
+"height": null,
+"id": "starbase-road-delay-71204f7c-29d2-4e7b-a3e3-203fcb73cb1c",
+"kind": "ROAD_DELAY",
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
+"markers": [],
+"name": "Dec 20 Massey's -> Production",
+"page": "https://space-notices.com/notice/starbase-road-delay-71204f7c-29d2-4e7b-a3e3-203fcb73cb1c",
+"raw": "Description: Masseys to Production\nDate: December 19 11:59 PM to December 20 4:00 AM",
+"reason": "Masseys to Production",
+"source": {
+"link": "https://www.starbase.texas.gov/beach-road-access",
+"name": "City of Starbase"
+},
+"updated": "2026-12-19T04:48:31.008Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/starbase-road-delay-727b353e-ce4a-4cb9-bcee-c9ee1db2c755": {
 "lastmod": "2026-11-19T01:36:01.726Z",
 "notice": {
@@ -395234,6 +395270,78 @@
 "updated": "2026-12-18T06:38:31.271Z"
 },
 "via": "sitemap"
+},
+"https://space-notices.com/notice/starbase-road-delay-7dc6d316-8c33-4c7b-a4ce-fb394fd31463": {
+"lastmod": "2026-12-19T02:07:01.197Z",
+"link_seen": [
+"collection-starbase-tx-construction-testing"
+],
+"notice": {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-19T10:00:00.000Z",
+"start": "2026-12-19T05:59:00.000Z"
+}
+],
+"height": null,
+"id": "starbase-road-delay-7dc6d316-8c33-4c7b-a4ce-fb394fd31463",
+"kind": "ROAD_DELAY",
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
+"markers": [],
+"name": "Dec 19 Production -> Pad",
+"page": "https://space-notices.com/notice/starbase-road-delay-7dc6d316-8c33-4c7b-a4ce-fb394fd31463",
+"raw": "Description: Production to Pad\nDate: December 18 11:59 PM to December 19 4:00 AM",
+"reason": "Production to Pad",
+"source": {
+"link": "https://www.starbase.texas.gov/beach-road-access",
+"name": "City of Starbase"
+},
+"updated": "2026-12-19T02:07:01.197Z"
+},
+"via": "entry"
+},
+"https://space-notices.com/notice/starbase-road-delay-7e708274-d4bd-402f-9ab5-fcf171609053": {
+"lastmod": "2026-12-19T02:07:01.197Z",
+"link_seen": [
+"collection-starbase-tx-construction-testing"
+],
+"notice": {
+"areas": [],
+"cancelled": true,
+"dates": [
+{
+"end": "2026-12-20T10:00:00.000Z",
+"start": "2026-12-20T05:59:00.000Z"
+}
+],
+"height": null,
+"id": "starbase-road-delay-7e708274-d4bd-402f-9ab5-fcf171609053",
+"kind": "ROAD_DELAY",
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
+"markers": [],
+"name": "Dec 20 Pad -> Production",
+"page": "https://space-notices.com/notice/starbase-road-delay-7e708274-d4bd-402f-9ab5-fcf171609053",
+"raw": "Description: Pad to Production\nDate: December 19 11:59 PM to December 20 4:00 AM",
+"reason": "Pad to Production",
+"source": {
+"link": "https://www.starbase.texas.gov/beach-road-access",
+"name": "City of Starbase"
+},
+"updated": "2026-12-19T02:07:01.197Z"
+},
+"via": "entry"
 },
 "https://space-notices.com/notice/starbase-road-delay-82e38af3-4ad2-4464-a343-34064030f6a6": {
 "lastmod": "2026-10-27T23:26:30.894Z",
