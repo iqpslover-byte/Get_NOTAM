@@ -1,5 +1,5 @@
 {
-"count": 3191,
+"count": 3198,
 "notices": [
 {
 "areas": [
@@ -291183,7 +291183,7 @@
 "link": "https://www.starbase.texas.gov/beach-road-access",
 "name": "City of Starbase"
 },
-"updated": "2026-12-19T02:07:01.197Z"
+"updated": "2026-12-19T06:43:30.911Z"
 },
 {
 "areas": [],
@@ -292638,7 +292638,36 @@
 "link": "https://www.starbase.texas.gov/beach-road-access",
 "name": "City of Starbase"
 },
-"updated": "2026-12-19T02:07:01.197Z"
+"updated": "2026-12-19T06:43:30.946Z"
+},
+{
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-20T10:00:00.000Z",
+"start": "2026-12-20T05:59:00.000Z"
+}
+],
+"height": null,
+"id": "starbase-road-delay-f984489f-a30e-412a-8c36-5ea9593359e2",
+"kind": "ROAD_DELAY",
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
+"markers": [],
+"name": "Dec 20 Pad -> Production",
+"page": "https://space-notices.com/notice/starbase-road-delay-f984489f-a30e-412a-8c36-5ea9593359e2",
+"raw": "Description: Pad to Production\nDate: December 19 11:59 PM to December 20 4:00 AM",
+"reason": "Pad to Production",
+"source": {
+"link": "https://www.starbase.texas.gov/beach-road-access",
+"name": "City of Starbase"
+},
+"updated": "2026-12-19T07:47:31.839Z"
 },
 {
 "areas": [],
@@ -292646,7 +292675,7 @@
 "dates": [
 {
 "end": "2026-12-19T12:16:00.000Z",
-"start": "2026-12-19T08:49:00.000Z"
+"start": "2026-12-19T10:52:00.000Z"
 },
 {
 "end": "2026-12-20T11:49:00.000Z",
@@ -292665,13 +292694,13 @@
 "markers": [],
 "name": "FAA Operations Advisory",
 "page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-kf-4",
-"raw": "SPACEX KF-4, CAPE CANAVERAL SFS, FL\nPRIMARY:\t12/19/26\t0849Z-1216Z\nBACKUP:\t\t12/20/26\t0822Z-1149Z",
+"raw": "SPACEX KF-4, CAPE CANAVERAL SFS, FL\nPRIMARY:\t12/19/26\t1052Z-1216Z\nBACKUP:\t\t12/20/26\t0822Z-1149Z",
 "reason": "SPACEX KF-4, CAPE CANAVERAL SFS, FL",
 "source": {
 "link": "https://www.fly.faa.gov/adv/adv_spt",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-11T20:28:44.477Z"
+"updated": "2026-12-19T10:48:35.973Z"
 },
 {
 "areas": [
@@ -295751,6 +295780,134 @@
 "areas": [
 [
 [
+32.7167,
+-119.5167
+],
+[
+32.75,
+-119.4667
+],
+[
+33.2167,
+-119.65
+],
+[
+34.1167,
+-120.1167
+],
+[
+34.5667,
+-120.3833
+],
+[
+34.6667,
+-120.5
+],
+[
+34.65,
+-120.6333
+],
+[
+34.5333,
+-120.6333
+],
+[
+34.3333,
+-120.5333
+],
+[
+32.9,
+-119.7
+],
+[
+32.7167,
+-119.5167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-22T00:52:00.000Z",
+"start": "2026-12-21T20:30:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/356-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-starlink-15-21",
+"title": "Starlink Group 15-21"
+}
+],
+"markers": [],
+"name": "12/356",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F356-26",
+"raw": "!CARF 12/356 ZLA AIRSPACE DCC SX STARLINK 15-21 26-82 STNR ALT RESERVATION \nAREA A WI AN AREA DEFINED AS 324300N1193100W TO 324500N1192800W TO 331300N1193900W TO 340700N1200700W TO 343400N1202300W TO 344000N1203000W TO 343900N1203800W TO 343200N1203800W TO 342000N1203200W TO 325400N1194200W TO POINT OF ORIGIN SFC-UNL 2612212030-2612220052",
+"reason": "SX STARLINK 15-21 26-82",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83524156",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-19T11:56:12.448Z"
+},
+{
+"areas": [
+[
+[
+31.6333,
+-119.05
+],
+[
+32.45,
+-119.3833
+],
+[
+32.5,
+-119.3167
+],
+[
+31.7333,
+-118.8333
+],
+[
+31.6333,
+-119.05
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-22T00:54:00.000Z",
+"start": "2026-12-21T20:30:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/357-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-starlink-15-21",
+"title": "Starlink Group 15-21"
+}
+],
+"markers": [],
+"name": "12/357",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F357-26",
+"raw": "!CARF 12/357 ZLA AIRSPACE DCC SX STARLINK 15-21 26-82 STNR ALT RESERVATION \nAREA B WI AN AREA DEFINED AS 313800N1190300W TO 322700N1192300W TO 323000N1191900W TO 314400N1185000W TO POINT OF ORIGIN SFC-UNL 2612212030-2612220054",
+"reason": "SX STARLINK 15-21 26-82",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83524153",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-19T11:56:00.821Z"
+},
+{
+"areas": [
+[
+[
 32.083333,
 -119.133333
 ],
@@ -297415,6 +297572,96 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-11T18:23:14.943Z"
+},
+{
+"areas": [
+[
+[
+17.0,
+-71.6667
+],
+[
+16.4333,
+-71.6667
+],
+[
+16.95,
+-73.0667
+],
+[
+17.0,
+-73.0
+],
+[
+17.0,
+-71.6667
+]
+],
+[
+[
+16.0,
+-70.4833
+],
+[
+15.8,
+-69.9333
+],
+[
+15.4,
+-68.5
+],
+[
+15.0333,
+-67.2
+],
+[
+15.5667,
+-67.0833
+],
+[
+16.0,
+-68.2167
+],
+[
+16.0,
+-70.4833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-20T23:00:00.000Z",
+"start": "2026-12-20T21:00:00.000Z"
+},
+{
+"end": "2026-12-21T23:00:00.000Z",
+"start": "2026-12-21T21:00:00.000Z"
+},
+{
+"end": "2026-12-22T23:00:00.000Z",
+"start": "2026-12-22T21:00:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-TNCF-A0720/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "A0720/26",
+"page": "https://space-notices.com/notice/notam-TNCF-A0720%2F26",
+"raw": "A0720/26 NOTAMN\r\nQ) TNCF/QRDCA/IV/BO/W/000/999/1700N07140W250\r\nA) TNCF\r\nB) 2612202100 C) 2612222300\r\nD) 2100-2300\r\nE) DEBRIS RESPONSE AREAS(DRA) WITHIN CUR FIR MAY BE ACTIVATED IF\r\nREQUIRED DUE TO STARSHIP FLT 16 LAUNCH MALFUNCTION. \r\nIF ACTIVATED, DRA ESTABLISHED AS TEMPORARY DANGER AREA. DRA\r\nBOUNDED BY: 1700N07140W-1626N07140W-1657N07304W-1700N07300W\r\nAND 1600N07029W-1548N06956W-1524N06830W-1502N06712W-1534N06705W-\r\n1600N06813W. DEPARTURES WITHIN CUR TMA MAY EXPECT GND DELAYS. \r\nACFT WITHIN CUR FIR MAY EXPECT AIRBORNE HOLDING. ATC WILL ADVISE\r\nDRA ACTIVATION AND RESUMPTION OF NORMAL OPS. SHOULD THE LAUNCH BE\r\nPOSTPONED, DRA MAY BE ACTIVATED, IF REQUIRED, ON ANY OF THE\r\nFOLLOWING BACKUP DATES: 261221 OR 261222.\r\nF) SFC G) UNL",
+"reason": "DEBRIS RESPONSE AREAS(DRA) WITHIN CUR FIR MAY BE ACTIVATED IF REQUIRED DUE TO STARSHIP FLT 16 LAUNCH MALFUNCTION.",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83524213",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-19T12:03:34.779Z"
 },
 {
 "areas": [
@@ -300156,6 +300403,110 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-14T15:59:05.191Z"
+},
+{
+"areas": [
+[
+[
+39.3333,
+107.1667
+],
+[
+39.2167,
+107.5833
+],
+[
+39.0333,
+107.5
+],
+[
+39.15,
+107.0833
+],
+[
+39.3333,
+107.1667
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-26T11:54:00.000Z",
+"start": "2026-12-26T11:32:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLHW-A6619/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-long-march-4b-unknown-payload-517a5db1",
+"title": "Unknown Payload"
+}
+],
+"markers": [],
+"name": "A6619/26",
+"page": "https://space-notices.com/notice/notam-ZLHW-A6619%2F26",
+"raw": "A6619/26 NOTAMN\r\nQ)ZLHW/QRDCA/IV/BO/W/000/999/3911N10719E012\r\nA)ZLHW B)2612261132 C)2612261154 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED \r\nBY:N392000E1071000-N391300E1073500-N390200E1073000-N390900E1070500,\r\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL",
+"reason": "A TEMPORARY DANGER AREA ESTABLISHED",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83523480",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-19T10:41:13.118Z"
+},
+{
+"areas": [
+[
+[
+38.8333,
+109.2
+],
+[
+38.6333,
+109.85
+],
+[
+38.3667,
+109.7167
+],
+[
+38.55,
+109.0667
+],
+[
+38.8333,
+109.2
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-26T11:58:00.000Z",
+"start": "2026-12-26T11:33:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLHW-A6620/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-long-march-4b-unknown-payload-517a5db1",
+"title": "Unknown Payload"
+}
+],
+"markers": [],
+"name": "A6620/26",
+"page": "https://space-notices.com/notice/notam-ZLHW-A6620%2F26",
+"raw": "A6620/26 NOTAMN\r\nQ)ZLHW/QRDCA/IV/BO/W/000/999/3835N10927E019\r\nA)ZLHW B)2612261133 C)2612261158 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED \r\nBY:N385000E1091200-N383800E1095100-N382200E1094300-N383300E1090400,\r\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL",
+"reason": "A TEMPORARY DANGER AREA ESTABLISHED",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83523479",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-19T10:41:06.637Z"
 },
 {
 "areas": [
@@ -304434,6 +304785,106 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-18T21:08:58.751Z"
+},
+{
+"areas": [
+[
+[
+25.95,
+-97.1833
+],
+[
+26.0,
+-97.0
+],
+[
+26.0,
+-95.9167
+],
+[
+25.2833,
+-94.5
+],
+[
+24.5,
+-93.0
+],
+[
+24.5,
+-88.2667
+],
+[
+23.8333,
+-87.4833
+],
+[
+22.3,
+-86.0
+],
+[
+22.0,
+-86.0
+],
+[
+21.15,
+-85.5667
+],
+[
+22.1667,
+-88.6333
+],
+[
+21.1333,
+-91.7333
+],
+[
+21.6,
+-93.9
+],
+[
+22.7667,
+-95.1333
+],
+[
+23.8333,
+-96.2
+],
+[
+25.8833,
+-97.1667
+],
+[
+25.95,
+-97.1833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-07T22:55:00.000Z",
+"start": "2026-12-20T21:00:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-MMFR-B5984/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "B5984/26",
+"page": "https://space-notices.com/notice/notam-MMFR-B5984%2F26",
+"raw": "B5984/26 NOTAMN\r\r\nQ) MMFR/QRDCA/IV/BO/W/000/999/\r\r\nA) MMFR\r\r\nB) 2612202100\r\r\nC) 2701072255\r\r\nD) DEC 20-22 JAN 04-07 2100/2255\r\r\nE) AIRSPACE LAUNCH OPERATIONS ADVISORY: IN THE EVENT OF A\r\r\n   DEBRIS-GENERATING SPACE LAUNCH VEHICLE MISHAP\r\r\n   THERE IS THE POTENTIAL FOR DEBRIS FALLING WITHIN THE AREA DEFINED AS\r\r\n   2557N 09711W - 2600N 09700W - 2600N 09555W - 2517N 09430W - 2430N\r\r\n   09300W - 2430N 08816W - 2350N 08729W - 2218N 08600W - 2200N 08600W\r\r\n   2109N 08534W - 2210N 08838W - 2108N 09144W - 2136N 09354W - 2246N\r\r\n   09508W - 2350N 09612W - 2553N 09710W - 2557N 09711W\r\r\n   IN THE EVENT OF A SPACE VEHICLE MISHAP, THE DEBRIS RESPONSE AREA\r\r\n   (DRA) WILL BE ACTIVATED AND THE ATC WILL\r\r\n   PROVIDE INDIVIDUAL INSTRUCTIONS TO VACATE AND REMAIN CLEAR OF THE\r\r\n   AREA.\r\r\nF) SFC\r\r\nG) UNL",
+"reason": "IN THE EVENT OF A DEBRIS-GENERATING SPACE LAUNCH VEHICLE MISHAP THERE IS THE POTENTIAL FOR DEBRIS FALLING",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83519570",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-19T12:18:17.645Z"
 },
 {
 "areas": [
