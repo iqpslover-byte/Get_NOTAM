@@ -287780,7 +287780,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NZZO-B6141%2F26": {
-"lastmod": "2026-12-19T00:16:58.249Z",
+"lastmod": "2026-12-19T23:17:36.624Z",
 "link_seen": [
 "launch-vega-c-iride-1"
 ],
@@ -287834,9 +287834,9 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83528326",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-19T00:16:58.249Z"
+"updated": "2026-12-19T23:17:36.624Z"
 },
-"via": "entry"
+"via": "sitemap"
 },
 "https://space-notices.com/notice/notam-PAZA-A2547%2F26": {
 "gone": "2026-09-30",
@@ -313488,6 +313488,69 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-11-13T15:01:12.278Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-TVSA-A2140%2F26": {
+"lastmod": "2026-12-20T00:29:38.816Z",
+"link_seen": [
+"launch-starship-starlink-31-3-starship-flight-16"
+],
+"notice": {
+"areas": [
+[
+[
+12.9,
+-60.7333
+],
+[
+12.7,
+-60.6167
+],
+[
+12.4333,
+-61.2167
+],
+[
+12.7833,
+-61.9667
+],
+[
+13.3333,
+-61.6667
+],
+[
+12.9,
+-60.7333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-21T00:35:00.000Z",
+"start": "2026-12-20T21:00:00.000Z"
+}
+],
+"height": "FL135)",
+"id": "notam-TVSA-A2140/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "A2140/26",
+"page": "https://space-notices.com/notice/notam-TVSA-A2140%2F26",
+"raw": "A2140/26 NOTAMN\r\nQ) TTZP/QXXXX/IV/NBO/AW/000/135/1310N06109W005\r\nA) TVSA\r\nB) 2612202100 C) 2612210035\r\nE) A DEBRIS RESPONSE AREA HAS BEEN DEFINED WITHIN THE ARGYLE TMA DUE\r\nTO THE LAUNCH OF THE &apos;SPACE X STARSHIP FLIGHT 16&apos; ROCKET. THE AREA\r\nIS BOUNDED BY THE FOLLOWING COORDINATES:\r\n1254N06044W - 1242N06037W - 1226N06113W - 1247N06158W - 1320N06140W\r\n- 1254N06044W.\r\nIN THE EVENT OF A MALFUNCTION OF THE LAUNCH VEHICLE, THE DEFINED\r\nAREA MAY BECOME AFFECTED BY FALLING SPACE DEBRIS. IF ATC IS INFORMED\r\nOF A MALFUNCTION, ACTION WILL BE TAKEN TO ADVISE FLIGHT CREW OF\r\nAIRCRAFT OPERATING WITHIN THE DEFINED AREA OR ENROUTE TO THE AREA OF\r\nPOSSIBLE DEBRIS. FLIGHT CREWS\r\nCAN THEN EXPECT VECTORS OR REROUTINGS TO AVOID THE AFFECTED AREA\r\nUNTIL IT IS CONFIRMED THAT THE AREA IS CLEAR OF ALL FALLING DEBRIS. \r\nAIRCRAFT ON THE GROUND AT AIRPORTS WITHIN THE PIARCO FIR TERMINAL\r\nCONTROL AREAS WISHING TO DEPART AND HAVING FILED TO OPERATE THROUGH\r\nTHE DEFINED AREA CAN EITHER HOLD ON THE GROUND OR EXPECT REROUTINGS\r\nTO AVOID THE AREA. \r\nALL OPERATORS ARE ADVISED TO CONSIDER THE ABOVE IN THEIR FLIGHT\r\nPLANNING. \r\nPRIMARY LAUNCH DATE: 261220\r\nBACK-UP DATES: 261221 AND 261222\r\nF) SFC G) FL135)",
+"reason": "SPACE X STARSHIP FLIGHT 16",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83528715",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-20T00:29:38.816Z"
 },
 "via": "sitemap"
 },
