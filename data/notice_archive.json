@@ -1,5 +1,5 @@
 {
-"count": 3217,
+"count": 3222,
 "notices": [
 {
 "areas": [
@@ -291007,6 +291007,35 @@
 }
 ],
 "height": null,
+"id": "starbase-road-delay-1c0948a8-db8c-40a1-90fa-0dde7d8426cf",
+"kind": "ROAD_DELAY",
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
+"markers": [],
+"name": "Dec 20 Massey's -> Production",
+"page": "https://space-notices.com/notice/starbase-road-delay-1c0948a8-db8c-40a1-90fa-0dde7d8426cf",
+"raw": "Description: Masseys to Production\nDate: December 19 11:59 PM to December 20 4:00 AM",
+"reason": "Masseys to Production",
+"source": {
+"link": "https://www.starbase.texas.gov/beach-road-access",
+"name": "City of Starbase"
+},
+"updated": "2026-12-20T07:38:31.005Z"
+},
+{
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-20T10:00:00.000Z",
+"start": "2026-12-20T05:59:00.000Z"
+}
+],
+"height": null,
 "id": "starbase-road-delay-71204f7c-29d2-4e7b-a3e3-203fcb73cb1c",
 "kind": "ROAD_DELAY",
 "launches": [
@@ -291065,6 +291094,35 @@
 }
 ],
 "height": null,
+"id": "starbase-road-delay-f2e4185e-a523-4f92-9db1-4d2671c3f9af",
+"kind": "ROAD_DELAY",
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
+"markers": [],
+"name": "Dec 20 Pad -> Production",
+"page": "https://space-notices.com/notice/starbase-road-delay-f2e4185e-a523-4f92-9db1-4d2671c3f9af",
+"raw": "Description: Pad to Production\nDate: December 19 11:59 PM to December 20 4:00 AM",
+"reason": "Pad to Production",
+"source": {
+"link": "https://www.starbase.texas.gov/beach-road-access",
+"name": "City of Starbase"
+},
+"updated": "2026-12-20T06:02:31.089Z"
+},
+{
+"areas": [],
+"cancelled": true,
+"dates": [
+{
+"end": "2026-12-20T10:00:00.000Z",
+"start": "2026-12-20T05:59:00.000Z"
+}
+],
+"height": null,
 "id": "starbase-road-delay-f984489f-a30e-412a-8c36-5ea9593359e2",
 "kind": "ROAD_DELAY",
 "launches": [
@@ -291082,7 +291140,7 @@
 "link": "https://www.starbase.texas.gov/beach-road-access",
 "name": "City of Starbase"
 },
-"updated": "2026-12-19T07:47:31.839Z"
+"updated": "2026-12-20T05:31:35.668Z"
 },
 {
 "areas": [],
@@ -299442,6 +299500,134 @@
 "areas": [
 [
 [
+32.7167,
+-119.5167
+],
+[
+32.75,
+-119.4667
+],
+[
+33.2167,
+-119.65
+],
+[
+34.1167,
+-120.1167
+],
+[
+34.5667,
+-120.3833
+],
+[
+34.6667,
+-120.5
+],
+[
+34.65,
+-120.6333
+],
+[
+34.5333,
+-120.6333
+],
+[
+34.3333,
+-120.5333
+],
+[
+32.9,
+-119.7
+],
+[
+32.7167,
+-119.5167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-23T00:38:00.000Z",
+"start": "2026-12-22T20:16:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/405-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-starlink-15-21",
+"title": "Starlink Group 15-21"
+}
+],
+"markers": [],
+"name": "12/405",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F405-26",
+"raw": "!CARF 12/405 ZLA AIRSPACE DCC SX STARLINK 15-21 26-82 STNR ALT RESERVATION AREA A WI AN AREA DEFINED AS 324300N1193100W TO 324500N1192800W TO 331300N1193900W TO 340700N1200700W TO 343400N1202300W TO 344000N1203000W TO 343900N1203800W TO 343200N1203800W TO 342000N1203200W TO 325400N1194200W TO POINT OF ORIGIN SFC-UNL 2612222016-2612230038",
+"reason": "SX STARLINK 15-21 26-82",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83531265",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-19T22:42:27.250Z"
+},
+{
+"areas": [
+[
+[
+31.6333,
+-119.05
+],
+[
+32.45,
+-119.3833
+],
+[
+32.5,
+-119.3167
+],
+[
+31.7333,
+-118.8333
+],
+[
+31.6333,
+-119.05
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-23T00:40:00.000Z",
+"start": "2026-12-22T20:16:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/404-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-starlink-15-21",
+"title": "Starlink Group 15-21"
+}
+],
+"markers": [],
+"name": "12/404",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F404-26",
+"raw": "!CARF 12/404 ZLA AIRSPACE DCC SX STARLINK 15-21 26-82 STNR ALT RESERVATION AREA B WI AN AREA DEFINED AS 313800N1190300W TO 322700N1192300W TO 323000N1191900W TO 314400N1185000W TO POINT OF ORIGIN SFC-UNL 2612222016-2612230040",
+"reason": "SX STARLINK 15-21 26-82",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83531268",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-19T22:42:27.250Z"
+},
+{
+"areas": [
+[
+[
 26.3333,
 151.7
 ],
@@ -303327,6 +303513,78 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-18T03:48:39.777Z"
+},
+{
+"areas": [
+[
+[
+-13.2667,
+91.5167
+],
+[
+-13.6167,
+93.2
+],
+[
+-38.4333,
+87.1167
+],
+[
+-38.0333,
+85.0167
+],
+[
+-13.2667,
+91.5167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-22T04:11:00.000Z",
+"start": "2026-12-22T02:55:00.000Z"
+},
+{
+"end": "2026-12-23T04:11:00.000Z",
+"start": "2026-12-23T02:55:00.000Z"
+},
+{
+"end": "2026-12-24T04:11:00.000Z",
+"start": "2026-12-24T02:55:00.000Z"
+},
+{
+"end": "2026-12-25T04:11:00.000Z",
+"start": "2026-12-25T02:55:00.000Z"
+},
+{
+"end": "2026-12-26T04:11:00.000Z",
+"start": "2026-12-26T02:55:00.000Z"
+},
+{
+"end": "2026-12-27T04:11:00.000Z",
+"start": "2026-12-27T02:55:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-YMMM-E4707/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-ariane-62-metop-sg-b1",
+"title": "Metop-SG B1"
+}
+],
+"markers": [],
+"name": "E4707/26",
+"page": "https://space-notices.com/notice/notam-YMMM-E4707%2F26",
+"raw": "E4707/26 NOTAMN\r\nQ) YMMM/QRDCA/IV/BO/W/000/999/2549S08906E768\r\nA) YMMM\r\nB) 2612220255 C) 2612270411\r\nD) DAILY 0255-0411\r\nE) TEMPO DANGER AREA ACT\r\nARIANE6 VA272 ROCKET LAUNCH FM FRENCH GUIANA WILL TAKE PLACE\r\nWITH DEBRIS FALLING AREA ZD WILL IMPACT THE MELBOURNE FLIGHT\r\nINFORMATION REGION (FIR) BOUNDED BY THE FOLLOWING COORDINATES:\r\n1316S 9131E - 1337S 9312E - 3826S 8707E - 3802S 8501E - 1316S 9131E\r\nF) SFC G) UNL",
+"reason": "ARIANE6 VA272",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83530585",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-20T08:29:13.310Z"
 },
 {
 "areas": [
