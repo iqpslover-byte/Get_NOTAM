@@ -15143,6 +15143,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/bnm-CGD-SW%20BNM%209159-26": {
+"gone": "2026-12-20",
 "lastmod": "2026-11-30T18:56:19.161Z",
 "notice": {
 "areas": [
@@ -19688,6 +19689,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-nrol-132": {
+"gone": "2026-12-20",
 "lastmod": "2026-12-04T20:44:40.726Z",
 "notice": {
 "areas": [],
@@ -33269,6 +33271,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/lnm-59333": {
+"gone": "2026-12-20",
 "lastmod": "2026-11-30T18:32:35.233Z",
 "notice": {
 "areas": [
@@ -118444,6 +118447,7 @@
 "via": "backfill"
 },
 "https://space-notices.com/notice/nav-warning-HYDROPAC%203503%2F26": {
+"gone": "2026-12-20",
 "lastmod": "2026-11-27T04:52:56.023Z",
 "notice": {
 "areas": [
@@ -122421,7 +122425,7 @@
 "https://space-notices.com/notice/nav-warning-HYDROPAC%203720%2F26": {
 "lastmod": "2026-12-18T03:03:06.340Z",
 "link_seen": [
-"launch-electron-loxsat-1"
+"launch-electron-loxd-loaded-loxsat-1"
 ],
 "notice": {
 "areas": [
@@ -122470,7 +122474,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-01-03T06:15:00.000Z",
@@ -122482,8 +122486,8 @@
 "kind": "NAVWARNING",
 "launches": [
 {
-"id": "launch-electron-loxsat-1",
-"title": "LOXSAT 1"
+"id": "launch-electron-loxd-loaded-loxsat-1",
+"title": "LOX'd & Loaded (LOXSAT 1)"
 }
 ],
 "markers": [],
@@ -123076,7 +123080,7 @@
 "https://space-notices.com/notice/nav-warning-HYDROPAC%203750%2F26": {
 "lastmod": "2026-12-18T02:37:15.657Z",
 "link_seen": [
-"launch-electron-loxsat-1"
+"launch-electron-loxd-loaded-loxsat-1"
 ],
 "notice": {
 "areas": [
@@ -123119,8 +123123,8 @@
 "kind": "NAVWARNING",
 "launches": [
 {
-"id": "launch-electron-loxsat-1",
-"title": "LOXSAT 1"
+"id": "launch-electron-loxd-loaded-loxsat-1",
+"title": "LOX'd & Loaded (LOXSAT 1)"
 }
 ],
 "markers": [],
@@ -123139,7 +123143,7 @@
 "https://space-notices.com/notice/nav-warning-HYDROPAC%203751%2F26": {
 "lastmod": "2026-12-18T02:37:24.863Z",
 "link_seen": [
-"launch-electron-loxsat-1"
+"launch-electron-loxd-loaded-loxsat-1"
 ],
 "notice": {
 "areas": [
@@ -123200,8 +123204,8 @@
 "kind": "NAVWARNING",
 "launches": [
 {
-"id": "launch-electron-loxsat-1",
-"title": "LOXSAT 1"
+"id": "launch-electron-loxd-loaded-loxsat-1",
+"title": "LOX'd & Loaded (LOXSAT 1)"
 }
 ],
 "markers": [],
@@ -267154,6 +267158,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-MMFR-B4981%2F26": {
+"gone": "2026-12-20",
 "lastmod": "2026-11-27T01:04:27.010Z",
 "notice": {
 "areas": [
@@ -267266,6 +267271,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-MMFR-B5029%2F26": {
+"gone": "2026-12-20",
 "lastmod": "2026-11-27T01:04:21.661Z",
 "notice": {
 "areas": [
@@ -280194,6 +280200,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NTTT-A1538%2F26": {
+"gone": "2026-12-20",
 "lastmod": "2026-11-25T22:07:23.172Z",
 "notice": {
 "areas": [
@@ -280432,6 +280439,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NTTT-A1563%2F26": {
+"gone": "2026-12-20",
 "lastmod": "2026-12-01T18:45:22.904Z",
 "notice": {
 "areas": [
@@ -280512,6 +280520,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NTTT-A1565%2F26": {
+"gone": "2026-12-20",
 "lastmod": "2026-12-02T18:22:22.680Z",
 "notice": {
 "areas": [
@@ -280584,6 +280593,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NTTT-A1574%2F26": {
+"gone": "2026-12-20",
 "lastmod": "2026-12-04T19:18:22.552Z",
 "notice": {
 "areas": [
@@ -287768,6 +287778,65 @@
 "updated": "2026-12-17T21:18:38.265Z"
 },
 "via": "sitemap"
+},
+"https://space-notices.com/notice/notam-NZZO-B6141%2F26": {
+"lastmod": "2026-12-19T00:16:58.249Z",
+"link_seen": [
+"launch-vega-c-iride-1"
+],
+"notice": {
+"areas": [
+[
+[
+-42.8333,
+-131.0
+],
+[
+-44.1667,
+-131.0
+],
+[
+-48.7333,
+-150.2
+],
+[
+-47.8167,
+-150.5167
+],
+[
+-42.8333,
+-131.0
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-26T12:00:00.000Z",
+"start": "2026-12-26T10:40:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-NZZO-B6141/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-vega-c-iride-1",
+"title": "IRIDE 1"
+}
+],
+"markers": [],
+"name": "B6141/26",
+"page": "https://space-notices.com/notice/notam-NZZO-B6141%2F26",
+"raw": "B6141/26 NOTAMN\r\nQ) NZZO/QRDCA/IV/BO /W /000/999/4610S14006W444\r\nA) NZZO B) 2612261040 C) 2612261200\r\nE) TEMPO DANGER AREA NZD023 (AUCKLAND OCEANIC FIR) IS PRESCRIBED AS\r\nFLW - ALL THAT AIRSPACE BOUNDED BY A LINE JOINING:\r\n42 50 S 131 00 W\r\n44 10 S 131 00 W\r\n48 44 S 150 12 W\r\n47 49 S 150 31 W\r\n42 50 S 131 00 W\r\nACTIVITY: SPACE DEBRIS RETURN\r\nUSING AGENCY: FOREIGN SPACE AGENCY\r\nPRESCRIBED PURSUANT TO CIVIL AVIATION RULE PART 71 UNDER A DELEGATED\r\nAUTHORITY ISSUED BY THE DIRECTOR OF CIVIL AVIATION\r\nF) SFC G) UNL",
+"reason": "SPACE DEBRIS RETURN",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83528326",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-19T00:16:58.249Z"
+},
+"via": "entry"
 },
 "https://space-notices.com/notice/notam-PAZA-A2547%2F26": {
 "gone": "2026-09-30",
@@ -301995,6 +302064,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-SCIZ-W4202%2F26": {
+"gone": "2026-12-20",
 "lastmod": "2026-11-30T16:38:22.037Z",
 "notice": {
 "areas": [
@@ -330669,6 +330739,65 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/notam-ZAK-12%2F401-26": {
+"lastmod": "2026-12-19T22:42:27.250Z",
+"link_seen": [
+"launch-starship-starlink-31-3-starship-flight-16"
+],
+"notice": {
+"areas": [
+[
+[
+27.0,
+155.0
+],
+[
+27.0,
+157.8167
+],
+[
+26.65,
+156.2833
+],
+[
+26.3333,
+155.0
+],
+[
+27.0,
+155.0
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-23T03:16:00.000Z",
+"start": "2026-12-20T23:45:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZAK-12/401-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "12/401",
+"page": "https://space-notices.com/notice/notam-ZAK-12%2F401-26",
+"raw": "!CARF 12/401 ZAK AIRSPACE SPACEX HAS PLANNED A ROCKET LAUNCH. DEBRIS FM THIS LAUNCH WILL FALL WI AN AREA DEFINED AS 270000N1550000E TO 270000N1574900E TO 263900N1561700E TO 262000N1550000E TO POINT OF ORIGIN. IN THE INTEREST OF SAFETY ALL NON-PARTICIPATING AIR TFC ARE ADZ TO AVOID THE NOTAMED AREA. IFR ACFT UNDER ATC JURISDICTION SHOULD ANTICIPATE CLR AROUND THE NOTAMED AREA. SFC-UNL DLY 2345-0316\n2612202345-2612230316",
+"reason": "SPACEX ROCKET LAUNCH",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83528171",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-19T22:42:27.250Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/notam-ZBPE-A0062%2F26": {
 "lastmod": "2026-04-23T14:04:24.726Z",
 "notice": {
@@ -358936,6 +359065,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-12%2F003-26": {
+"gone": "2026-12-20",
 "lastmod": "2026-12-01T11:17:25.337Z",
 "notice": {
 "areas": [
@@ -359016,6 +359146,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-12%2F004-26": {
+"gone": "2026-12-20",
 "lastmod": "2026-12-01T11:17:17.733Z",
 "notice": {
 "areas": [
@@ -359316,6 +359447,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-12%2F024-26": {
+"gone": "2026-12-20",
 "lastmod": "2026-12-02T13:04:17.879Z",
 "notice": {
 "areas": [
@@ -359372,6 +359504,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-12%2F025-26": {
+"gone": "2026-12-20",
 "lastmod": "2026-12-02T13:04:26.224Z",
 "notice": {
 "areas": [
@@ -359452,6 +359585,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-12%2F043-26": {
+"gone": "2026-12-20",
 "lastmod": "2026-12-03T13:10:26.335Z",
 "notice": {
 "areas": [
@@ -359532,6 +359666,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-12%2F044-26": {
+"gone": "2026-12-20",
 "lastmod": "2026-12-03T13:10:17.836Z",
 "notice": {
 "areas": [
@@ -359588,6 +359723,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-12%2F068-26": {
+"gone": "2026-12-20",
 "lastmod": "2026-12-04T10:39:17.814Z",
 "notice": {
 "areas": [
@@ -359712,6 +359848,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-12%2F070-26": {
+"gone": "2026-12-20",
 "lastmod": "2026-12-04T10:39:26.054Z",
 "notice": {
 "areas": [
