@@ -1,1022 +1,7 @@
 {
-"count": 531,
-"generated_utc": "2026-12-20T23:53:32Z",
+"count": 532,
+"generated_utc": "2026-12-21T06:23:43Z",
 "notices": [
-{
-"areas": [
-[
-[
-25.9333,
--97.15
-],
-[
-25.9333,
--97.0833
-],
-[
-25.95,
--96.4667
-],
-[
-25.9833,
--96.4167
-],
-[
-26.1667,
--96.3667
-],
-[
-26.3333,
--96.8667
-],
-[
-26.7667,
--97.4667
-],
-[
-26.6,
--97.45
-],
-[
-26.3667,
--97.2167
-],
-[
-26.2333,
--97.15
-],
-[
-26.1,
--97.1333
-],
-[
-26.0667,
--97.15
-],
-[
-26.05,
--97.1833
-],
-[
-26.0167,
--97.2167
-],
-[
-25.9667,
--97.2
-],
-[
-25.9333,
--97.15
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-11-15T00:14:00.000Z",
-"start": "2026-11-14T21:08:00.000Z"
-},
-{
-"end": "2026-11-16T00:14:00.000Z",
-"start": "2026-11-15T21:08:00.000Z"
-},
-{
-"end": "2026-11-17T00:14:00.000Z",
-"start": "2026-11-16T21:08:00.000Z"
-},
-{
-"end": "2026-11-18T00:14:00.000Z",
-"start": "2026-11-17T21:08:00.000Z"
-},
-{
-"end": "2026-11-19T00:14:00.000Z",
-"start": "2026-11-18T21:08:00.000Z"
-},
-{
-"end": "2026-11-20T00:14:00.000Z",
-"start": "2026-11-19T21:08:00.000Z"
-},
-{
-"end": "2026-11-21T00:14:00.000Z",
-"start": "2026-11-20T21:08:00.000Z"
-}
-],
-"height": null,
-"id": "lnm-58204",
-"kind": "LNM",
-"launches": [
-{
-"id": "launch-starship-starlink-31-2-starship-flight-15",
-"title": "Starlink Group 31-2 (Starship Flight 15)"
-}
-],
-"markers": [],
-"name": "58204",
-"page": "https://space-notices.com/notice/lnm-58204",
-"raw": "Gulf of America - Laguna Madre - Hazardous Space Operations --- Space vehicle reentry operations, which may be hazardous to surface vessels, may take place within portions of the following hazard area for Starship Flight 15:\nA.  Reentry Hazard Area:\n25-56-00N 097-09-00W,\n25-56-00N 097-05-00W,\n25-57-00N 096-28-00W,\n25-59-00N 096-25-00W,\n26-10-00N 096-22-00W,\n26-20-00N 096-52-00W,\n26-46-00N 097-28-00W,\n26-36-00N 097-27-00W,\n26-22-00N 097-13-00W,\n26-14-00N 097-09-00W,\n26-06-00N 097-08-00W,\n26-04-00N 097-09-00W,\n26-03-00N 097-11-00W,\n26-01-00N 097-13-00W and\n25-58-00N 097-12-00W.\nStarship reentry and landing will take place approximately 22.5 hours after the initial Starship Flight 15 launch.  Primary and backup reentry day hazard periods include:\n • 14/2108Z Nov 26 to 15/0014Z Nov 26\n • 15/2108Z Nov 26 to 16/0014Z Nov 26\n • 16/2108Z Nov 26 to 17/0014Z Nov 26\n • 17/2108Z Nov 26 to 18/0014Z Nov 26\n • 18/2108Z Nov 26 to 19/0014Z Nov 26\n • 19/2108Z Nov 26 to 20/0014Z Nov 26\n • 20/2108Z Nov 26 to 21/0014Z Nov 26\n•  The primary Starship vehicle landing area is Starbase Tower 2, located at approximate position 25-59-49.1N 097-09-29.2W.  The alternate landing includes a splashdown within portions of the Reentry Hazard Area.  Navigation hazards within the Reentry Hazard Area may include free falling debris and/or descending vehicles or vehicle components under various means of control. Mariners should avoid waters within the defined Reentry Hazard Area during the scheduled reentry window.  For additional information, contact the U.S. Coast Guard Sector Corpus Christi Command Center at (800) 874-2143.",
-"reason": "Space vehicle reentry operations for Starship Flight 15",
-"source": {
-"link": "https://www.navcen.uscg.gov/msi",
-"name": "US Coast Guard"
-},
-"updated": "2026-11-10T20:30:38.331Z"
-},
-{
-"areas": [
-[
-[
-25.9333,
--97.15
-],
-[
-25.9333,
--97.0833
-],
-[
-25.95,
--96.4667
-],
-[
-25.9833,
--96.4167
-],
-[
-26.1667,
--96.3667
-],
-[
-26.3333,
--96.8667
-],
-[
-26.7667,
--97.4667
-],
-[
-26.6,
--97.45
-],
-[
-26.3667,
--97.2167
-],
-[
-26.2333,
--97.15
-],
-[
-26.1,
--97.1333
-],
-[
-26.0667,
--97.15
-],
-[
-26.05,
--97.1833
-],
-[
-26.0167,
--97.2167
-],
-[
-25.9667,
--97.2
-],
-[
-25.9333,
--97.15
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-11-15T00:14:00.000Z",
-"start": "2026-11-14T21:08:00.000Z"
-},
-{
-"end": "2026-11-16T00:14:00.000Z",
-"start": "2026-11-15T21:08:00.000Z"
-},
-{
-"end": "2026-11-17T00:14:00.000Z",
-"start": "2026-11-16T21:08:00.000Z"
-},
-{
-"end": "2026-11-18T00:14:00.000Z",
-"start": "2026-11-17T21:08:00.000Z"
-},
-{
-"end": "2026-11-19T00:14:00.000Z",
-"start": "2026-11-18T21:08:00.000Z"
-},
-{
-"end": "2026-11-20T00:14:00.000Z",
-"start": "2026-11-19T21:08:00.000Z"
-},
-{
-"end": "2026-11-21T00:14:00.000Z",
-"start": "2026-11-20T21:08:00.000Z"
-}
-],
-"height": null,
-"id": "nav-warning-NAVAREA IV 1081/26",
-"kind": "NAVWARNING",
-"launches": [
-{
-"id": "launch-starship-starlink-31-2-starship-flight-15",
-"title": "Starlink Group 31-2 (Starship Flight 15)"
-}
-],
-"markers": [],
-"name": "NAVAREA IV 1081/26",
-"page": "https://space-notices.com/notice/nav-warning-NAVAREA%20IV%201081%2F26",
-"raw": "090809Z NOV 26\nNAVAREA IV 1081/26.\nGULF OF AMERICA.\nTEXAS.\n1. HAZARDOUS OPERATIONS, SPACE DEBRIS\n   142108Z TO 150014Z NOV, ALTERNATE\n   2108Z TO 0014Z DAILY 15 THRU 20 NOV\n   IN AREA BOUND BY\n   25-56.00N 097-09.00W, 25-56.00N 097-05.00W,\n   25-57.00N 096-28.00W, 25-59.00N 096-25.00W,\n   26-10.00N 096-22.00W, 26-20.00N 096-52.00W,\n   26-46.00N 097-28.00W, 26-36.00N 097-27.00W,\n   26-22.00N 097-13.00W, 26-14.00N 097-09.00W,\n   26-06.00N 097-08.00W, 26-04.00N 097-09.00W,\n   26-03.00N 097-11.00W, 26-01.00N 097-13.00W,\n   25-58.00N 097-12.00W.\n2. CANCEL THIS MSG 210114Z NOV 26.//\n\n",
-"reason": "HAZARDOUS OPERATIONS, SPACE DEBRIS",
-"source": {
-"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=4&msgSqncNumber=1081&createdOn=26&category=14&output=html",
-"name": "US National Geospatial-Intelligence Agency"
-},
-"updated": "2026-11-09T10:31:06.688Z"
-},
-{
-"areas": [
-[
-[
-30.0,
--120.0
-],
-[
-29.9167,
--119.9
-],
-[
-29.9,
--120.0
-],
-[
-30.0,
--120.0
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-11-15T00:14:00.000Z",
-"start": "2026-11-14T20:56:00.000Z"
-},
-{
-"end": "2026-11-16T00:14:00.000Z",
-"start": "2026-11-15T20:56:00.000Z"
-},
-{
-"end": "2026-11-17T00:14:00.000Z",
-"start": "2026-11-16T20:56:00.000Z"
-},
-{
-"end": "2026-11-18T00:14:00.000Z",
-"start": "2026-11-17T20:56:00.000Z"
-},
-{
-"end": "2026-11-19T00:14:00.000Z",
-"start": "2026-11-18T20:56:00.000Z"
-},
-{
-"end": "2026-11-20T00:14:00.000Z",
-"start": "2026-11-19T20:56:00.000Z"
-},
-{
-"end": "2026-11-21T00:14:00.000Z",
-"start": "2026-11-20T20:56:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-MMFO-B4289/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-starship-starlink-31-2-starship-flight-15",
-"title": "Starlink Group 31-2 (Starship Flight 15)"
-}
-],
-"markers": [],
-"name": "B4289/26",
-"page": "https://space-notices.com/notice/notam-MMFO-B4289%2F26",
-"raw": "B4289/26 NOTAMN\r\r\nQ) MMFR/QRDCA/IV/BO/W/000/999/\r\r\nA) MMFO\r\r\nB) 2611142056\r\r\nC) 2611210014\r\r\nD) DLY 2056-0014\r\r\nE) DANGEROUS AREA FOR ROCKET LAUNCH SPACEX STARSHIP FLT-15\r\r\n   LATERAL LIMIT AREA FORMED BY THE UNION OF THE FLW POINTS:\r\r\n   AREA-C5:\r\r\n   3000N 12000W - 2955N 11954W - 2954N 12000W - 3000N 12000W\r\r\n   FIR MAZATLAN OCEANICA MMFO \r\r\nF) SFC\r\r\nG) UNL",
-"reason": "DANGEROUS AREA FOR ROCKET LAUNCH SPACEX STARSHIP FLT-15",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83058481",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-11-12T01:33:31.380Z"
-},
-{
-"areas": [
-[
-[
-30.5167,
--120.5667
-],
-[
-30.6167,
--117.4667
-],
-[
-30.4,
--114.6833
-],
-[
-29.85,
--108.5667
-],
-[
-29.5,
--108.6
-],
-[
-29.7667,
--111.7333
-],
-[
-29.5667,
--112.35
-],
-[
-29.8333,
--112.7
-],
-[
-29.9167,
--119.9
-],
-[
-30.5167,
--120.5667
-]
-],
-[
-[
-29.5,
--108.6
-],
-[
-29.85,
--108.5667
-],
-[
-29.5,
--106.1
-],
-[
-29.3833,
--105.6833
-],
-[
-29.1833,
--104.5833
-],
-[
-29.0,
--103.6167
-],
-[
-28.7667,
--102.4167
-],
-[
-28.5333,
--101.5333
-],
-[
-28.3333,
--100.8667
-],
-[
-28.0667,
--100.0167
-],
-[
-27.8167,
--99.8667
-],
-[
-27.9667,
--100.2833
-],
-[
-28.1333,
--100.9833
-],
-[
-28.3333,
--102.05
-],
-[
-28.6333,
--103.45
-],
-[
-29.0,
--105.3833
-],
-[
-29.0667,
--105.6
-],
-[
-29.2167,
--106.5
-],
-[
-29.5,
--108.6
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-11-15T00:14:00.000Z",
-"start": "2026-11-14T20:56:00.000Z"
-},
-{
-"end": "2026-11-16T00:14:00.000Z",
-"start": "2026-11-15T20:56:00.000Z"
-},
-{
-"end": "2026-11-17T00:14:00.000Z",
-"start": "2026-11-16T20:56:00.000Z"
-},
-{
-"end": "2026-11-18T00:14:00.000Z",
-"start": "2026-11-17T20:56:00.000Z"
-},
-{
-"end": "2026-11-19T00:14:00.000Z",
-"start": "2026-11-18T20:56:00.000Z"
-},
-{
-"end": "2026-11-20T00:14:00.000Z",
-"start": "2026-11-19T20:56:00.000Z"
-},
-{
-"end": "2026-11-21T00:14:00.000Z",
-"start": "2026-11-20T20:56:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-MMFR-B4288/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-starship-starlink-31-2-starship-flight-15",
-"title": "Starlink Group 31-2 (Starship Flight 15)"
-}
-],
-"markers": [],
-"name": "B4288/26",
-"page": "https://space-notices.com/notice/notam-MMFR-B4288%2F26",
-"raw": "B4288/26 NOTAMN\r\r\nQ) MMFR/QRDCA/IV/BO/W/000/999/\r\r\nA) MMFR\r\r\nB) 2611142056\r\r\nC) 2611210014\r\r\nD) DLY 2056-0014\r\r\nE) DANGEROUS AREA FOR ROCKET LAUNCH SPACEX STARSHIP FLT-15\r\r\n   LATERAL LIMIT AREA FORMED BY THE UNION OF THE FLW POINTS: \r\r\n   AREA-C2:\r\r\n   3031N 12034W - 3037N 11728W - 3024N 11441W - 2951N 10834W - \r\r\n   2930N 10836W - 2946N 11144W - 2934N 11221W - 2950N 11242W - \r\r\n   2955N 11954W - 3031N 12034W\r\r\n   \r\r\n   AREA-C3:\r\r\n   2930N 10836W - 2951N 10834W - 2930N 10606W - 2923N 10541W - \r\r\n   2911N 10435W - 2900N 10337W - 2846N 10225W - 2832N 10132W - \r\r\n   2820N 10052W - 2804N 10001W - 2749N 09952W - 2758N 10017W - \r\r\n   2808N 10059W - 2820N 10203W - 2838N 10327W - 2900N 10523W - \r\r\n   2904N 10536W - 2913N 10630W - 2930N 10836W\r\r\n   FIR MEXICO MMFR\r\r\nF) SFC\r\r\nG) UNL",
-"reason": "DANGEROUS AREA FOR ROCKET LAUNCH SPACEX STARSHIP FLT-15",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83058453",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-11-12T01:40:20.580Z"
-},
-{
-"areas": [
-[
-[
-25.9167,
--97.2
-],
-[
-26.0,
--97.0
-],
-[
-26.0,
--96.4167
-],
-[
-25.9667,
--96.4833
-],
-[
-25.9167,
--97.2
-],
-[
-25.9167,
--97.2
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-11-15T00:14:00.000Z",
-"start": "2026-11-14T21:08:00.000Z"
-},
-{
-"end": "2026-11-16T00:14:00.000Z",
-"start": "2026-11-15T21:08:00.000Z"
-},
-{
-"end": "2026-11-17T00:14:00.000Z",
-"start": "2026-11-16T21:08:00.000Z"
-},
-{
-"end": "2026-11-18T00:14:00.000Z",
-"start": "2026-11-17T21:08:00.000Z"
-},
-{
-"end": "2026-11-19T00:14:00.000Z",
-"start": "2026-11-18T21:08:00.000Z"
-},
-{
-"end": "2026-11-20T00:14:00.000Z",
-"start": "2026-11-19T21:08:00.000Z"
-},
-{
-"end": "2026-11-21T00:14:00.000Z",
-"start": "2026-11-20T21:08:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-MMFR-B4368/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-starship-starlink-31-2-starship-flight-15",
-"title": "Starlink Group 31-2 (Starship Flight 15)"
-}
-],
-"markers": [],
-"name": "B4368/26",
-"page": "https://space-notices.com/notice/notam-MMFR-B4368%2F26",
-"raw": "B4368/26 NOTAMN\r\r\nQ) MMFR/QRDCA/IV/BO/W/000/999/\r\r\nA) MMFR\r\r\nB) 2611142108\r\r\nC) 2611210014\r\r\nD) DLY 2108-0014\r\r\nE) DANGEROUS AREA FOR REENTRY OF ROCKET SPACEX STARSHIP FLT-15\r\r\n   LATERAL LIMIT AREA FORMED BY THE UNION OF THE FLW POINTS:\r\r\n   AREA-C6\r\r\n   2555N 09712W - 2600N 09700W - 2600N 09625W - 2558N 09629W - 2555N\r\r\n   09712W\r\r\n   MMFR\r\r\nF) SFC\r\r\nG) UNL",
-"reason": "DANGEROUS AREA FOR REENTRY OF ROCKET SPACEX STARSHIP FLT-15",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83081585",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-11-13T18:40:34.677Z"
-},
-{
-"areas": [
-[
-[
-9.15,
-153.7667
-],
-[
-10.8,
-156.3
-],
-[
-14.0667,
-162.0667
-],
-[
-16.1167,
-165.5833
-],
-[
-20.6333,
-174.5167
-],
-[
-22.7167,
-179.25
-],
-[
-24.85,
--176.2167
-],
-[
-25.8833,
--173.3333
-],
-[
-26.0667,
--171.0333
-],
-[
-28.5167,
--161.2333
-],
-[
-30.55,
--150.2667
-],
-[
-29.3833,
--150.25
-],
-[
-26.0167,
--153.8167
-],
-[
-24.7667,
--154.9
-],
-[
-25.4,
--157.7667
-],
-[
-24.9,
--161.7
-],
-[
-23.1833,
--168.5333
-],
-[
-22.1333,
--173.1333
-],
-[
-20.2,
--179.1167
-],
-[
-19.35,
-178.2
-],
-[
-18.2167,
-174.9667
-],
-[
-17.0333,
-170.2833
-],
-[
-15.1833,
-165.9333
-],
-[
-11.9167,
-159.4333
-],
-[
-8.8,
-154.1
-],
-[
-9.15,
-153.7667
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-11-21T01:44:00.000Z",
-"start": "2026-11-14T22:17:00.000Z"
-}
-],
-"height": null,
-"id": "lnm-58114",
-"kind": "LNM",
-"launches": [
-{
-"id": "launch-starship-starlink-31-2-starship-flight-15",
-"title": "Starlink Group 31-2 (Starship Flight 15)"
-}
-],
-"markers": [],
-"name": "58114",
-"page": "https://space-notices.com/notice/lnm-58114",
-"raw": "Potential for space debris from the reentry of the Starship-Super Heavy Starship | Flight 15 | Starlink g31-1 Stage 2.\n\nHazardous operations space debris daily from November 14, 2026 to November 21, 2026 between 1217-1544 HST (2217-0144 UTC) in an area bounded by the following coordinates:\n09-09N 153-46E, \n10-48N 156-18E, \n14-04N 162-04E, \n16-07N 165-35E, \n20-38N 174-31E, \n22-43N 179-15E, \n24-51N 176-13W, \n25-53N 173-20W, \n26-04N 171-02W, \n28-31N 161-14W, \n30-33N 150-16W, \n29-23N 150-15W, \n26-01N 153-49W, \n24-46N 154-54W, \n25-24N 157-46W, \n24-54N 161-42W, \n23-11N 168-32W, \n22-08N 173-08W, \n20-12N 179-07W, \n19-21N 178-12E, \n18-13N 174-58E, \n17-02N 170-17E, \n15-11N 165-56E, \n11-55N 159-26E, \n08-48N 154-06E ",
-"reason": "Hazardous operations space debris daily for Starship-Super Heavy Starship Flight 15 Starlink g31-1 Stage 2",
-"source": {
-"link": "https://www.navcen.uscg.gov/msi",
-"name": "US Coast Guard"
-},
-"updated": "2026-11-09T21:00:33.521Z"
-},
-{
-"areas": [
-[
-[
-9.15,
-153.7667
-],
-[
-10.8,
-156.3
-],
-[
-14.0667,
-162.0667
-],
-[
-16.1167,
-165.5833
-],
-[
-20.6333,
-174.5167
-],
-[
-22.7167,
-179.25
-],
-[
-24.85,
--176.2167
-],
-[
-25.8833,
--173.3333
-],
-[
-26.0667,
--171.0333
-],
-[
-28.5167,
--161.2333
-],
-[
-30.55,
--150.2667
-],
-[
-29.3833,
--150.25
-],
-[
-26.0167,
--153.8167
-],
-[
-24.7667,
--154.9
-],
-[
-25.4,
--157.7667
-],
-[
-24.9,
--161.7
-],
-[
-23.1833,
--168.5333
-],
-[
-22.1333,
--173.1333
-],
-[
-20.2,
--179.1167
-],
-[
-19.35,
-178.2
-],
-[
-18.2167,
-174.9667
-],
-[
-17.0333,
-170.2833
-],
-[
-15.1833,
-165.9333
-],
-[
-11.9167,
-159.4333
-],
-[
-8.8,
-154.1
-],
-[
-9.15,
-153.7667
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-11-21T01:44:00.000Z",
-"start": "2026-11-14T22:17:00.000Z"
-}
-],
-"height": null,
-"id": "lnm-58116",
-"kind": "LNM",
-"launches": [
-{
-"id": "launch-starship-starlink-31-2-starship-flight-15",
-"title": "Starlink Group 31-2 (Starship Flight 15)"
-}
-],
-"markers": [],
-"name": "58116",
-"page": "https://space-notices.com/notice/lnm-58116",
-"raw": "Potential for space debris from the reentry of the Starship-Super Heavy Starship | Flight 15 | Starlink g31-1 Stage 2.\n\nHazardous operations space debris daily from November 14, 2026 to November 21, 2026 between 1217-1544 HST (2217-0144 UTC) in an area bounded by the following coordinates:\n09-09N 153-46E, \n10-48N 156-18E, \n14-04N 162-04E, \n16-07N 165-35E, \n20-38N 174-31E, \n22-43N 179-15E, \n24-51N 176-13W, \n25-53N 173-20W, \n26-04N 171-02W, \n28-31N 161-14W, \n30-33N 150-16W, \n29-23N 150-15W, \n26-01N 153-49W, \n24-46N 154-54W, \n25-24N 157-46W, \n24-54N 161-42W, \n23-11N 168-32W, \n22-08N 173-08W, \n20-12N 179-07W, \n19-21N 178-12E, \n18-13N 174-58E, \n17-02N 170-17E, \n15-11N 165-56E, \n11-55N 159-26E, \n08-48N 154-06E ",
-"reason": "Hazardous operations space debris daily for Starship-Super Heavy Starship Flight 15 Starlink g31-1 Stage 2",
-"source": {
-"link": "https://www.navcen.uscg.gov/msi",
-"name": "US Coast Guard"
-},
-"updated": "2026-11-09T21:30:32.480Z"
-},
-{
-"areas": [
-[
-[
-26.04723,
--97.17125
-],
-[
-26.04291,
--97.1788
-],
-[
-26.04583,
--97.1815
-],
-[
-26.04583,
--97.18508
-],
-[
-26.03582,
--97.19528
-],
-[
-26.02479,
--97.21056
-],
-[
-26.0096,
--97.21073
-],
-[
-26.01114,
--97.18979
-],
-[
-26.01669,
--97.18841
-],
-[
-26.01346,
--97.17614
-],
-[
-26.00853,
--97.17641
-],
-[
-26.01179,
--97.17506
-],
-[
-26.01461,
--97.16961
-],
-[
-26.0025,
--97.15717
-],
-[
-26.00466,
--97.15511
-],
-[
-26.04723,
--97.17125
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-11-14T03:00:00.000Z",
-"start": "2026-11-13T20:00:00.000Z"
-},
-{
-"end": "2026-11-15T03:00:00.000Z",
-"start": "2026-11-14T19:00:00.000Z"
-},
-{
-"end": "2026-11-16T03:00:00.000Z",
-"start": "2026-11-15T19:00:00.000Z"
-},
-{
-"end": "2026-11-17T03:00:00.000Z",
-"start": "2026-11-16T19:00:00.000Z"
-},
-{
-"end": "2026-11-18T03:00:00.000Z",
-"start": "2026-11-17T19:00:00.000Z"
-},
-{
-"end": "2026-11-19T03:00:00.000Z",
-"start": "2026-11-18T19:00:00.000Z"
-},
-{
-"end": "2026-11-20T03:00:00.000Z",
-"start": "2026-11-19T19:00:00.000Z"
-},
-{
-"end": "2026-11-21T02:00:00.000Z",
-"start": "2026-11-20T19:00:00.000Z"
-}
-],
-"height": null,
-"id": "lnm-58298",
-"kind": "LNM",
-"launches": [
-{
-"id": "launch-starship-starlink-31-2-starship-flight-15",
-"title": "Starlink Group 31-2 (Starship Flight 15)"
-}
-],
-"markers": [],
-"name": "58298",
-"page": "https://space-notices.com/notice/lnm-58298",
-"raw": "South Bay – Safety Zone – Space Launch --- From: 2026-11-13 To: 2026-11-20 --- The U.S. Coast Guard Captain of the Port Corpus Christi is establishing a Safety Zone in South Bay.  The Safety Zone will be active for the Starship Flight 15 launch on November 13, 2026, from 2:00 p.m. to 9:00 p.m., local time.  Back-up dates include November 14 - November 19, 2026, from 2:00 p.m. to 9:00 p.m., each day.  The reentry and landing of Starship Flight 15 will take place approximately 22.5 hours after the initial launch.  The Safety Zone will be activated again for the Starship Flight 15 reentry/landing operation on November 14, 2026, from 1:00 p.m. to 8:00 p.m.  Back-up dates include November 15 – 20, 2026, from 1:00 p.m. to 8:00 p.m.  The Safety Zone consists of all navigable waters of South Bay, from the surface to bottom, and is bound by the following positions: 26-02-45.0N 097-11-06.3W, 26-02-45.0N 097-10-53.4W, and following the South Bay internal coastline to the point of origin.  All vessels are prohibited from entering the Safety Zone, unless granted permission by the U.S. Coast Guard.  Mariners should monitor all marine radio broadcasts and avoid the area during the specified launch and reentry times.  Mariners with urgent concerns can contact the U.S. Coast Guard Sector Corpus Christi Command Center at (800) 874-2143.",
-"reason": "Hazardous operations will be conducted for Starship Flight 15 launch",
-"source": {
-"link": "https://www.navcen.uscg.gov/msi",
-"name": "US Coast Guard"
-},
-"updated": "2026-11-13T02:43:13.354Z"
-},
-{
-"areas": [],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-11-15T02:00:00.000Z",
-"start": "2026-11-14T19:00:00.000Z"
-},
-{
-"end": "2026-11-16T02:00:00.000Z",
-"start": "2026-11-15T19:00:00.000Z"
-},
-{
-"end": "2026-11-17T02:00:00.000Z",
-"start": "2026-11-16T19:00:00.000Z"
-},
-{
-"end": "2026-11-18T02:00:00.000Z",
-"start": "2026-11-17T19:00:00.000Z"
-},
-{
-"end": "2026-11-19T02:00:00.000Z",
-"start": "2026-11-18T19:00:00.000Z"
-},
-{
-"end": "2026-11-20T02:00:00.000Z",
-"start": "2026-11-19T19:00:00.000Z"
-},
-{
-"end": "2026-11-21T02:00:00.000Z",
-"start": "2026-11-20T19:00:00.000Z"
-}
-],
-"height": null,
-"id": "lnm-58306",
-"kind": "LNM",
-"launches": [
-{
-"id": "launch-starship-starlink-31-2-starship-flight-15",
-"title": "Starlink Group 31-2 (Starship Flight 15)"
-}
-],
-"markers": [],
-"name": "58306",
-"page": "https://space-notices.com/notice/lnm-58306",
-"raw": "Gulf of America - GIWW - Port Mansfield Channel - Laguna Madre - Space Reentry Operation Safety Zone --- From: 2026-11-14 To: 2026-11-20 --- The U.S. Coast Guard Captain of the Port Corpus Christi is establishing a Safety Zone in portions of the Gulf of America, the Port Mansfield Channel, Laguna Madre, and the GIWW.  The reentry and landing of Starship Flight 15 will take place approximately 22.5 hours after the initial launch.  The Safety Zone will be active for the reentry and landing on November 14, 2026, from 1:00 p.m. to 8:00 p.m., local time.  Back-up dates include November 15 - November 20, 2026, from 1:00 p.m. to 8:00 p.m., each day.  The Safety Zone consists of all navigable waters from 26-04-00N 097-09-00W, to 26-06-00N 097-08-00W, to 26-14-00N 097-09-00W, to 26-22-00N 097-13-00W, to 26-36-00N 097-27-00W, then following the shoreline to 26-46-00N 097-28-00W, to 26-28-00N 097-00-00W, then following the 12 nautical mile Territorial Sea Line to the United States of America/Mexico Maritime Boundary Line, and following the United States of America/Mexico Maritime Boundary Line to position 26-02-36N 097-09-08W.  All vessels are prohibited from entering the Safety Zone, unless granted permission by the U.S. Coast Guard.  Mariners should monitor all marine radio broadcasts and avoid the area during the specified reentry times.  Mariners with urgent concerns can contact the U.S. Coast Guard Sector Corpus Christi Command Center at (800) 874-2143.",
-"reason": "Space reentry operation for Starship Flight 15",
-"source": {
-"link": "https://www.navcen.uscg.gov/msi",
-"name": "US Coast Guard"
-},
-"updated": "2026-11-12T19:00:56.024Z"
-},
 {
 "areas": [
 [
@@ -18877,8 +17862,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-long-march-8a-satnet-leo-group-tbd",
-"title": "SatNet LEO Group TBD?"
+"id": "launch-long-march-8a-satnet-leo-group-32",
+"title": "SatNet LEO Group 32"
 }
 ],
 "markers": [],
@@ -19117,8 +18102,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-long-march-8a-satnet-leo-group-tbd",
-"title": "SatNet LEO Group TBD?"
+"id": "launch-long-march-8a-satnet-leo-group-32",
+"title": "SatNet LEO Group 32"
 }
 ],
 "markers": [],
@@ -21020,21 +20005,68 @@
 "updated": "2026-12-18T12:06:54.969Z"
 },
 {
-"areas": [],
+"areas": [
+[
+[
+20.0,
+-78.7333
+],
+[
+19.6,
+-77.65
+],
+[
+19.5,
+-77.5
+],
+[
+18.5,
+-75.0
+],
+[
+17.0,
+-73.0
+],
+[
+16.95,
+-73.05
+],
+[
+17.4,
+-74.2833
+],
+[
+18.6,
+-77.2
+],
+[
+19.4333,
+-80.2
+],
+[
+19.8167,
+-82.0167
+],
+[
+20.0,
+-82.0
+],
+[
+20.0,
+-78.7333
+]
+]
+],
 "cancelled": false,
 "dates": [
-{
-"end": "2026-12-20T22:55:00.000Z",
-"start": "2026-12-20T21:00:00.000Z"
-},
 {
 "end": "2026-12-21T22:55:00.000Z",
 "start": "2026-12-21T21:00:00.000Z"
 }
 ],
-"height": null,
-"id": "infopage-faa-operations-advisory-spacex-starship-flight-16",
-"kind": "INFOPAGE",
+"height": "Unlimited",
+"id": "notam-MKJK-A0613/26",
+"kind": "NOTAM",
 "launches": [
 {
 "id": "launch-starship-starlink-31-3-starship-flight-16",
@@ -21042,15 +20074,15 @@
 }
 ],
 "markers": [],
-"name": "FAA Operations Advisory",
-"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-starship-flight-16",
-"raw": "SPACEX STARSHIP FLIGHT-16, STARBASE, TX\nPRIMARY:\t12/20/26\t2100Z-2255Z\nBACKUP:\t\t12/21/26\t2100Z-2255Z",
-"reason": "SPACEX STARSHIP FLIGHT-16, STARBASE, TX",
+"name": "A0613/26",
+"page": "https://space-notices.com/notice/notam-MKJK-A0613%2F26",
+"raw": "A0613/26 NOTAMN\r\nQ) MKJK/QRTCA/IV/BO/W/000/999/1713N07808W999\r\nA) MKJK\r\nB) 2612212100 C) 2612212255\r\nE) RESTRICTED AREA (DEBRIS RESPONSE AREA) ACT DUE LAUNCH OF SPACEX STARSHIP FLT-16; \r\nALL FLT PROHIBITED WI THE FLW COORD: \r\n2000N 07844W\r\n1936N 07739W\r\n1930N 07730W\r\n1830N 07500W\r\n1700N 07300W\r\n1657N 07303W\r\n1724N 07417W\r\n1836N 07712W\r\n1926N 08012W\r\n1949N 08201W\r\n2000N 08200W.\r\nF) SFC G) UNL",
+"reason": "DEBRIS RESPONSE AREA ACT DUE LAUNCH OF SPACEX STARSHIP FLT-16",
 "source": {
-"link": "https://www.fly.faa.gov/adv/adv_spt",
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83538864",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-16T21:01:36.289Z"
+"updated": "2026-12-21T03:51:09.841Z"
 },
 {
 "areas": [
@@ -24073,33 +23105,29 @@
 "cancelled": false,
 "dates": [
 {
-"end": "2026-12-21T22:29:00.000Z",
-"start": "2026-12-21T19:11:00.000Z"
-},
-{
-"end": "2026-12-22T22:29:00.000Z",
-"start": "2026-12-22T19:11:00.000Z"
+"end": "2026-12-22T10:00:00.000Z",
+"start": "2026-12-22T05:59:00.000Z"
 }
 ],
 "height": null,
-"id": "infopage-faa-operations-advisory-spacex-starship-flight-16-reentry",
-"kind": "INFOPAGE",
+"id": "starbase-road-delay-29d003cb-f88a-45fc-bd01-99016237ea46",
+"kind": "ROAD_DELAY",
 "launches": [
 {
-"id": "launch-starship-starlink-31-3-starship-flight-16",
-"title": "Starlink Group 31-3 (Starship Flight 16)"
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
 }
 ],
 "markers": [],
-"name": "FAA Operations Advisory",
-"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-starship-flight-16-reentry",
-"raw": "SPACEX STARSHIP FLIGHT-16 REENTRY\nPRIMARY:\t12/21/26\t1911Z-2229Z\nBACKUP:\t\t12/22/26\t1911Z-2229Z",
-"reason": "SPACEX STARSHIP FLIGHT-16 REENTRY",
+"name": "Dec 22 Production -> Massey's",
+"page": "https://space-notices.com/notice/starbase-road-delay-29d003cb-f88a-45fc-bd01-99016237ea46",
+"raw": "Description: Production to Masseys\nDate: December 21 11:59 PM to December 22 4:00 AM",
+"reason": "Production to Masseys",
 "source": {
-"link": "https://www.fly.faa.gov/adv/adv_spt",
-"name": "US Federal Aviation Administration"
+"link": "https://www.starbase.texas.gov/beach-road-access",
+"name": "City of Starbase"
 },
-"updated": "2026-12-17T22:27:35.530Z"
+"updated": "2026-12-21T01:13:30.995Z"
 },
 {
 "areas": [
@@ -24614,6 +23642,39 @@
 "updated": "2026-12-18T12:06:52.518Z"
 },
 {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-21T22:55:00.000Z",
+"start": "2026-12-21T21:00:00.000Z"
+},
+{
+"end": "2026-12-22T22:55:00.000Z",
+"start": "2026-12-22T21:00:00.000Z"
+}
+],
+"height": null,
+"id": "infopage-faa-operations-advisory-spacex-starship-flight-16",
+"kind": "INFOPAGE",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "FAA Operations Advisory",
+"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-starship-flight-16",
+"raw": "SPACEX STARSHIP FLIGHT-16, STARBASE, TX\nPRIMARY:\t12/21/26\t2100Z-2255Z\nBACKUP:\t\t12/22/26\t2100Z-2255Z",
+"reason": "SPACEX STARSHIP FLIGHT-16, STARBASE, TX",
+"source": {
+"link": "https://www.fly.faa.gov/adv/adv_spt",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-21T00:26:36.567Z"
+},
+{
 "areas": [
 [
 [
@@ -25023,7 +24084,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83537012",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-20T22:08:12.660Z"
+"updated": "2026-12-20T23:08:04.424Z"
 },
 {
 "areas": [
@@ -25083,7 +24144,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83537058",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-20T22:08:12.660Z"
+"updated": "2026-12-20T23:11:11.160Z"
 },
 {
 "areas": [
@@ -25871,6 +24932,119 @@
 "areas": [
 [
 [
+23.9333,
+144.6167
+],
+[
+26.15,
+151.2333
+],
+[
+27.7667,
+156.6
+],
+[
+29.45,
+165.0
+],
+[
+28.4,
+165.0
+],
+[
+28.2,
+163.75
+],
+[
+27.0,
+157.8167
+],
+[
+27.0,
+155.0
+],
+[
+26.3333,
+155.0
+],
+[
+23.45,
+144.8167
+],
+[
+23.9333,
+144.6167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-22T03:16:00.000Z",
+"start": "2026-12-21T23:45:00.000Z"
+},
+{
+"end": "2026-12-23T03:16:00.000Z",
+"start": "2026-12-22T23:45:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-RJJJ-P6482/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "collection-chinese-unknown",
+"title": "Chinese Notices"
+}
+],
+"markers": [],
+"name": "P6482/26",
+"page": "https://space-notices.com/notice/notam-RJJJ-P6482%2F26",
+"raw": "P6482/26 NOTAMN\r\nQ)RJJJ/QXXXX/IV/NBO/E/000/999/2630N15445E573\r\nA)RJJJ B)2612212345 C)2612230316\r\nD)2345/0316\r\nE)DUE TO AN AEROSPACE FLIGHT ACTIVITY, THE FLIGHT SAFETY OF THE\r\nAIRCRAFT IN FOLLOWING AREA MAY BE AFFECTED THRU DEC 21-22 2026,\r\n2345-0316 DLY.\r\n\r\nAREA:\r\n2356N14437E - 2609N15114E - 2746N15636E - 2927N16500E - 2824N16500E\r\n- 2812N16345E - 2700N15749E - 2700N15500E - 2620N15500E - 2327N14449E\r\n- 2356N14437E\r\n\r\nALTITUDE:\r\nSFC - UNL\r\n\r\nRMK: ATC WILL NOT CLEAR IFR FLT THRU THIS AREA FOR THE FLIGHT SAFETY.\r\nF)SFC G)UNL",
+"reason": "DUE TO AN AEROSPACE FLIGHT ACTIVITY",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83539393",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-21T05:27:39.394Z"
+},
+{
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-22T03:16:00.000Z",
+"start": "2026-12-21T23:45:00.000Z"
+},
+{
+"end": "2026-12-23T03:16:00.000Z",
+"start": "2026-12-22T23:45:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-RJJJ-Q3046/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "collection-chinese-unknown",
+"title": "Chinese Notices"
+}
+],
+"markers": [],
+"name": "Q3046/26",
+"page": "https://space-notices.com/notice/notam-RJJJ-Q3046%2F26",
+"raw": "Q3046/26 NOTAMN\r\nQ)RJJJ/QARCH/IV/BO/E/000/999/3310N14118E999\r\nA)RJJJ B)2612212345 C)2612230316\r\nD)2345/0316\r\nE)ALTN RTE ARE ESTABLISHED DUE TO AN AEROSPACE FLIGHT ACTIVITY.\r\n1.FLT PLANNED RTE IS REQ TO BE FILED AS FLW\r\n (1)A337(SAGOP - TEGOD)\r\n    (FOR RNP10)\r\n     ALTN RTE: DAGDA - A337 - NOGAK - 2340N14410E - TEGOD\r\n    (FOR NON RNP10)\r\n     ALTN RTE: DAGDA - G223 - BEGAD - NOGAK - 2340N14340E\r\n               - 2250N14400E - TEGOD\r\n (2)B452(UPDOB - ATIGO)\r\n     ALTN RTE: NOT ESTABLISHED\r\n (3)G223(KAKNI - BEEBO)\r\n     ALTN RTE: NOT ESTABLISHED\r\n\r\n2.REQ TO BE PLAN VIA ATC ROUTE OR DESIGNATED ALTERNATE ROUTE.\r\nOTHERWISE AVOID U.S. ROCKET FIRING IMPACT AREA BY AT LEAST 25NM(RNP10\r\nACFT) OR 50NM(NON-RNP10 ACFT)\r\n\r\n3.SEE NOTAM RJAAYNYX P6482/26\r\nF)SFC G)UNL",
+"reason": "AEROSPACE FLIGHT ACTIVITY",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83539418",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-21T05:27:39.374Z"
+},
+{
+"areas": [
+[
+[
 27.0,
 155.0
 ],
@@ -26037,7 +25211,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83537039",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-20T22:08:12.660Z"
+"updated": "2026-12-20T23:10:16.939Z"
 },
 {
 "areas": [
@@ -26157,7 +25331,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83537070",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-20T22:08:12.660Z"
+"updated": "2026-12-20T23:11:39.940Z"
 },
 {
 "areas": [
@@ -26748,6 +25922,39 @@
 "updated": "2026-12-18T14:37:44.820Z"
 },
 {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-22T22:29:00.000Z",
+"start": "2026-12-22T19:11:00.000Z"
+},
+{
+"end": "2026-12-23T22:29:00.000Z",
+"start": "2026-12-23T19:11:00.000Z"
+}
+],
+"height": null,
+"id": "infopage-faa-operations-advisory-spacex-starship-flight-16-reentry",
+"kind": "INFOPAGE",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "FAA Operations Advisory",
+"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-starship-flight-16-reentry",
+"raw": "SPACEX STARSHIP FLIGHT-16 REENTRY\nPRIMARY:\t12/22/26\t1911Z-2229Z\nBACKUP:\t\t12/23/26\t1911Z-2229Z",
+"reason": "SPACEX STARSHIP FLIGHT-16 REENTRY",
+"source": {
+"link": "https://www.fly.faa.gov/adv/adv_spt",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-21T00:26:37.674Z"
+},
+{
 "areas": [
 [
 [
@@ -26821,7 +26028,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83537035",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-20T22:08:12.660Z"
+"updated": "2026-12-20T23:10:05.584Z"
 },
 {
 "areas": [
@@ -26921,7 +26128,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83537067",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-20T22:08:12.660Z"
+"updated": "2026-12-20T23:11:34.435Z"
 },
 {
 "areas": [
@@ -26997,7 +26204,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83537063",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-20T22:08:12.660Z"
+"updated": "2026-12-20T23:11:04.831Z"
 },
 {
 "areas": [
@@ -27253,7 +26460,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-12-21T02:00:00.000Z",
@@ -27277,8 +26484,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-long-march-8a-satnet-leo-group-tbd",
-"title": "SatNet LEO Group TBD?"
+"id": "launch-long-march-8a-satnet-leo-group-32",
+"title": "SatNet LEO Group 32"
 }
 ],
 "markers": [],
@@ -27325,7 +26532,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-12-21T02:00:00.000Z",
@@ -27349,8 +26556,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-long-march-8a-satnet-leo-group-tbd",
-"title": "SatNet LEO Group TBD?"
+"id": "launch-long-march-8a-satnet-leo-group-32",
+"title": "SatNet LEO Group 32"
 }
 ],
 "markers": [],
@@ -27363,6 +26570,170 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-10T14:55:33.880Z"
+},
+{
+"areas": [
+[
+[
+-38.9833,
+178.2167
+],
+[
+-39.25,
+178.75
+],
+[
+-39.6,
+178.6
+],
+[
+-39.45,
+177.6
+],
+[
+-39.1,
+177.6
+],
+[
+-39.1,
+177.9
+],
+[
+-38.9833,
+178.2167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-24T06:20:00.000Z",
+"start": "2026-12-24T01:15:00.000Z"
+}
+],
+"height": "99900ft",
+"id": "notam-NZZC-B6160/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-electron-loxd-loaded-loxsat-1",
+"title": "LOX'd & Loaded (LOXSAT 1)"
+}
+],
+"markers": [],
+"name": "B6160/26",
+"page": "https://space-notices.com/notice/notam-NZZC-B6160%2F26",
+"raw": "B6160/26 NOTAMN\r\nQ) NZZC/QRDCA/IV/BO /W /000/999/3917S17809E029\r\nA) NZZC B) 2612240115 C) 2612240620\r\nE) TEMPO DANGER AREA NZD031 (MAHIA EAST CAPE) IS PRESCRIBED AS\r\nFLW: EXCLUDING THAT AREA CO-INCIDENT WITH NZR401, ALL THAT AIRSPACE \r\nBOUNDED BY A LINE JOINING:\r\n38 59 00.20 S 178 13 59.90 E\r\n39 15 00.00 S 178 45 00.00 E\r\n39 36 00.00 S 178 36 00.00 E\r\n39 27 36.00 S 177 36 32.80 E\r\n39 06 00.00 S 177 36 32.80 E\r\n39 06 00.00 S 177 54 00.00 E\r\n38 59 00.20 S 178 13 59.90 E\r\nACTIVITY: ROCKET LAUNCH\r\nUSING AGENCY: ROCKET LAB LIMITED,\r\nRANGE CONTROL CENTRE, TEL +64 28 255 11638\r\nPRESCRIBED PURSUANT TO CIVIL AVIATION RULE PART 71 UNDER A DELEGATED \r\nAUTHORITY ISSUED BY THE DIRECTOR OF CIVIL AVIATION\r\nF) SFC G) FL999",
+"reason": "ROCKET LAUNCH",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83537668",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-21T00:54:44.325Z"
+},
+{
+"areas": [
+[
+[
+-40.1,
+-170.7
+],
+[
+-41.3,
+-170.9
+],
+[
+-40.7,
+-177.2
+],
+[
+-39.5,
+-176.9
+],
+[
+-40.1,
+-170.7
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-24T06:20:00.000Z",
+"start": "2026-12-24T01:15:00.000Z"
+}
+],
+"height": "99900ft",
+"id": "notam-NZZO-B6161/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-electron-loxd-loaded-loxsat-1",
+"title": "LOX'd & Loaded (LOXSAT 1)"
+}
+],
+"markers": [],
+"name": "B6161/26",
+"page": "https://space-notices.com/notice/notam-NZZO-B6161%2F26",
+"raw": "B6161/26 NOTAMN\r\nQ) NZZO/QRDCA/IV/BO /W /000/999/4027S17356W152\r\nA) NZZO B) 2612240115 C) 2612240620\r\nE) TEMPO DANGER AREA NZD032 (AUCKLAND OCEANIC FIR) IS PRESCRIBED AS\r\nFLW: ALL THAT AIRSPACE BOUNDED BY A LINE JOINING:\r\n40 06 00.00 S 170 42 00.00 W\r\n41 18 00.00 S 170 54 00.00 W\r\n40 42 00.00 S 177 12 00.00 W\r\n39 30 00.00 S 176 54 00.00 W\r\n40 06 00.00 S 170 42 00.00 W\r\nACTIVITY: ROCKET DEBRIS RETURN\r\nUSING AGENCY: ROCKET LAB LIMITED,\r\nRANGE CONTROL CENTRE, TEL +64 28 255 11638\r\nPRESCRIBED PURSUANT TO CIVIL AVIATION RULE PART 71 UNDER A\r\nDELEGATED AUTHORITY ISSUED BY THE DIRECTOR OF CIVIL AVIATION\r\nF) SFC G) FL999",
+"reason": "ROCKET DEBRIS RETURN",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83537707",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-21T00:57:39.233Z"
+},
+{
+"areas": [
+[
+[
+-41.0,
+-158.25
+],
+[
+-42.0,
+-158.3
+],
+[
+-41.8,
+-163.1
+],
+[
+-40.8,
+-163.0
+],
+[
+-41.0,
+-158.25
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-24T06:20:00.000Z",
+"start": "2026-12-24T01:15:00.000Z"
+}
+],
+"height": "99900ft",
+"id": "notam-NZZO-B6162/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-electron-loxd-loaded-loxsat-1",
+"title": "LOX'd & Loaded (LOXSAT 1)"
+}
+],
+"markers": [],
+"name": "B6162/26",
+"page": "https://space-notices.com/notice/notam-NZZO-B6162%2F26",
+"raw": "B6162/26 NOTAMN\r\nQ) NZZO/QRDCA/IV/BO /W /000/999/4125S16040W114\r\nA) NZZO B) 2612240115 C) 2612240620\r\nE) TEMPO DANGER AREA NZD033 (AUCKLAND OCEANIC FIR) IS PRESCRIBED AS\r\nFLW: ALL THAT AIRSPACE BOUNDED BY A LINE JOINING:\r\n41 00 00.00 S 158 15 00.00 W\r\n42 00 00.00 S 158 18 00.00 W\r\n41 48 00.00 S 163 06 00.00 W\r\n40 48 00.00 S 163 00 00.00 W\r\n41 00 00.00 S 158 15 00.00 W\r\nACTIVITY: ROCKET DEBRIS RETURN\r\nUSING AGENCY: ROCKET LAB LIMITED,\r\nRANGE CONTROL CENTRE, TEL +64 28 255 11638\r\nPRESCRIBED PURSUANT TO CIVIL AVIATION RULE PART 71 UNDER A\r\nDELEGATED AUTHORITY ISSUED BY THE DIRECTOR OF CIVIL AVIATION\r\nF) SFC G) FL999",
+"reason": "ROCKET DEBRIS RETURN",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83537724",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-21T01:06:40.129Z"
 },
 {
 "areas": [
@@ -29030,7 +28401,7 @@
 "link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=P&msgSqncNumber=3697&createdOn=26&category=14&output=html",
 "name": "US National Geospatial-Intelligence Agency"
 },
-"updated": "2026-12-14T09:46:30.737Z"
+"updated": "2026-12-21T00:28:53.039Z"
 },
 {
 "areas": [
@@ -29495,6 +28866,58 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-19T23:17:36.624Z"
+},
+{
+"areas": [
+[
+[
+30.5833,
+125.9833
+],
+[
+30.0667,
+126.8667
+],
+[
+29.6167,
+126.5167
+],
+[
+30.1333,
+125.6333
+],
+[
+30.5833,
+125.9833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-26T12:01:00.000Z",
+"start": "2026-12-26T11:34:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-RJJJ-P6477/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "collection-chinese-unknown",
+"title": "Chinese Notices"
+}
+],
+"markers": [],
+"name": "P6477/26",
+"page": "https://space-notices.com/notice/notam-RJJJ-P6477%2F26",
+"raw": "P6477/26 NOTAMN\r\nQ)RJJJ/QXXXX/IV/NBO/E/000/999/3006N12615E033\r\nA)RJJJ B)2612261134 C)2612261201\r\nE)DUE TO AN AEROSPACE FLIGHT ACTIVITY, THE FLIGHT SAFETY OF THE\r\nAIRCRAFT IN FOLLOWING AREA MAY BE AFFECTED ON DEC 26 2026, 1134-1201.\r\n\r\nAREA:\r\n3035N12559E - 3004N12652E - 2937N12631E - 3008N12538E - 3035N12559E\r\n\r\nALTITUDE:\r\nSFC - UNL\r\n\r\nRMK: ATC WILL NOT CLEAR IFR FLT THRU THIS AREA FOR THE FLIGHT SAFETY.\r\nF)SFC G)UNL",
+"reason": "AN AEROSPACE FLIGHT ACTIVITY",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83538607",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-21T03:58:34.802Z"
 },
 {
 "areas": [
@@ -31536,7 +30959,7 @@
 "link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=P&msgSqncNumber=3739&createdOn=26&category=14&output=html",
 "name": "US National Geospatial-Intelligence Agency"
 },
-"updated": "2026-12-17T04:20:24.835Z"
+"updated": "2026-12-21T02:40:09.559Z"
 },
 {
 "areas": [
@@ -35081,6 +34504,135 @@
 "name": "US Coast Guard"
 },
 "updated": "2026-12-14T20:00:44.335Z"
+},
+{
+"areas": [
+[
+[
+23.9333,
+144.6167
+],
+[
+26.15,
+151.2333
+],
+[
+27.7667,
+156.6
+],
+[
+29.45,
+165.0
+],
+[
+28.4,
+165.0
+],
+[
+28.2,
+163.75
+],
+[
+27.0,
+157.8167
+],
+[
+27.0,
+155.0
+],
+[
+26.3333,
+155.0
+],
+[
+23.45,
+144.8167
+],
+[
+23.9333,
+144.6167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-05T03:16:00.000Z",
+"start": "2027-01-04T23:45:00.000Z"
+},
+{
+"end": "2027-01-06T03:16:00.000Z",
+"start": "2027-01-05T23:45:00.000Z"
+},
+{
+"end": "2027-01-07T03:16:00.000Z",
+"start": "2027-01-06T23:45:00.000Z"
+},
+{
+"end": "2027-01-08T03:16:00.000Z",
+"start": "2027-01-07T23:45:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-RJJJ-P6484/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "collection-chinese-unknown",
+"title": "Chinese Notices"
+}
+],
+"markers": [],
+"name": "P6484/26",
+"page": "https://space-notices.com/notice/notam-RJJJ-P6484%2F26",
+"raw": "P6484/26 NOTAMN\r\nQ)RJJJ/QXXXX/IV/NBO/E/000/999/2630N15445E573\r\nA)RJJJ B)2701042345 C)2701080316\r\nD)2345/0316\r\nE)DUE TO AN AEROSPACE FLIGHT ACTIVITY, THE FLIGHT SAFETY OF THE\r\nAIRCRAFT IN FOLLOWING AREA MAY BE AFFECTED THRU JAN 04-07 2027,\r\n2345-0316 DLY.\r\n\r\nAREA:\r\n2356N14437E - 2609N15114E - 2746N15636E - 2927N16500E - 2824N16500E\r\n- 2812N16345E - 2700N15749E - 2700N15500E - 2620N15500E - 2327N14449E\r\n- 2356N14437E\r\n\r\nALTITUDE:\r\nSFC - UNL\r\n\r\nRMK: ATC WILL NOT CLEAR IFR FLT THRU THIS AREA FOR THE FLIGHT SAFETY.\r\nF)SFC G)UNL",
+"reason": "DUE TO AN AEROSPACE FLIGHT ACTIVITY",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83539441",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-21T05:27:39.394Z"
+},
+{
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-05T03:16:00.000Z",
+"start": "2027-01-04T23:45:00.000Z"
+},
+{
+"end": "2027-01-06T03:16:00.000Z",
+"start": "2027-01-05T23:45:00.000Z"
+},
+{
+"end": "2027-01-07T03:16:00.000Z",
+"start": "2027-01-06T23:45:00.000Z"
+},
+{
+"end": "2027-01-08T03:16:00.000Z",
+"start": "2027-01-07T23:45:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-RJJJ-Q3047/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "collection-chinese-unknown",
+"title": "Chinese Notices"
+}
+],
+"markers": [],
+"name": "Q3047/26",
+"page": "https://space-notices.com/notice/notam-RJJJ-Q3047%2F26",
+"raw": "Q3047/26 NOTAMN\r\nQ)RJJJ/QARCH/IV/BO/E/000/999/3310N14118E999\r\nA)RJJJ B)2701042345 C)2701080316\r\nD)2345/0316\r\nE)ALTN RTE ARE ESTABLISHED DUE TO AN AEROSPACE FLIGHT ACTIVITY.\r\n1.FLT PLANNED RTE IS REQ TO BE FILED AS FLW\r\n (1)A337(SAGOP - TEGOD)\r\n    (FOR RNP10)\r\n     ALTN RTE: DAGDA - A337 - NOGAK - 2340N14410E - TEGOD\r\n    (FOR NON RNP10)\r\n     ALTN RTE: DAGDA - G223 - BEGAD - NOGAK - 2340N14340E\r\n               - 2250N14400E - TEGOD\r\n (2)B452(UPDOB - ATIGO)\r\n     ALTN RTE: NOT ESTABLISHED\r\n (3)G223(KAKNI - BEEBO)\r\n     ALTN RTE: NOT ESTABLISHED\r\n\r\n2.REQ TO BE PLAN VIA ATC ROUTE OR DESIGNATED ALTERNATE ROUTE.\r\nOTHERWISE AVOID U.S. ROCKET FIRING IMPACT AREA BY AT LEAST 25NM(RNP10\r\nACFT) OR 50NM(NON-RNP10 ACFT)\r\n\r\n3.SEE NOTAM RJAAYNYX P6484/26\r\nF)SFC G)UNL",
+"reason": "AN AEROSPACE FLIGHT ACTIVITY",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83539474",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-21T05:27:39.394Z"
 },
 {
 "areas": [
@@ -41896,8 +41448,8 @@
 "updated": "2026-10-12T14:08:59.809Z"
 }
 ],
-"pending": 12,
+"pending": 13,
 "source": "space-notices.com",
 "source_url": "https://space-notices.com",
-"total_known": 4306
+"total_known": 4316
 }
