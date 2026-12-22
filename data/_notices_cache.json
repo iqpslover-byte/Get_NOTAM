@@ -294339,7 +294339,7 @@
 "https://space-notices.com/notice/notam-RJJJ-P6410%2F26": {
 "lastmod": "2026-12-18T14:37:27.419Z",
 "link_seen": [
-"launch-smart-dragon-3-unknown-payload-fa12ae06"
+"launch-smart-dragon-3-geely-constellation-group-07"
 ],
 "notice": {
 "areas": [
@@ -294416,8 +294416,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "launch-smart-dragon-3-unknown-payload-fa12ae06",
-"title": "Unknown Payload"
+"id": "launch-smart-dragon-3-geely-constellation-group-07",
+"title": "Geely Constellation Group 07?"
 }
 ],
 "markers": [],
@@ -307470,6 +307470,85 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-21T09:36:39.889Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-SOOO-G0471%2F26": {
+"lastmod": "2026-12-22T09:43:09.860Z",
+"link_seen": [
+"launch-vega-c-iride-1"
+],
+"notice": {
+"areas": [
+[
+[
+8.1333,
+-49.3333
+],
+[
+8.1,
+-49.3
+],
+[
+7.55,
+-49.95
+],
+[
+7.5833,
+-49.9833
+],
+[
+8.1333,
+-49.3333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-28T10:14:00.000Z",
+"start": "2026-12-28T08:44:00.000Z"
+},
+{
+"end": "2026-12-29T10:14:00.000Z",
+"start": "2026-12-29T08:44:00.000Z"
+},
+{
+"end": "2026-12-30T10:14:00.000Z",
+"start": "2026-12-30T08:44:00.000Z"
+},
+{
+"end": "2026-12-31T10:14:00.000Z",
+"start": "2026-12-31T08:44:00.000Z"
+},
+{
+"end": "2027-01-01T10:14:00.000Z",
+"start": "2027-01-01T08:44:00.000Z"
+},
+{
+"end": "2027-01-02T10:14:00.000Z",
+"start": "2027-01-02T08:44:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-SOOO-G0471/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-vega-c-iride-1",
+"title": "IRIDE 1"
+}
+],
+"markers": [],
+"name": "G0471/26",
+"page": "https://space-notices.com/notice/notam-SOOO-G0471%2F26",
+"raw": "G0471/26 NOTAMN\r\nQ) SOOO/QWMLW/IV/BO /W /000/999/0751N04939W027\r\nA) SOOO B) 2612280844 C) 2701021014\r\nD) 0844-1014\r\nE) RISK OF ELEMENTS FALLOUT DURING LAUNCH OF ROCKET VEGA (VV31):\r\nLATERAL LIMITS (ZA/VV31):\r\n080800N 0492000W\r\n080600N 0491800W\r\n073300N 0495700W\r\n073500N 0495900W\r\nF) SFC G) UNL",
+"reason": "RISK OF ELEMENTS FALLOUT DURING LAUNCH OF ROCKET VEGA (VV31)",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83556557",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-22T09:43:09.860Z"
 },
 "via": "sitemap"
 },
@@ -325644,6 +325723,65 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-15T04:37:35.463Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-YMMM-F5239%2F26": {
+"lastmod": "2026-12-22T04:46:09.398Z",
+"link_seen": [
+"launch-h3-30-igs-optical-time-diversification-1"
+],
+"notice": {
+"areas": [
+[
+[
+-35.0,
+92.0
+],
+[
+-37.0,
+99.0
+],
+[
+-53.0,
+95.0
+],
+[
+-51.0,
+88.0
+],
+[
+-35.0,
+92.0
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-11T04:32:00.000Z",
+"start": "2027-01-11T00:34:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-YMMM-F5239/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-h3-30-igs-optical-time-diversification-1",
+"title": "IGS Optical Time Diversification 1"
+}
+],
+"markers": [],
+"name": "F5239/26",
+"page": "https://space-notices.com/notice/notam-YMMM-F5239%2F26",
+"raw": "F5239/26 NOTAMN\r\nQ) YMMM/QWMLW/IV/BO/W/000/999/4400S09330E545\r\nA) YMMM\r\nB) 2701110034 C) 2701110432\r\nE) ROCKET LAUNCH WILL TAKE PLACE\r\nFLW RECEIVED FROM JAPAN AEROSPACE EXPLORATION AGENCY\r\nHAZARDOUS OPS WILL BE CONDUCTED FOR ATMOSPHERIC RE-ENTRY AND\r\nSPLASHDOWN OF H3 F11 UPPER STAGE WI THE FOLLOWING AREAS:\r\n3500S   9200E\r\n3700S   9900E\r\n5300S   9500E\r\n5100S   8800E TO BEGINNING\r\nF) SFC G) UNL",
+"reason": "ATMOSPHERIC RE-ENTRY AND SPLASHDOWN OF H3 F11 UPPER STAGE",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83554555",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-22T04:46:09.398Z"
 },
 "via": "sitemap"
 },
@@ -392541,6 +392679,65 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/notam-ZSHA-A6660%2F26": {
+"lastmod": "2026-12-22T08:15:35.790Z",
+"link_seen": [
+"launch-smart-dragon-3-geely-constellation-group-07"
+],
+"notice": {
+"areas": [
+[
+[
+36.1167,
+121.5
+],
+[
+36.2833,
+121.7667
+],
+[
+35.9167,
+122.1167
+],
+[
+35.75,
+121.8667
+],
+[
+36.1167,
+121.5
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-27T01:02:00.000Z",
+"start": "2026-12-27T00:41:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZSHA-A6660/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-smart-dragon-3-geely-constellation-group-07",
+"title": "Geely Constellation Group 07?"
+}
+],
+"markers": [],
+"name": "A6660/26",
+"page": "https://space-notices.com/notice/notam-ZSHA-A6660%2F26",
+"raw": "A6660/26 NOTAMN\r\nQ)ZSHA/QRDCA/IV/BO/W/000/999/3601N12149E016\r\nA)ZSHA B)2612270041 C)2612270102 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\r\nN360700E1213000-N361700E1214600-N355500E1220700-N354500E1215200, \r\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL",
+"reason": "A TEMPORARY DANGER AREA",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83554558",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-22T08:15:35.790Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/notam-ZSU-04%2F308-26": {
 "lastmod": "2026-04-23T14:04:24.726Z",
 "link_seen": [
@@ -406254,6 +406451,42 @@
 "name": "City of Starbase"
 },
 "updated": "2026-11-10T18:11:32.079Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/starbase-road-delay-ca5e336c-42b6-4a4b-9c0f-ef4687c0fb50": {
+"lastmod": "2026-12-22T09:55:31.025Z",
+"link_seen": [
+"collection-starbase-tx-construction-testing"
+],
+"notice": {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-22T14:00:00.000Z",
+"start": "2026-12-22T09:00:00.000Z"
+}
+],
+"height": null,
+"id": "starbase-road-delay-ca5e336c-42b6-4a4b-9c0f-ef4687c0fb50",
+"kind": "ROAD_DELAY",
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
+"markers": [],
+"name": "Dec 22 Pad -> Production",
+"page": "https://space-notices.com/notice/starbase-road-delay-ca5e336c-42b6-4a4b-9c0f-ef4687c0fb50",
+"raw": "Description: Pad to Production\nDate: December 22 3:00 AM to December 22 8:00 AM",
+"reason": "Pad to Production",
+"source": {
+"link": "https://www.starbase.texas.gov/beach-road-access",
+"name": "City of Starbase"
+},
+"updated": "2026-12-22T09:55:31.025Z"
 },
 "via": "sitemap"
 },
