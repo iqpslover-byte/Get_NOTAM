@@ -1,5 +1,5 @@
 {
-"count": 3266,
+"count": 3275,
 "notices": [
 {
 "areas": [
@@ -297144,6 +297144,376 @@
 "updated": "2026-12-21T20:09:30.915Z"
 },
 {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-22T14:00:00.000Z",
+"start": "2026-12-22T09:00:00.000Z"
+}
+],
+"height": null,
+"id": "starbase-road-delay-cef9adff-c6a1-48be-9ba9-53292414ecce",
+"kind": "ROAD_DELAY",
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
+"markers": [],
+"name": "Dec 22 Pad -> Production",
+"page": "https://space-notices.com/notice/starbase-road-delay-cef9adff-c6a1-48be-9ba9-53292414ecce",
+"raw": "Description: Pad to Production\nDate: December 22 3:00 AM to December 22 8:00 AM",
+"reason": "Pad to Production",
+"source": {
+"link": "https://www.starbase.texas.gov/beach-road-access",
+"name": "City of Starbase"
+},
+"updated": "2026-12-22T00:27:31.255Z"
+},
+{
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-22T21:28:00.000Z",
+"start": "2026-12-22T19:24:00.000Z"
+}
+],
+"height": null,
+"id": "infopage-faa-operations-advisory-spacex-starship-flight-16-reentry",
+"kind": "INFOPAGE",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "FAA Operations Advisory",
+"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-starship-flight-16-reentry",
+"raw": "SPACEX STARSHIP FLIGHT-16 REENTRY\nPRIMARY:\t12/22/26\t1924Z-2128Z",
+"reason": "SPACEX STARSHIP FLIGHT-16 REENTRY",
+"source": {
+"link": "https://www.fly.faa.gov/adv/adv_spt",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-22T00:30:36.170Z"
+},
+{
+"areas": [
+[
+[
+27.6167,
+-139.7833
+],
+[
+28.4667,
+-136.5833
+],
+[
+29.5333,
+-130.1
+],
+[
+30.1167,
+-124.85
+],
+[
+30.5167,
+-120.5667
+],
+[
+30.0,
+-120.0
+],
+[
+29.9,
+-120.0
+],
+[
+29.8,
+-122.8167
+],
+[
+29.1333,
+-129.85
+],
+[
+27.45,
+-139.7167
+],
+[
+27.6167,
+-139.7833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-22T21:28:00.000Z",
+"start": "2026-12-22T19:24:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZAK-12/424-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "12/424",
+"page": "https://space-notices.com/notice/notam-ZAK-12%2F424-26",
+"raw": "!CARF 12/424 ZAK AIRSPACE DCC STARSHIP FLT 16 STLK 31-3 STNR ALT RESERVATION \nREENTRY RTLS US1 WI AN AREA DEFINED AS 273700N1394700W TO 282800N1363500W TO 293200N1300600W TO 300700N1245100W TO 303100N1203400W TO 300000N1200000W TO 295400N1200000W TO 294800N1224900W TO 290800N1295100W TO 272700N1394300W TO POINT OF ORIGIN AREA OUTSIDE US CONTROLLED AIRSPACE IS FOR INFO ONLY SFC-UNL 2612221924-2612222128",
+"reason": "STARSHIP FLT 16 STLK 31-3",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83552490",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-21T23:34:41.098Z"
+},
+{
+"areas": [
+[
+[
+28.0667,
+-100.0167
+],
+[
+28.0333,
+-99.8667
+],
+[
+27.9333,
+-99.5333
+],
+[
+27.4333,
+-98.3833
+],
+[
+27.1,
+-97.8
+],
+[
+26.8,
+-97.3667
+],
+[
+26.1333,
+-96.1833
+],
+[
+26.0,
+-96.4167
+],
+[
+26.0,
+-97.0
+],
+[
+25.9167,
+-97.2
+],
+[
+26.0167,
+-97.2333
+],
+[
+26.1667,
+-97.15
+],
+[
+26.5,
+-97.4
+],
+[
+27.1167,
+-98.2333
+],
+[
+27.6,
+-99.2667
+],
+[
+27.8167,
+-99.8667
+],
+[
+28.0667,
+-100.0167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-22T21:28:00.000Z",
+"start": "2026-12-22T19:36:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZHU-12/425-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "12/425",
+"page": "https://space-notices.com/notice/notam-ZHU-12%2F425-26",
+"raw": "!CARF 12/425 ZHU AIRSPACE DCC STARSHIP FLT 16 STLK 31-3 STNR ALT RESERVATION \nREENTRY RTLS US5 WI AN AREA DEFINED AS 280400N1000100W TO 280200N0995200W TO 275600N0993200W TO 272600N0982300W TO 270600N0974800W TO 264800N0972200W TO 260800N0961100W TO 260000N0962500W TO 260000N0970000W TO 255500N0971200W TO 260100N0971400W TO 261000N0970900W TO 263000N0972400W TO 270700N0981400W TO 273600N0991600W TO 274900N0995200W TO POINT OF ORIGIN AREA OUTSIDE US CONTROLLED AIRSPACE IS FOR INFO ONLY SFC-UNL 2612221936-2612222128",
+"reason": "STARSHIP FLT 16 STLK 31-3",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83552488",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-21T23:34:34.538Z"
+},
+{
+"areas": [
+[
+[
+27.6167,
+-139.7833
+],
+[
+28.4667,
+-136.5833
+],
+[
+29.5333,
+-130.1
+],
+[
+30.1167,
+-124.85
+],
+[
+30.5167,
+-120.5667
+],
+[
+30.0,
+-120.0
+],
+[
+29.9,
+-120.0
+],
+[
+29.8,
+-122.8167
+],
+[
+29.1333,
+-129.85
+],
+[
+27.45,
+-139.7167
+],
+[
+27.6167,
+-139.7833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-22T21:28:00.000Z",
+"start": "2026-12-22T19:24:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/423-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "12/423",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F423-26",
+"raw": "!CARF 12/423 ZLA AIRSPACE DCC STARSHIP FLT 16 STLK 31-3 STNR ALT RESERVATION \nREENTRY RTLS US1 WI AN AREA DEFINED AS 273700N1394700W TO 282800N1363500W TO 293200N1300600W TO 300700N1245100W TO 303100N1203400W TO 300000N1200000W TO 295400N1200000W TO 294800N1224900W TO 290800N1295100W TO 272700N1394300W TO POINT OF ORIGIN AREA OUTSIDE US CONTROLLED AIRSPACE IS FOR INFO ONLY SFC-UNL 2612221924-2612222128",
+"reason": "STARSHIP FLT 16 STLK 31-3",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83552479",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-21T23:33:35.049Z"
+},
+{
+"areas": [
+[
+[
+25.9333,
+-97.1667
+],
+[
+26.0167,
+-97.2
+],
+[
+26.0667,
+-97.1167
+],
+[
+26.1,
+-96.9167
+],
+[
+26.0,
+-96.9167
+],
+[
+26.0,
+-97.0
+],
+[
+25.9333,
+-97.1667
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-22T21:28:00.000Z",
+"start": "2026-12-22T19:21:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "tfr-ZHU-6/4851",
+"kind": "TFR",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "FDC 6/4851",
+"page": "https://space-notices.com/notice/tfr-ZHU-6%2F4851",
+"raw": "!FDC 6/4851 ZHU TX..AIRSPACE STARBASE, TX..TEMPORARY FLIGHT RESTRICTIONS. THIS NOTAM REPLACES NOTAM 6/4158 TO UPDATE A CHANGE IN TIMES.  PURSUANT TO 14 CFR SECTION 91.143, SPACE OPS AREA, ACFT OPS ARE PROHIBITED WI AN AREA DEFINED AS 255600N0971000W (BRO078011.3) TO 260100N0971200W (BRO051011) TO 260400N0970700W (BRO050016.4) TO 260600N0965500W (BRO058026.9) TO 260000N0965500W (BRO071025.2) TO 260000N0970000W (BRO068020.8) TO POINT OF ORIGIN SFC-UNL EFFECTIVE 2612221921 UTC (1321 LOCAL 12/22/26) UNTIL 2612222128 UTC (1528 LOCAL 12/22/26). SPACE OPS AREA: ACFT OPS ARE PROHIBITIED. EXCLUDING AIRSPACE OVER INTERNATIONAL WATERS. UAS OPR WHO DO NOT COMPLY WITH APPLICABLE AIRSPACE RESTRICTIONS ARE WARNED THAT PURSUANT TO 10 U.S.C. SECTION 130I AND 6 U.S.C. SECTION 124N, THE DEPARTMENT OF DEFENSE (DOD), THE DEPARTMENT OF HOMELAND SECURITY (DHS) OR THE DEPARTMENT OF JUSTICE (DOJ) MAY TAKE SECURITY ACTION THAT RESULTS IN THE INTERFERENCE, DISRUPTION, SEIZURE, DAMAGING, OR DESTRUCTION OF UNMANNED ACFT DEEMED TO POSE A CREDIBLE SAFETY OR SECURITY THREAT TO PROTECTED PERSONNEL, FAC, OR ASSETS. HOUSTON /ZHU/ ARTCC, TEL 281-230-5560, IS THE FAA CDN FAC. 2612221921-2612222128",
+"reason": "SPACE OPS AREA",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83553002",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-22T00:35:49.283Z"
+},
+{
 "areas": [
 [
 [
@@ -298159,6 +298529,278 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-20T23:11:11.160Z"
+},
+{
+"areas": [
+[
+[
+9.15,
+153.7667
+],
+[
+10.8,
+156.3
+],
+[
+14.0667,
+162.0667
+],
+[
+16.1167,
+165.5833
+],
+[
+20.6333,
+174.5167
+],
+[
+22.7167,
+179.25
+],
+[
+24.85,
+-176.2167
+],
+[
+25.8833,
+-173.3333
+],
+[
+26.0667,
+-171.0333
+],
+[
+28.5167,
+-161.2333
+],
+[
+30.55,
+-150.2667
+],
+[
+29.3833,
+-150.25
+],
+[
+26.0167,
+-153.8167
+],
+[
+24.7667,
+-154.9
+],
+[
+25.4,
+-157.7667
+],
+[
+24.9,
+-161.7
+],
+[
+23.1833,
+-168.5333
+],
+[
+22.1333,
+-173.1333
+],
+[
+20.2,
+-179.1167
+],
+[
+19.35,
+178.2
+],
+[
+18.2167,
+174.9667
+],
+[
+17.0333,
+170.2833
+],
+[
+15.1833,
+165.9333
+],
+[
+11.9167,
+159.4333
+],
+[
+8.8,
+154.1
+],
+[
+9.15,
+153.7667
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-22T22:57:00.000Z",
+"start": "2026-12-22T20:45:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZAK-12/427-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "12/427",
+"page": "https://space-notices.com/notice/notam-ZAK-12%2F427-26",
+"raw": "!CARF 12/427 ZAK AIRSPACE DCC STARSHIP FLT 16 STLK 31-3 REENTRY LATE US STNR ALT RESERVATION REENTRY LATE US WI AN AREA DEFINED AS 090900N1534600E TO 104800N1561800E TO 140400N1620400E TO 160700N1653500E TO 203800N1743100E TO 224300N1791500E TO 245100N1761300W TO 255300N1732000W TO 260400N1710200W TO 283100N1611400W TO 303300N1501600W TO 292300N1501500W TO 260100N1534900W TO 244600N1545400W TO 252400N1574600W TO 245400N1614200W TO 231100N1683200W TO 220800N1730800W TO 201200N1790700W TO 192100N1781200E TO 181300N1745800E TO 170200N1701700E TO 151100N1655600E TO 115500N1592600E TO 084800N1540600E TO POINT OF ORIGIN SFC-UNL REPLACES NOTAM NUMBER ZAK 12/286 2612222045-2612222257",
+"reason": "STARSHIP FLT 16 STLK 31-3 REENTRY LATE US",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83552728",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-22T00:01:35.124Z"
+},
+{
+"areas": [
+[
+[
+9.15,
+153.7667
+],
+[
+10.8,
+156.3
+],
+[
+14.0667,
+162.0667
+],
+[
+16.1167,
+165.5833
+],
+[
+20.6333,
+174.5167
+],
+[
+22.7167,
+179.25
+],
+[
+24.85,
+-176.2167
+],
+[
+25.8833,
+-173.3333
+],
+[
+26.0667,
+-171.0333
+],
+[
+28.5167,
+-161.2333
+],
+[
+30.55,
+-150.2667
+],
+[
+29.3833,
+-150.25
+],
+[
+26.0167,
+-153.8167
+],
+[
+24.7667,
+-154.9
+],
+[
+25.4,
+-157.7667
+],
+[
+24.9,
+-161.7
+],
+[
+23.1833,
+-168.5333
+],
+[
+22.1333,
+-173.1333
+],
+[
+20.2,
+-179.1167
+],
+[
+19.35,
+178.2
+],
+[
+18.2167,
+174.9667
+],
+[
+17.0333,
+170.2833
+],
+[
+15.1833,
+165.9333
+],
+[
+11.9167,
+159.4333
+],
+[
+8.8,
+154.1
+],
+[
+9.15,
+153.7667
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-22T22:57:00.000Z",
+"start": "2026-12-22T20:45:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZHN-12/426-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
+}
+],
+"markers": [],
+"name": "12/426",
+"page": "https://space-notices.com/notice/notam-ZHN-12%2F426-26",
+"raw": "!CARF 12/426 ZHN AIRSPACE DCC STARSHIP FLT 16 STLK 31-3 REENTRY LATE US STNR ALT RESERVATION REENTRY LATE US WI AN AREA DEFINED AS 090900N1534600E TO 104800N1561800E TO 140400N1620400E TO 160700N1653500E TO 203800N1743100E TO 224300N1791500E TO 245100N1761300W TO 255300N1732000W TO 260400N1710200W TO 283100N1611400W TO 303300N1501600W TO 292300N1501500W TO 260100N1534900W TO 244600N1545400W TO 252400N1574600W TO 245400N1614200W TO 231100N1683200W TO 220800N1730800W TO 201200N1790700W TO 192100N1781200E TO 181300N1745800E TO 170200N1701700E TO 151100N1655600E TO 115500N1592600E TO 084800N1540600E TO POINT OF ORIGIN SFC-UNL REPLACES NOTAM ZHN 12/400 2612222045-2612222257",
+"reason": "STARSHIP FLT 16 STLK 31-3 REENTRY LATE US",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83552732",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-22T00:01:45.190Z"
 },
 {
 "areas": [
@@ -299679,6 +300321,35 @@
 "updated": "2026-12-11T17:02:35.823Z"
 },
 {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-23T10:00:00.000Z",
+"start": "2026-12-23T05:59:00.000Z"
+}
+],
+"height": null,
+"id": "starbase-road-delay-45522e0e-ec8a-48c3-b9e1-5fbe022413c7",
+"kind": "ROAD_DELAY",
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
+"markers": [],
+"name": "Dec 23 Production -> Massey's",
+"page": "https://space-notices.com/notice/starbase-road-delay-45522e0e-ec8a-48c3-b9e1-5fbe022413c7",
+"raw": "Description: Production to Masseys\nDate: December 22 11:59 PM to December 23 4:00 AM",
+"reason": "Production to Masseys",
+"source": {
+"link": "https://www.starbase.texas.gov/beach-road-access",
+"name": "City of Starbase"
+},
+"updated": "2026-12-22T00:34:31.721Z"
+},
+{
 "areas": [
 [
 [
@@ -299901,39 +300572,6 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-18T14:37:44.820Z"
-},
-{
-"areas": [],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-22T22:29:00.000Z",
-"start": "2026-12-22T19:11:00.000Z"
-},
-{
-"end": "2026-12-23T22:29:00.000Z",
-"start": "2026-12-23T19:11:00.000Z"
-}
-],
-"height": null,
-"id": "infopage-faa-operations-advisory-spacex-starship-flight-16-reentry",
-"kind": "INFOPAGE",
-"launches": [
-{
-"id": "launch-starship-starlink-31-3-starship-flight-16",
-"title": "Starlink Group 31-3 (Starship Flight 16)"
-}
-],
-"markers": [],
-"name": "FAA Operations Advisory",
-"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-starship-flight-16-reentry",
-"raw": "SPACEX STARSHIP FLIGHT-16 REENTRY\nPRIMARY:\t12/22/26\t1911Z-2229Z\nBACKUP:\t\t12/23/26\t1911Z-2229Z",
-"reason": "SPACEX STARSHIP FLIGHT-16 REENTRY",
-"source": {
-"link": "https://www.fly.faa.gov/adv/adv_spt",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-21T00:26:37.674Z"
 },
 {
 "areas": [
@@ -304459,7 +305097,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83552194",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-21T19:37:01.174Z"
+"updated": "2026-12-21T23:01:19.389Z"
 },
 {
 "areas": [
@@ -307351,6 +307989,78 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-21T18:58:04.699Z"
+},
+{
+"areas": [
+[
+[
+-15.0,
+-117.7667
+],
+[
+-15.7667,
+-116.8333
+],
+[
+-19.55,
+-120.2333
+],
+[
+-18.7667,
+-121.1667
+],
+[
+-15.0,
+-117.7667
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-28T13:49:00.000Z",
+"start": "2026-12-28T12:33:00.000Z"
+},
+{
+"end": "2026-12-29T13:49:00.000Z",
+"start": "2026-12-29T12:33:00.000Z"
+},
+{
+"end": "2026-12-30T13:49:00.000Z",
+"start": "2026-12-30T12:33:00.000Z"
+},
+{
+"end": "2026-12-31T13:49:00.000Z",
+"start": "2026-12-31T12:33:00.000Z"
+},
+{
+"end": "2027-01-01T13:49:00.000Z",
+"start": "2027-01-01T12:33:00.000Z"
+},
+{
+"end": "2027-01-02T13:49:00.000Z",
+"start": "2027-01-02T12:33:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-NTTT-A1657/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-vega-c-iride-1",
+"title": "IRIDE 1"
+}
+],
+"markers": [],
+"name": "A1657/26",
+"page": "https://space-notices.com/notice/notam-NTTT-A1657%2F26",
+"raw": "A1657/26 NOTAMN\r\nQ) NTTT/QRDCA/IV/BO/W/000/999/1716S11900W180\r\nA) NTTT\r\nB) 2612281233 C) 2701021349\r\nD) DEC 28-31 1233-1349, JAN 01-02 1233-1349\r\n\r\nE) TEMPORARY DANGER AREA DUE TO SPACE DEBRIS REENTRY OF VEGAC VV31\r\nBOUNDED BY THE FOLLOWING COORDINATES:\r\n1500S 11746W, 1546S 11650W, 1933S 12014W, 1846S 12110W,\r\n1500S 11746W\r\nTHIS ACTIVITY ALSO AFFECTS THE FOLLOWING FIR : NOFIR.\r\n\r\nTHE FRENCH VERSION OF THIS NOTAM IS C3179/26\r\nF) SFC G) UNL",
+"reason": "SPACE DEBRIS REENTRY OF VEGAC VV31",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83553454",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-22T01:44:35.227Z"
 },
 {
 "areas": [
@@ -310546,7 +311256,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83552214",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-21T21:50:06.773Z"
+"updated": "2026-12-21T23:01:04.713Z"
 },
 {
 "areas": [
@@ -310642,7 +311352,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83552235",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-21T21:50:06.773Z"
+"updated": "2026-12-21T23:04:35.096Z"
 },
 {
 "areas": [
@@ -310718,7 +311428,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83552287",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-21T21:50:06.773Z"
+"updated": "2026-12-21T23:08:35.602Z"
 },
 {
 "areas": [
@@ -310846,7 +311556,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83552321",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-21T21:50:06.773Z"
+"updated": "2026-12-21T23:12:35.201Z"
 },
 {
 "areas": [
@@ -311177,7 +311887,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-12-22T22:29:00.000Z",
@@ -311222,7 +311932,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83536440",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-20T21:54:05.691Z"
+"updated": "2026-12-21T23:01:18.233Z"
 },
 {
 "areas": [
@@ -311585,7 +312295,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-12-22T22:29:00.000Z",
@@ -311630,7 +312340,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83536458",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-20T21:56:05.346Z"
+"updated": "2026-12-21T23:04:41.054Z"
 },
 {
 "areas": [
@@ -311789,7 +312499,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-12-22T22:29:00.000Z",
@@ -311834,7 +312544,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83536503",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-20T22:00:06.319Z"
+"updated": "2026-12-21T23:08:41.765Z"
 },
 {
 "areas": [
@@ -311917,7 +312627,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-12-22T22:29:00.000Z",
@@ -311962,7 +312672,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83536551",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-20T22:08:05.753Z"
+"updated": "2026-12-21T23:12:40.674Z"
 },
 {
 "areas": [
