@@ -1,5 +1,5 @@
 {
-"count": 3267,
+"count": 3269,
 "notices": [
 {
 "areas": [
@@ -299125,6 +299125,35 @@
 "updated": "2026-12-17T21:18:38.265Z"
 },
 {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-23T12:00:00.000Z",
+"start": "2026-12-23T05:59:00.000Z"
+}
+],
+"height": null,
+"id": "starbase-road-delay-90e814f9-437d-43de-8325-efb87a9fbd1c",
+"kind": "ROAD_DELAY",
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
+"markers": [],
+"name": "Dec 23 Pad -> Production",
+"page": "https://space-notices.com/notice/starbase-road-delay-90e814f9-437d-43de-8325-efb87a9fbd1c",
+"raw": "Description: Pad to Production\nDate: December 22 11:59 PM to December 23 6:00 AM",
+"reason": "Pad to Production",
+"source": {
+"link": "https://www.starbase.texas.gov/beach-road-access",
+"name": "City of Starbase"
+},
+"updated": "2026-12-22T19:55:20.599Z"
+},
+{
 "areas": [
 [
 [
@@ -304272,7 +304301,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83563866",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-22T13:59:09.250Z"
+"updated": "2026-12-22T18:55:32.990Z"
 },
 {
 "areas": [
@@ -308004,7 +308033,171 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83564064",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-22T18:30:06.768Z"
+"updated": "2026-12-22T19:33:05.007Z"
+},
+{
+"areas": [
+[
+[
+25.97528,
+-97.2497
+],
+[
+25.9748,
+-97.24428
+],
+[
+25.97338,
+-97.23907
+],
+[
+25.97107,
+-97.23426
+],
+[
+25.96796,
+-97.23005
+],
+[
+25.96418,
+-97.2266
+],
+[
+25.95986,
+-97.22403
+],
+[
+25.95517,
+-97.22245
+],
+[
+25.9503,
+-97.22192
+],
+[
+25.94542,
+-97.22245
+],
+[
+25.94074,
+-97.22403
+],
+[
+25.93642,
+-97.2266
+],
+[
+25.93263,
+-97.23006
+],
+[
+25.92953,
+-97.23427
+],
+[
+25.92722,
+-97.23907
+],
+[
+25.9258,
+-97.24428
+],
+[
+25.92532,
+-97.2497
+],
+[
+25.9258,
+-97.25512
+],
+[
+25.92722,
+-97.26033
+],
+[
+25.92953,
+-97.26513
+],
+[
+25.93263,
+-97.26934
+],
+[
+25.93642,
+-97.2728
+],
+[
+25.94074,
+-97.27537
+],
+[
+25.94542,
+-97.27695
+],
+[
+25.9503,
+-97.27748
+],
+[
+25.95517,
+-97.27695
+],
+[
+25.95986,
+-97.27537
+],
+[
+25.96418,
+-97.2728
+],
+[
+25.96796,
+-97.26935
+],
+[
+25.97107,
+-97.26514
+],
+[
+25.97338,
+-97.26033
+],
+[
+25.9748,
+-97.25512
+],
+[
+25.97528,
+-97.2497
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-07T05:00:00.000Z",
+"start": "2026-12-28T05:00:00.000Z"
+}
+],
+"height": "5000FT",
+"id": "tfr-ZHU-6/4917",
+"kind": "TFR",
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
+"markers": [],
+"name": "FDC 6/4917",
+"page": "https://space-notices.com/notice/tfr-ZHU-6%2F4917",
+"raw": "!FDC 6/4917 ZHU TX..AIRSPACE BROWNSVILLE, TX..TEMPORARY FLIGHT RESTRICTIONS. PURSUANT TO 14 CFR SECTION 91.137(A)(1) HIGH ENERGY TESTING GROUND HAZARD WI AN AREA DEFINED AS 1.5NM RADIUS OF 255701N0971459W (BRO068007.0) SFC-5000FT AGL ONLY RELIEF ACFT OPS UNDER DIRECTION OF SPACE X ARE AUTH IN THE AIRSPACE. SPACE X, KYLE HURN TEL 956-346-8311 IS IN CHARGE OF ON SCENE EMERG RESPONSE ACTIVITY. HOUSTON/ZHU/ARTCC TEL 281-230-5560 IS THE FAA CDN FAC. 2612280500-2701070500",
+"reason": "HIGH ENERGY TESTING GROUND HAZARD",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83564193",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-22T19:55:20.599Z"
 },
 {
 "areas": [
@@ -312768,7 +312961,7 @@
 "link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=P&msgSqncNumber=3682&createdOn=26&category=14&output=html",
 "name": "US National Geospatial-Intelligence Agency"
 },
-"updated": "2026-12-12T03:30:03.965Z"
+"updated": "2026-12-22T20:06:32.698Z"
 },
 {
 "areas": [
@@ -313104,7 +313297,7 @@
 "link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=4&msgSqncNumber=2010&createdOn=26&category=14&output=html",
 "name": "US National Geospatial-Intelligence Agency"
 },
-"updated": "2026-12-12T03:38:43.962Z"
+"updated": "2026-12-22T20:06:58.013Z"
 },
 {
 "areas": [
