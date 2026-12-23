@@ -294651,9 +294651,9 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-RJJJ-P6482%2F26": {
-"lastmod": "2026-12-21T06:04:44.490Z",
+"lastmod": "2026-12-23T00:09:35.896Z",
 "link_seen": [
-"collection-chinese-unknown"
+"launch-starship-starlink-31-3-starship-flight-16"
 ],
 "notice": {
 "areas": [
@@ -294720,8 +294720,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "collection-chinese-unknown",
-"title": "Chinese Notices"
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
 }
 ],
 "markers": [],
@@ -294733,11 +294733,12 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83539393",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-21T06:04:44.490Z"
+"updated": "2026-12-23T00:09:35.896Z"
 },
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-RJJJ-P6484%2F26": {
+"gone": "2026-12-23",
 "lastmod": "2026-12-21T06:04:34.794Z",
 "link_seen": [
 "collection-chinese-unknown"
@@ -294829,6 +294830,87 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-21T06:04:34.794Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-RJJJ-P6508%2F26": {
+"lastmod": "2026-12-23T02:50:07.131Z",
+"link_seen": [
+"collection-chinese-unknown"
+],
+"notice": {
+"areas": [
+[
+[
+27.2667,
+131.1167
+],
+[
+27.8,
+131.65
+],
+[
+26.8167,
+132.8667
+],
+[
+26.2667,
+132.3167
+],
+[
+27.2667,
+131.1167
+]
+],
+[
+[
+26.9333,
+131.55
+],
+[
+27.4667,
+132.0833
+],
+[
+26.4833,
+133.2833
+],
+[
+25.95,
+132.75
+],
+[
+26.9333,
+131.55
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-27T01:17:00.000Z",
+"start": "2026-12-27T00:43:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-RJJJ-P6508/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "collection-chinese-unknown",
+"title": "Chinese Notices"
+}
+],
+"markers": [],
+"name": "P6508/26",
+"page": "https://space-notices.com/notice/notam-RJJJ-P6508%2F26",
+"raw": "P6508/26 NOTAMN\r\nQ)RJJJ/QXXXX/IV/NBO/E/000/999/2652N13212E064\r\nA)RJJJ B)2612270043 C)2612270117\r\nE)DUE TO AN AEROSPACE FLIGHT ACTIVITY, THE FLIGHT SAFETY OF THE\r\nAIRCRAFT IN FOLLOWING AREA MAY BE AFFECTED ON DEC 27 2026.\r\n\r\nAREA1:\r\n2716N13107E - 2748N13139E - 2649N13252E - 2616N13219E - 2716N13107E\r\n\r\nAREA2:\r\n2656N13133E - 2728N13205E - 2629N13317E - 2557N13245E - 2656N13133E\r\n\r\nALTITUDE:\r\nSFC - UNL\r\n\r\nRMK: ATC WILL NOT CLEAR IFR FLT THRU THIS AREA FOR THE FLIGHT SAFETY.\r\nF)SFC G)UNL",
+"reason": "AN AEROSPACE FLIGHT ACTIVITY",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83568148",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-23T02:50:07.131Z"
 },
 "via": "sitemap"
 },
@@ -376638,6 +376720,124 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/notam-ZLHW-A6678%2F26": {
+"lastmod": "2026-12-23T02:32:44.639Z",
+"link_seen": [
+"collection-chinese-unknown"
+],
+"notice": {
+"areas": [
+[
+[
+38.2,
+94.9833
+],
+[
+38.1333,
+94.1167
+],
+[
+37.5833,
+94.2167
+],
+[
+37.6667,
+95.0667
+],
+[
+38.2,
+94.9833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-24T10:30:00.000Z",
+"start": "2026-12-24T09:20:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLHW-A6678/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "collection-chinese-unknown",
+"title": "Chinese Notices"
+}
+],
+"markers": [],
+"name": "A6678/26",
+"page": "https://space-notices.com/notice/notam-ZLHW-A6678%2F26",
+"raw": "A6678/26 NOTAMN\r\nQ)ZLHW/QRDCA/IV/BO/W/000/999/3754N09436E027\r\nA)ZLHW B)2612240920 C)2612241030 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\r\nN381244E0945926-N380843E0940751-N373517E0941308-N374022E0950452, \r\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nALL ACFT FLW LOCAL ATC INSTRUCTION.\r\nF)SFC G)UNL",
+"reason": "A TEMPORARY DANGER AREA",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83568282",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-23T02:32:44.639Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZLHW-A6679%2F26": {
+"lastmod": "2026-12-23T02:32:41.161Z",
+"link_seen": [
+"collection-chinese-unknown"
+],
+"notice": {
+"areas": [
+[
+[
+38.0,
+95.0333
+],
+[
+37.9333,
+93.7
+],
+[
+37.7667,
+93.7167
+],
+[
+37.8333,
+95.0333
+],
+[
+38.0,
+95.0333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-24T11:00:00.000Z",
+"start": "2026-12-24T08:20:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLHW-A6679/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "collection-chinese-unknown",
+"title": "Chinese Notices"
+}
+],
+"markers": [],
+"name": "A6679/26",
+"page": "https://space-notices.com/notice/notam-ZLHW-A6679%2F26",
+"raw": "A6679/26 NOTAMN\r\nQ)ZLHW/QRDCA/IV/BO/W/000/999/3753N09422E032\r\nA)ZLHW B)2612240820 C)2612241100 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\r\nN380030E0950232-N375608E0934237-N374629E0934328-N375048E0950232,\r\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nALL ACFT FLW LOCAL ATC INSTRUCTION.\r\nF)SFC G)UNL",
+"reason": "A TEMPORARY DANGER AREA ESTABLISHED",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83568280",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-23T02:32:41.161Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/notam-ZMA-01%2F047": {
 "lastmod": "2026-04-23T14:04:24.726Z",
 "link_seen": [
@@ -406218,6 +406418,42 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/starbase-road-delay-4264a86e-0c3e-4e6a-9cb2-f432b8a54200": {
+"lastmod": "2026-12-23T05:16:31.203Z",
+"link_seen": [
+"collection-starbase-tx-construction-testing"
+],
+"notice": {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-23T10:00:00.000Z",
+"start": "2026-12-23T05:59:00.000Z"
+}
+],
+"height": null,
+"id": "starbase-road-delay-4264a86e-0c3e-4e6a-9cb2-f432b8a54200",
+"kind": "ROAD_DELAY",
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
+"markers": [],
+"name": "Dec 23 Production -> Massey's",
+"page": "https://space-notices.com/notice/starbase-road-delay-4264a86e-0c3e-4e6a-9cb2-f432b8a54200",
+"raw": "Description: Production to Masseys\nDate: December 22 11:59 PM to December 23 4:00 AM",
+"reason": "Production to Masseys",
+"source": {
+"link": "https://www.starbase.texas.gov/beach-road-access",
+"name": "City of Starbase"
+},
+"updated": "2026-12-23T05:16:31.203Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/starbase-road-delay-4549b2c7-029f-464b-847c-bfb089d4232b": {
 "lastmod": "2026-11-26T06:07:01.397Z",
 "notice": {
@@ -406762,13 +406998,13 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/starbase-road-delay-90e814f9-437d-43de-8325-efb87a9fbd1c": {
-"lastmod": "2026-12-22T19:55:20.599Z",
+"lastmod": "2026-12-23T04:46:32.839Z",
 "link_seen": [
 "collection-starbase-tx-construction-testing"
 ],
 "notice": {
 "areas": [],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-12-23T12:00:00.000Z",
@@ -406793,9 +407029,9 @@
 "link": "https://www.starbase.texas.gov/beach-road-access",
 "name": "City of Starbase"
 },
-"updated": "2026-12-22T19:55:20.599Z"
+"updated": "2026-12-23T04:46:32.839Z"
 },
-"via": "entry"
+"via": "sitemap"
 },
 "https://space-notices.com/notice/starbase-road-delay-98633da6-e12a-4318-9af6-2cb30b2ab364": {
 "lastmod": "2026-11-17T17:48:01.782Z",

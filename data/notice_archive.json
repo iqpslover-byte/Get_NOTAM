@@ -1,5 +1,5 @@
 {
-"count": 3269,
+"count": 3272,
 "notices": [
 {
 "areas": [
@@ -298320,8 +298320,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "collection-chinese-unknown",
-"title": "Chinese Notices"
+"id": "launch-starship-starlink-31-3-starship-flight-16",
+"title": "Starlink Group 31-3 (Starship Flight 16)"
 }
 ],
 "markers": [],
@@ -298333,7 +298333,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83539393",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-21T06:04:44.490Z"
+"updated": "2026-12-23T00:09:35.896Z"
 },
 {
 "areas": [
@@ -299001,6 +299001,35 @@
 }
 ],
 "height": null,
+"id": "starbase-road-delay-4264a86e-0c3e-4e6a-9cb2-f432b8a54200",
+"kind": "ROAD_DELAY",
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
+"markers": [],
+"name": "Dec 23 Production -> Massey's",
+"page": "https://space-notices.com/notice/starbase-road-delay-4264a86e-0c3e-4e6a-9cb2-f432b8a54200",
+"raw": "Description: Production to Masseys\nDate: December 22 11:59 PM to December 23 4:00 AM",
+"reason": "Production to Masseys",
+"source": {
+"link": "https://www.starbase.texas.gov/beach-road-access",
+"name": "City of Starbase"
+},
+"updated": "2026-12-23T05:16:31.203Z"
+},
+{
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-23T10:00:00.000Z",
+"start": "2026-12-23T05:59:00.000Z"
+}
+],
+"height": null,
 "id": "starbase-road-delay-45522e0e-ec8a-48c3-b9e1-5fbe022413c7",
 "kind": "ROAD_DELAY",
 "launches": [
@@ -299126,7 +299155,7 @@
 },
 {
 "areas": [],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-12-23T12:00:00.000Z",
@@ -299151,7 +299180,7 @@
 "link": "https://www.starbase.texas.gov/beach-road-access",
 "name": "City of Starbase"
 },
-"updated": "2026-12-22T19:55:20.599Z"
+"updated": "2026-12-23T04:46:32.839Z"
 },
 {
 "areas": [
@@ -300524,6 +300553,110 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-21T15:18:44.491Z"
+},
+{
+"areas": [
+[
+[
+38.2,
+94.9833
+],
+[
+38.1333,
+94.1167
+],
+[
+37.5833,
+94.2167
+],
+[
+37.6667,
+95.0667
+],
+[
+38.2,
+94.9833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-24T10:30:00.000Z",
+"start": "2026-12-24T09:20:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLHW-A6678/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "collection-chinese-unknown",
+"title": "Chinese Notices"
+}
+],
+"markers": [],
+"name": "A6678/26",
+"page": "https://space-notices.com/notice/notam-ZLHW-A6678%2F26",
+"raw": "A6678/26 NOTAMN\r\nQ)ZLHW/QRDCA/IV/BO/W/000/999/3754N09436E027\r\nA)ZLHW B)2612240920 C)2612241030 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\r\nN381244E0945926-N380843E0940751-N373517E0941308-N374022E0950452, \r\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nALL ACFT FLW LOCAL ATC INSTRUCTION.\r\nF)SFC G)UNL",
+"reason": "A TEMPORARY DANGER AREA",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83568282",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-23T02:32:44.639Z"
+},
+{
+"areas": [
+[
+[
+38.0,
+95.0333
+],
+[
+37.9333,
+93.7
+],
+[
+37.7667,
+93.7167
+],
+[
+37.8333,
+95.0333
+],
+[
+38.0,
+95.0333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-24T11:00:00.000Z",
+"start": "2026-12-24T08:20:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLHW-A6679/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "collection-chinese-unknown",
+"title": "Chinese Notices"
+}
+],
+"markers": [],
+"name": "A6679/26",
+"page": "https://space-notices.com/notice/notam-ZLHW-A6679%2F26",
+"raw": "A6679/26 NOTAMN\r\nQ)ZLHW/QRDCA/IV/BO/W/000/999/3753N09422E032\r\nA)ZLHW B)2612240820 C)2612241100 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\r\nN380030E0950232-N375608E0934237-N374629E0934328-N375048E0950232,\r\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nALL ACFT FLW LOCAL ATC INSTRUCTION.\r\nF)SFC G)UNL",
+"reason": "A TEMPORARY DANGER AREA ESTABLISHED",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83568280",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-23T02:32:41.161Z"
 },
 {
 "areas": [
@@ -303293,6 +303426,80 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-18T14:12:35.239Z"
+},
+{
+"areas": [
+[
+[
+27.2667,
+131.1167
+],
+[
+27.8,
+131.65
+],
+[
+26.8167,
+132.8667
+],
+[
+26.2667,
+132.3167
+],
+[
+27.2667,
+131.1167
+]
+],
+[
+[
+26.9333,
+131.55
+],
+[
+27.4667,
+132.0833
+],
+[
+26.4833,
+133.2833
+],
+[
+25.95,
+132.75
+],
+[
+26.9333,
+131.55
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-27T01:17:00.000Z",
+"start": "2026-12-27T00:43:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-RJJJ-P6508/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "collection-chinese-unknown",
+"title": "Chinese Notices"
+}
+],
+"markers": [],
+"name": "P6508/26",
+"page": "https://space-notices.com/notice/notam-RJJJ-P6508%2F26",
+"raw": "P6508/26 NOTAMN\r\nQ)RJJJ/QXXXX/IV/NBO/E/000/999/2652N13212E064\r\nA)RJJJ B)2612270043 C)2612270117\r\nE)DUE TO AN AEROSPACE FLIGHT ACTIVITY, THE FLIGHT SAFETY OF THE\r\nAIRCRAFT IN FOLLOWING AREA MAY BE AFFECTED ON DEC 27 2026.\r\n\r\nAREA1:\r\n2716N13107E - 2748N13139E - 2649N13252E - 2616N13219E - 2716N13107E\r\n\r\nAREA2:\r\n2656N13133E - 2728N13205E - 2629N13317E - 2557N13245E - 2656N13133E\r\n\r\nALTITUDE:\r\nSFC - UNL\r\n\r\nRMK: ATC WILL NOT CLEAR IFR FLT THRU THIS AREA FOR THE FLIGHT SAFETY.\r\nF)SFC G)UNL",
+"reason": "AN AEROSPACE FLIGHT ACTIVITY",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83568148",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-23T02:50:07.131Z"
 },
 {
 "areas": [
@@ -310268,94 +310475,6 @@
 "name": "US Coast Guard"
 },
 "updated": "2026-12-14T20:00:44.335Z"
-},
-{
-"areas": [
-[
-[
-23.9333,
-144.6167
-],
-[
-26.15,
-151.2333
-],
-[
-27.7667,
-156.6
-],
-[
-29.45,
-165.0
-],
-[
-28.4,
-165.0
-],
-[
-28.2,
-163.75
-],
-[
-27.0,
-157.8167
-],
-[
-27.0,
-155.0
-],
-[
-26.3333,
-155.0
-],
-[
-23.45,
-144.8167
-],
-[
-23.9333,
-144.6167
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2027-01-05T03:16:00.000Z",
-"start": "2027-01-04T23:45:00.000Z"
-},
-{
-"end": "2027-01-06T03:16:00.000Z",
-"start": "2027-01-05T23:45:00.000Z"
-},
-{
-"end": "2027-01-07T03:16:00.000Z",
-"start": "2027-01-06T23:45:00.000Z"
-},
-{
-"end": "2027-01-08T03:16:00.000Z",
-"start": "2027-01-07T23:45:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-RJJJ-P6484/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "collection-chinese-unknown",
-"title": "Chinese Notices"
-}
-],
-"markers": [],
-"name": "P6484/26",
-"page": "https://space-notices.com/notice/notam-RJJJ-P6484%2F26",
-"raw": "P6484/26 NOTAMN\r\nQ)RJJJ/QXXXX/IV/NBO/E/000/999/2630N15445E573\r\nA)RJJJ B)2701042345 C)2701080316\r\nD)2345/0316\r\nE)DUE TO AN AEROSPACE FLIGHT ACTIVITY, THE FLIGHT SAFETY OF THE\r\nAIRCRAFT IN FOLLOWING AREA MAY BE AFFECTED THRU JAN 04-07 2027,\r\n2345-0316 DLY.\r\n\r\nAREA:\r\n2356N14437E - 2609N15114E - 2746N15636E - 2927N16500E - 2824N16500E\r\n- 2812N16345E - 2700N15749E - 2700N15500E - 2620N15500E - 2327N14449E\r\n- 2356N14437E\r\n\r\nALTITUDE:\r\nSFC - UNL\r\n\r\nRMK: ATC WILL NOT CLEAR IFR FLT THRU THIS AREA FOR THE FLIGHT SAFETY.\r\nF)SFC G)UNL",
-"reason": "DUE TO AN AEROSPACE FLIGHT ACTIVITY",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83539441",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-21T06:04:34.794Z"
 },
 {
 "areas": [],
