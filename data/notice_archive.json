@@ -1,5 +1,5 @@
 {
-"count": 3276,
+"count": 3279,
 "notices": [
 {
 "areas": [
@@ -277318,162 +277318,6 @@
 "areas": [
 [
 [
-39.3333,
-107.1667
-],
-[
-39.2167,
-107.5833
-],
-[
-39.0333,
-107.5
-],
-[
-39.15,
-107.0833
-],
-[
-39.3333,
-107.1667
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-09T23:41:00.000Z",
-"start": "2026-12-09T23:19:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-ZLHW-A6358/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-long-march-4b-yaogan-56-22-to-27",
-"title": "Yaogan 56-22 to 27"
-}
-],
-"markers": [],
-"name": "A6358/26",
-"page": "https://space-notices.com/notice/notam-ZLHW-A6358%2F26",
-"raw": "A6358/26 NOTAMN\r\nQ)ZLHW/QRDCA/IV/BO/W/000/999/3911N10719E012\r\nA)ZLHW B)2612092319 C)2612092341 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\r\nN392000E1071000-N391300E1073500-N390200E1073000-N390900E1070500,BAC\r\nK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL",
-"reason": "A TEMPORARY DANGER AREA",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83310695",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-10T14:52:50.764Z"
-},
-{
-"areas": [
-[
-[
-38.8333,
-109.2
-],
-[
-38.6333,
-109.85
-],
-[
-38.3667,
-109.7167
-],
-[
-38.55,
-109.0667
-],
-[
-38.8333,
-109.2
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-09T23:45:00.000Z",
-"start": "2026-12-09T23:20:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-ZLHW-A6359/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-long-march-4b-yaogan-56-22-to-27",
-"title": "Yaogan 56-22 to 27"
-}
-],
-"markers": [],
-"name": "A6359/26",
-"page": "https://space-notices.com/notice/notam-ZLHW-A6359%2F26",
-"raw": "A6359/26 NOTAMN\r\nQ)ZLHW/QRDCA/IV/BO/W/000/999/3835N10927E019\r\nA)ZLHW B)2612092320 C)2612092345 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\r\nN385000E1091200-N383800E1095100-N382200E1094300-N383300E1090400,BAC\r\nK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL",
-"reason": "A TEMPORARY DANGER AREA",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83310704",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-10T14:52:46.595Z"
-},
-{
-"areas": [
-[
-[
-30.5833,
-125.9833
-],
-[
-30.0667,
-126.8667
-],
-[
-29.6167,
-126.5167
-],
-[
-30.1333,
-125.6333
-],
-[
-30.5833,
-125.9833
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-09T23:48:00.000Z",
-"start": "2026-12-09T23:21:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-RJJJ-P6153/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-long-march-4b-yaogan-56-22-to-27",
-"title": "Yaogan 56-22 to 27"
-}
-],
-"markers": [],
-"name": "P6153/26",
-"page": "https://space-notices.com/notice/notam-RJJJ-P6153%2F26",
-"raw": "P6153/26 NOTAMN\r\nQ)RJJJ/QXXXX/IV/NBO/E/000/999/3006N12615E033\r\nA)RJJJ B)2612092321 C)2612092348\r\nE)DUE TO AN AEROSPACE FLIGHT ACTIVITY, THE FLIGHT SAFETY OF THE\r\nAIRCRAFT IN FOLLOWING AREA MAY BE AFFECTED ON DEC 09 2026.\r\n\r\nAREA:\r\n303500N1255900E - 300400N1265200E - 293700N1263100E - 300800N1253800E\r\n- 303500N1255900E\r\n\r\nALTITUDE:\r\nSFC - UNL\r\n\r\nRMK: ATC WILL NOT CLEAR IFR FLT THRU THIS AREA FOR THE FLIGHT SAFETY.\r\nF)SFC G)UNL",
-"reason": "AN AEROSPACE FLIGHT ACTIVITY",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83313211",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-04T14:51:25.341Z"
-},
-{
-"areas": [
-[
-[
 38.3833,
 88.8167
 ],
@@ -302935,6 +302779,170 @@
 "areas": [
 [
 [
+-38.8,
+178.7
+],
+[
+-39.2,
+178.8
+],
+[
+-39.5,
+177.9
+],
+[
+-39.3,
+177.6
+],
+[
+-39.1,
+177.6
+],
+[
+-39.1,
+177.9
+],
+[
+-38.8,
+178.7
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-26T15:05:00.000Z",
+"start": "2026-12-26T12:45:00.000Z"
+}
+],
+"height": "99900ft",
+"id": "notam-NZZC-B6210/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-electron-blacksky-gen-3-7",
+"title": "BlackSky Gen-3 7"
+}
+],
+"markers": [],
+"name": "B6210/26",
+"page": "https://space-notices.com/notice/notam-NZZC-B6210%2F26",
+"raw": "B6210/26 NOTAMN\r\nQ) NZZC/QRDCA/IV/BO /W /000/999/3905S17811E031\r\nA) NZZC B) 2612261245 C) 2612261505\r\nE) TEMPO DANGER AREA NZD097 (MAHIA EAST CAPE) IS PRESCRIBED AS\r\nFLW: EXCLUDING THAT AREA CO-INCIDENT WITH NZR401, ALL THAT AIRSPACE \r\nBOUNDED BY A LINE JOINING:\r\n38 48 00.00 S 178 42 00.00 E\r\n39 12 00.00 S 178 48 00.00 E\r\n39 30 00.00 S 177 54 00.00 E\r\n39 18 00.00 S 177 36 32.80 E\r\n39 06 00.00 S 177 36 32.80 E\r\n39 06 00.00 S 177 54 00.00 E\r\n38 48 00.00 S 178 42 00.00 E\r\nACTIVITY: ROCKET LAUNCH\r\nUSING AGENCY: ROCKET LAB LIMITED,\r\nRANGE CONTROL CENTRE, TEL +64 28 255 11638\r\nPRESCRIBED PURSUANT TO CIVIL AVIATION RULE PART 71 UNDER A DELEGATED \r\nAUTHORITY ISSUED BY THE DIRECTOR OF CIVIL AVIATION\r\nF) SFC G) FL999",
+"reason": "ROCKET LAUNCH",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83580246",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-23T20:11:31.478Z"
+},
+{
+"areas": [
+[
+[
+-34.6,
+-172.1
+],
+[
+-35.6,
+-171.5
+],
+[
+-37.9,
+-176.9
+],
+[
+-36.8,
+-177.5
+],
+[
+-34.6,
+-172.1
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-26T15:05:00.000Z",
+"start": "2026-12-26T12:45:00.000Z"
+}
+],
+"height": "99900ft",
+"id": "notam-NZZO-B6211/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-electron-blacksky-gen-3-7",
+"title": "BlackSky Gen-3 7"
+}
+],
+"markers": [],
+"name": "B6211/26",
+"page": "https://space-notices.com/notice/notam-NZZO-B6211%2F26",
+"raw": "B6211/26 NOTAMN\r\nQ) NZZO/QRDCA/IV/BO /W /000/999/3616S17427W156\r\nA) NZZO B) 2612261245 C) 2612261505\r\nE) TEMPO DANGER AREA NZD098 (AUCKLAND OCEANIC FIR) IS PRESCRIBED AS \r\nFLW:ALL THAT AIRSPACE BOUNDED BY A LINE JOINING:\r\n34 36 00.00 S 172 06 00.00 W\r\n35 36 00.00 S 171 30 00.00 W\r\n37 54 00.00 S 176 54 00.00 W\r\n36 48 00.00 S 177 30 00.00 W\r\n34 36 00.00 S 172 06 00.00 W\r\nACTIVITY: ROCKET DEBRIS RETURN\r\nUSING AGENCY: ROCKET LAB LIMITED,\r\nRANGE CONTROL CENTRE, TEL +64 28 255 11638\r\nPRESCRIBED PURSUANT TO CIVIL AVIATION RULE PART 71 UNDER A DELEGATED \r\nAUTHORITY ISSUED BY THE DIRECTOR OF CIVIL AVIATION\r\nF) SFC G) FL999",
+"reason": "ROCKET DEBRIS RETURN",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83580258",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-23T20:11:29.877Z"
+},
+{
+"areas": [
+[
+[
+-31.1,
+-160.25
+],
+[
+-32.1,
+-159.8
+],
+[
+-33.5,
+-164.2
+],
+[
+-32.5,
+-164.6
+],
+[
+-31.1,
+-160.25
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-26T15:05:00.000Z",
+"start": "2026-12-26T12:45:00.000Z"
+}
+],
+"height": "99900ft",
+"id": "notam-NZZO-B6212/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-electron-blacksky-gen-3-7",
+"title": "BlackSky Gen-3 7"
+}
+],
+"markers": [],
+"name": "B6212/26",
+"page": "https://space-notices.com/notice/notam-NZZO-B6212%2F26",
+"raw": "B6212/26 NOTAMN\r\nQ) NZZO/QRDCA/IV/BO /W /000/999/3219S16212W126\r\nA) NZZO B) 2612261245 C) 2612261505\r\nE) TEMPO DANGER AREA NZD099 (AUCKLAND OCEANIC FIR) IS PRESCRIBED AS \r\nFLW:ALL THAT AIRSPACE BOUNDED BY A LINE JOINING:\r\n31 06 00.00 S 160 15 00.00 W\r\n32 06 00.00 S 159 48 00.00 W\r\n33 30 00.00 S 164 12 00.00 W\r\n32 30 00.00 S 164 36 00.00 W\r\n31 06 00.00 S 160 15 00.00 W\r\nACTIVITY: ROCKET DEBRIS RETURN\r\nUSING AGENCY: ROCKET LAB LIMITED,\r\nRANGE CONTROL CENTRE, TEL +64 28 255 11638\r\nPRESCRIBED PURSUANT TO CIVIL AVIATION RULE PART 71 UNDER A DELEGATED \r\nAUTHORITY ISSUED BY THE DIRECTOR OF CIVIL AVIATION\r\nF) SFC G) FL999",
+"reason": "ROCKET DEBRIS RETURN",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83580287",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-23T20:11:28.036Z"
+},
+{
+"areas": [
+[
+[
 -24.9667,
 70.9333
 ],
@@ -304533,6 +304541,170 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-14T14:55:35.321Z"
+},
+{
+"areas": [
+[
+[
+-38.8,
+178.7
+],
+[
+-39.2,
+178.8
+],
+[
+-39.5,
+177.9
+],
+[
+-39.3,
+177.6
+],
+[
+-39.1,
+177.6
+],
+[
+-39.1,
+177.9
+],
+[
+-38.8,
+178.7
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-27T15:05:00.000Z",
+"start": "2026-12-27T12:15:00.000Z"
+}
+],
+"height": "99900ft",
+"id": "notam-NZZC-B6214/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-electron-blacksky-gen-3-7",
+"title": "BlackSky Gen-3 7"
+}
+],
+"markers": [],
+"name": "B6214/26",
+"page": "https://space-notices.com/notice/notam-NZZC-B6214%2F26",
+"raw": "B6214/26 NOTAMN\r\nQ) NZZC/QRDCA/IV/BO /W /000/999/3905S17811E031\r\nA) NZZC B) 2612271215 C) 2612271505\r\nE) TEMPO DANGER AREA NZD097 (MAHIA EAST CAPE) IS PRESCRIBED AS\r\nFLW: EXCLUDING THAT AREA CO-INCIDENT WITH NZR401, ALL THAT AIRSPACE \r\nBOUNDED BY A LINE JOINING:\r\n38 48 00.00 S 178 42 00.00 E\r\n39 12 00.00 S 178 48 00.00 E\r\n39 30 00.00 S 177 54 00.00 E\r\n39 18 00.00 S 177 36 32.80 E\r\n39 06 00.00 S 177 36 32.80 E\r\n39 06 00.00 S 177 54 00.00 E\r\n38 48 00.00 S 178 42 00.00 E\r\nACTIVITY: ROCKET LAUNCH\r\nUSING AGENCY: ROCKET LAB LIMITED,\r\nRANGE CONTROL CENTRE, TEL +64 28 255 11638\r\nPRESCRIBED PURSUANT TO CIVIL AVIATION RULE PART 71 UNDER A DELEGATED \r\nAUTHORITY ISSUED BY THE DIRECTOR OF CIVIL AVIATION\r\nF) SFC G) FL999",
+"reason": "ROCKET LAUNCH",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83580535",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-23T20:11:26.128Z"
+},
+{
+"areas": [
+[
+[
+-34.6,
+-172.1
+],
+[
+-35.6,
+-171.5
+],
+[
+-37.9,
+-176.9
+],
+[
+-36.8,
+-177.5
+],
+[
+-34.6,
+-172.1
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-27T15:05:00.000Z",
+"start": "2026-12-27T12:15:00.000Z"
+}
+],
+"height": "99900ft",
+"id": "notam-NZZO-B6215/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-electron-blacksky-gen-3-7",
+"title": "BlackSky Gen-3 7"
+}
+],
+"markers": [],
+"name": "B6215/26",
+"page": "https://space-notices.com/notice/notam-NZZO-B6215%2F26",
+"raw": "B6215/26 NOTAMN\r\nQ) NZZO/QRDCA/IV/BO /W /000/999/3616S17427W156\r\nA) NZZO B) 2612271215 C) 2612271505\r\nE) TEMPO DANGER AREA NZD098 (AUCKLAND OCEANIC FIR) IS PRESCRIBED AS \r\nFLW:ALL THAT AIRSPACE BOUNDED BY A LINE JOINING:\r\n34 36 00.00 S 172 06 00.00 W\r\n35 36 00.00 S 171 30 00.00 W\r\n37 54 00.00 S 176 54 00.00 W\r\n36 48 00.00 S 177 30 00.00 W\r\n34 36 00.00 S 172 06 00.00 W\r\nACTIVITY: ROCKET DEBRIS RETURN\r\nUSING AGENCY: ROCKET LAB LIMITED,\r\nRANGE CONTROL CENTRE, TEL +64 28 255 11638\r\nPRESCRIBED PURSUANT TO CIVIL AVIATION RULE PART 71 UNDER A DELEGATED \r\nAUTHORITY ISSUED BY THE DIRECTOR OF CIVIL AVIATION\r\nF) SFC G) FL999",
+"reason": "ROCKET DEBRIS RETURN",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83580556",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-23T20:11:24.263Z"
+},
+{
+"areas": [
+[
+[
+-31.1,
+-160.25
+],
+[
+-32.1,
+-159.8
+],
+[
+-33.5,
+-164.2
+],
+[
+-32.5,
+-164.6
+],
+[
+-31.1,
+-160.25
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-27T15:05:00.000Z",
+"start": "2026-12-27T12:15:00.000Z"
+}
+],
+"height": "99900ft",
+"id": "notam-NZZO-B6216/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-electron-blacksky-gen-3-7",
+"title": "BlackSky Gen-3 7"
+}
+],
+"markers": [],
+"name": "B6216/26",
+"page": "https://space-notices.com/notice/notam-NZZO-B6216%2F26",
+"raw": "B6216/26 NOTAMN\r\nQ) NZZO/QRDCA/IV/BO /W /000/999/3219S16212W126\r\nA) NZZO B) 2612271215 C) 2612271505\r\nE) TEMPO DANGER AREA NZD099 (AUCKLAND OCEANIC FIR) IS PRESCRIBED AS \r\nFLW:ALL THAT AIRSPACE BOUNDED BY A LINE JOINING:\r\n31 06 00.00 S 160 15 00.00 W\r\n32 06 00.00 S 159 48 00.00 W\r\n33 30 00.00 S 164 12 00.00 W\r\n32 30 00.00 S 164 36 00.00 W\r\n31 06 00.00 S 160 15 00.00 W\r\nACTIVITY: ROCKET DEBRIS RETURN\r\nUSING AGENCY: ROCKET LAB LIMITED,\r\nRANGE CONTROL CENTRE, TEL +64 28 255 11638\r\nPRESCRIBED PURSUANT TO CIVIL AVIATION RULE PART 71 UNDER A DELEGATED \r\nAUTHORITY ISSUED BY THE DIRECTOR OF CIVIL AVIATION\r\nF) SFC G) FL999",
+"reason": "ROCKET DEBRIS RETURN",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83580571",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-23T20:11:23.564Z"
 },
 {
 "areas": [

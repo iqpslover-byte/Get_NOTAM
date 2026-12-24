@@ -285908,6 +285908,140 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/notam-NZZC-B6210%2F26": {
+"lastmod": "2026-12-23T20:11:31.478Z",
+"link_seen": [
+"launch-electron-blacksky-gen-3-7"
+],
+"notice": {
+"areas": [
+[
+[
+-38.8,
+178.7
+],
+[
+-39.2,
+178.8
+],
+[
+-39.5,
+177.9
+],
+[
+-39.3,
+177.6
+],
+[
+-39.1,
+177.6
+],
+[
+-39.1,
+177.9
+],
+[
+-38.8,
+178.7
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-26T15:05:00.000Z",
+"start": "2026-12-26T12:45:00.000Z"
+}
+],
+"height": "99900ft",
+"id": "notam-NZZC-B6210/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-electron-blacksky-gen-3-7",
+"title": "BlackSky Gen-3 7"
+}
+],
+"markers": [],
+"name": "B6210/26",
+"page": "https://space-notices.com/notice/notam-NZZC-B6210%2F26",
+"raw": "B6210/26 NOTAMN\r\nQ) NZZC/QRDCA/IV/BO /W /000/999/3905S17811E031\r\nA) NZZC B) 2612261245 C) 2612261505\r\nE) TEMPO DANGER AREA NZD097 (MAHIA EAST CAPE) IS PRESCRIBED AS\r\nFLW: EXCLUDING THAT AREA CO-INCIDENT WITH NZR401, ALL THAT AIRSPACE \r\nBOUNDED BY A LINE JOINING:\r\n38 48 00.00 S 178 42 00.00 E\r\n39 12 00.00 S 178 48 00.00 E\r\n39 30 00.00 S 177 54 00.00 E\r\n39 18 00.00 S 177 36 32.80 E\r\n39 06 00.00 S 177 36 32.80 E\r\n39 06 00.00 S 177 54 00.00 E\r\n38 48 00.00 S 178 42 00.00 E\r\nACTIVITY: ROCKET LAUNCH\r\nUSING AGENCY: ROCKET LAB LIMITED,\r\nRANGE CONTROL CENTRE, TEL +64 28 255 11638\r\nPRESCRIBED PURSUANT TO CIVIL AVIATION RULE PART 71 UNDER A DELEGATED \r\nAUTHORITY ISSUED BY THE DIRECTOR OF CIVIL AVIATION\r\nF) SFC G) FL999",
+"reason": "ROCKET LAUNCH",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83580246",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-23T20:11:31.478Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-NZZC-B6214%2F26": {
+"lastmod": "2026-12-23T20:11:26.128Z",
+"link_seen": [
+"launch-electron-blacksky-gen-3-7"
+],
+"notice": {
+"areas": [
+[
+[
+-38.8,
+178.7
+],
+[
+-39.2,
+178.8
+],
+[
+-39.5,
+177.9
+],
+[
+-39.3,
+177.6
+],
+[
+-39.1,
+177.6
+],
+[
+-39.1,
+177.9
+],
+[
+-38.8,
+178.7
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-27T15:05:00.000Z",
+"start": "2026-12-27T12:15:00.000Z"
+}
+],
+"height": "99900ft",
+"id": "notam-NZZC-B6214/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-electron-blacksky-gen-3-7",
+"title": "BlackSky Gen-3 7"
+}
+],
+"markers": [],
+"name": "B6214/26",
+"page": "https://space-notices.com/notice/notam-NZZC-B6214%2F26",
+"raw": "B6214/26 NOTAMN\r\nQ) NZZC/QRDCA/IV/BO /W /000/999/3905S17811E031\r\nA) NZZC B) 2612271215 C) 2612271505\r\nE) TEMPO DANGER AREA NZD097 (MAHIA EAST CAPE) IS PRESCRIBED AS\r\nFLW: EXCLUDING THAT AREA CO-INCIDENT WITH NZR401, ALL THAT AIRSPACE \r\nBOUNDED BY A LINE JOINING:\r\n38 48 00.00 S 178 42 00.00 E\r\n39 12 00.00 S 178 48 00.00 E\r\n39 30 00.00 S 177 54 00.00 E\r\n39 18 00.00 S 177 36 32.80 E\r\n39 06 00.00 S 177 36 32.80 E\r\n39 06 00.00 S 177 54 00.00 E\r\n38 48 00.00 S 178 42 00.00 E\r\nACTIVITY: ROCKET LAUNCH\r\nUSING AGENCY: ROCKET LAB LIMITED,\r\nRANGE CONTROL CENTRE, TEL +64 28 255 11638\r\nPRESCRIBED PURSUANT TO CIVIL AVIATION RULE PART 71 UNDER A DELEGATED \r\nAUTHORITY ISSUED BY THE DIRECTOR OF CIVIL AVIATION\r\nF) SFC G) FL999",
+"reason": "ROCKET LAUNCH",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83580535",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-23T20:11:26.128Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/notam-NZZO-B2142%2F26": {
 "lastmod": "2026-04-23T14:04:24.726Z",
 "link_seen": [
@@ -291039,6 +291173,242 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/notam-NZZO-B6211%2F26": {
+"lastmod": "2026-12-23T20:11:29.877Z",
+"link_seen": [
+"launch-electron-blacksky-gen-3-7"
+],
+"notice": {
+"areas": [
+[
+[
+-34.6,
+-172.1
+],
+[
+-35.6,
+-171.5
+],
+[
+-37.9,
+-176.9
+],
+[
+-36.8,
+-177.5
+],
+[
+-34.6,
+-172.1
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-26T15:05:00.000Z",
+"start": "2026-12-26T12:45:00.000Z"
+}
+],
+"height": "99900ft",
+"id": "notam-NZZO-B6211/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-electron-blacksky-gen-3-7",
+"title": "BlackSky Gen-3 7"
+}
+],
+"markers": [],
+"name": "B6211/26",
+"page": "https://space-notices.com/notice/notam-NZZO-B6211%2F26",
+"raw": "B6211/26 NOTAMN\r\nQ) NZZO/QRDCA/IV/BO /W /000/999/3616S17427W156\r\nA) NZZO B) 2612261245 C) 2612261505\r\nE) TEMPO DANGER AREA NZD098 (AUCKLAND OCEANIC FIR) IS PRESCRIBED AS \r\nFLW:ALL THAT AIRSPACE BOUNDED BY A LINE JOINING:\r\n34 36 00.00 S 172 06 00.00 W\r\n35 36 00.00 S 171 30 00.00 W\r\n37 54 00.00 S 176 54 00.00 W\r\n36 48 00.00 S 177 30 00.00 W\r\n34 36 00.00 S 172 06 00.00 W\r\nACTIVITY: ROCKET DEBRIS RETURN\r\nUSING AGENCY: ROCKET LAB LIMITED,\r\nRANGE CONTROL CENTRE, TEL +64 28 255 11638\r\nPRESCRIBED PURSUANT TO CIVIL AVIATION RULE PART 71 UNDER A DELEGATED \r\nAUTHORITY ISSUED BY THE DIRECTOR OF CIVIL AVIATION\r\nF) SFC G) FL999",
+"reason": "ROCKET DEBRIS RETURN",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83580258",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-23T20:11:29.877Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-NZZO-B6212%2F26": {
+"lastmod": "2026-12-23T20:11:28.036Z",
+"link_seen": [
+"launch-electron-blacksky-gen-3-7"
+],
+"notice": {
+"areas": [
+[
+[
+-31.1,
+-160.25
+],
+[
+-32.1,
+-159.8
+],
+[
+-33.5,
+-164.2
+],
+[
+-32.5,
+-164.6
+],
+[
+-31.1,
+-160.25
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-26T15:05:00.000Z",
+"start": "2026-12-26T12:45:00.000Z"
+}
+],
+"height": "99900ft",
+"id": "notam-NZZO-B6212/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-electron-blacksky-gen-3-7",
+"title": "BlackSky Gen-3 7"
+}
+],
+"markers": [],
+"name": "B6212/26",
+"page": "https://space-notices.com/notice/notam-NZZO-B6212%2F26",
+"raw": "B6212/26 NOTAMN\r\nQ) NZZO/QRDCA/IV/BO /W /000/999/3219S16212W126\r\nA) NZZO B) 2612261245 C) 2612261505\r\nE) TEMPO DANGER AREA NZD099 (AUCKLAND OCEANIC FIR) IS PRESCRIBED AS \r\nFLW:ALL THAT AIRSPACE BOUNDED BY A LINE JOINING:\r\n31 06 00.00 S 160 15 00.00 W\r\n32 06 00.00 S 159 48 00.00 W\r\n33 30 00.00 S 164 12 00.00 W\r\n32 30 00.00 S 164 36 00.00 W\r\n31 06 00.00 S 160 15 00.00 W\r\nACTIVITY: ROCKET DEBRIS RETURN\r\nUSING AGENCY: ROCKET LAB LIMITED,\r\nRANGE CONTROL CENTRE, TEL +64 28 255 11638\r\nPRESCRIBED PURSUANT TO CIVIL AVIATION RULE PART 71 UNDER A DELEGATED \r\nAUTHORITY ISSUED BY THE DIRECTOR OF CIVIL AVIATION\r\nF) SFC G) FL999",
+"reason": "ROCKET DEBRIS RETURN",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83580287",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-23T20:11:28.036Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-NZZO-B6215%2F26": {
+"lastmod": "2026-12-23T20:11:24.263Z",
+"link_seen": [
+"launch-electron-blacksky-gen-3-7"
+],
+"notice": {
+"areas": [
+[
+[
+-34.6,
+-172.1
+],
+[
+-35.6,
+-171.5
+],
+[
+-37.9,
+-176.9
+],
+[
+-36.8,
+-177.5
+],
+[
+-34.6,
+-172.1
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-27T15:05:00.000Z",
+"start": "2026-12-27T12:15:00.000Z"
+}
+],
+"height": "99900ft",
+"id": "notam-NZZO-B6215/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-electron-blacksky-gen-3-7",
+"title": "BlackSky Gen-3 7"
+}
+],
+"markers": [],
+"name": "B6215/26",
+"page": "https://space-notices.com/notice/notam-NZZO-B6215%2F26",
+"raw": "B6215/26 NOTAMN\r\nQ) NZZO/QRDCA/IV/BO /W /000/999/3616S17427W156\r\nA) NZZO B) 2612271215 C) 2612271505\r\nE) TEMPO DANGER AREA NZD098 (AUCKLAND OCEANIC FIR) IS PRESCRIBED AS \r\nFLW:ALL THAT AIRSPACE BOUNDED BY A LINE JOINING:\r\n34 36 00.00 S 172 06 00.00 W\r\n35 36 00.00 S 171 30 00.00 W\r\n37 54 00.00 S 176 54 00.00 W\r\n36 48 00.00 S 177 30 00.00 W\r\n34 36 00.00 S 172 06 00.00 W\r\nACTIVITY: ROCKET DEBRIS RETURN\r\nUSING AGENCY: ROCKET LAB LIMITED,\r\nRANGE CONTROL CENTRE, TEL +64 28 255 11638\r\nPRESCRIBED PURSUANT TO CIVIL AVIATION RULE PART 71 UNDER A DELEGATED \r\nAUTHORITY ISSUED BY THE DIRECTOR OF CIVIL AVIATION\r\nF) SFC G) FL999",
+"reason": "ROCKET DEBRIS RETURN",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83580556",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-23T20:11:24.263Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-NZZO-B6216%2F26": {
+"lastmod": "2026-12-23T20:11:23.564Z",
+"link_seen": [
+"launch-electron-blacksky-gen-3-7"
+],
+"notice": {
+"areas": [
+[
+[
+-31.1,
+-160.25
+],
+[
+-32.1,
+-159.8
+],
+[
+-33.5,
+-164.2
+],
+[
+-32.5,
+-164.6
+],
+[
+-31.1,
+-160.25
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-27T15:05:00.000Z",
+"start": "2026-12-27T12:15:00.000Z"
+}
+],
+"height": "99900ft",
+"id": "notam-NZZO-B6216/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-electron-blacksky-gen-3-7",
+"title": "BlackSky Gen-3 7"
+}
+],
+"markers": [],
+"name": "B6216/26",
+"page": "https://space-notices.com/notice/notam-NZZO-B6216%2F26",
+"raw": "B6216/26 NOTAMN\r\nQ) NZZO/QRDCA/IV/BO /W /000/999/3219S16212W126\r\nA) NZZO B) 2612271215 C) 2612271505\r\nE) TEMPO DANGER AREA NZD099 (AUCKLAND OCEANIC FIR) IS PRESCRIBED AS \r\nFLW:ALL THAT AIRSPACE BOUNDED BY A LINE JOINING:\r\n31 06 00.00 S 160 15 00.00 W\r\n32 06 00.00 S 159 48 00.00 W\r\n33 30 00.00 S 164 12 00.00 W\r\n32 30 00.00 S 164 36 00.00 W\r\n31 06 00.00 S 160 15 00.00 W\r\nACTIVITY: ROCKET DEBRIS RETURN\r\nUSING AGENCY: ROCKET LAB LIMITED,\r\nRANGE CONTROL CENTRE, TEL +64 28 255 11638\r\nPRESCRIBED PURSUANT TO CIVIL AVIATION RULE PART 71 UNDER A DELEGATED \r\nAUTHORITY ISSUED BY THE DIRECTOR OF CIVIL AVIATION\r\nF) SFC G) FL999",
+"reason": "ROCKET DEBRIS RETURN",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83580571",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-23T20:11:23.564Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/notam-PAZA-A2547%2F26": {
 "gone": "2026-09-30",
 "lastmod": "2026-09-08T16:26:05.114Z",
@@ -294272,6 +294642,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-RJJJ-P6153%2F26": {
+"gone": "2026-12-24",
 "lastmod": "2026-12-04T14:51:25.341Z",
 "link_seen": [
 "launch-long-march-4b-yaogan-56-22-to-27"
@@ -376443,6 +376814,7 @@
 "via": "entry"
 },
 "https://space-notices.com/notice/notam-ZLHW-A6358%2F26": {
+"gone": "2026-12-24",
 "lastmod": "2026-12-10T14:52:50.764Z",
 "notice": {
 "areas": [
@@ -376499,6 +376871,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLHW-A6359%2F26": {
+"gone": "2026-12-24",
 "lastmod": "2026-12-10T14:52:46.595Z",
 "notice": {
 "areas": [
