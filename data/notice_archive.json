@@ -1,5 +1,5 @@
 {
-"count": 3281,
+"count": 3285,
 "notices": [
 {
 "areas": [
@@ -301940,7 +301940,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-12-19T21:18:00.000Z",
@@ -301989,7 +301989,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83409307",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-11T17:26:04.696Z"
+"updated": "2026-12-24T14:09:12.566Z"
 },
 {
 "areas": [
@@ -302994,6 +302994,134 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-15T23:41:35.646Z"
+},
+{
+"areas": [
+[
+[
+32.7167,
+-119.5167
+],
+[
+32.75,
+-119.4667
+],
+[
+33.2167,
+-119.65
+],
+[
+34.1167,
+-120.1167
+],
+[
+34.5667,
+-120.3833
+],
+[
+34.6667,
+-120.5
+],
+[
+34.65,
+-120.6333
+],
+[
+34.5333,
+-120.6333
+],
+[
+34.3333,
+-120.5333
+],
+[
+32.9,
+-119.7
+],
+[
+32.7167,
+-119.5167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-26T23:40:00.000Z",
+"start": "2026-12-26T19:18:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/431-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-starlink-15-21",
+"title": "Starlink Group 15-21"
+}
+],
+"markers": [],
+"name": "12/431",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F431-26",
+"raw": "!CARF 12/431 ZLA AIRSPACE DCC SX STARLINK 15-21 26-82 ADDTL DAYS STNR ALT RESERVATION AREA A WI AN AREA DEFINED AS 324300N1193100W TO 324500N1192800W TO 331300N1193900W TO 340700N1200700W TO 343400N1202300W TO 344000N1203000W TO 343900N1203800W TO 343200N1203800W TO 342000N1203200W TO 325400N1194200W TO POINT OF ORIGIN SFC-UNL 2612261918-2612262340",
+"reason": "SX STARLINK 15-21 26-82 ADDTL DAYS",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83588141",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-24T10:55:14.436Z"
+},
+{
+"areas": [
+[
+[
+31.6333,
+-119.05
+],
+[
+32.45,
+-119.3833
+],
+[
+32.5,
+-119.3167
+],
+[
+31.7333,
+-118.8333
+],
+[
+31.6333,
+-119.05
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-26T23:42:00.000Z",
+"start": "2026-12-26T19:18:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/430-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-starlink-15-21",
+"title": "Starlink Group 15-21"
+}
+],
+"markers": [],
+"name": "12/430",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F430-26",
+"raw": "!CARF 12/430 ZLA AIRSPACE DCC SX STARLINK 15-21 26-82 ADDTL DAYS STNR ALT RESERVATION AREA B WI AN AREA DEFINED AS 313800N1190300W TO 322700N1192300W TO 323000N1191900W TO 314400N1185000W TO POINT OF ORIGIN SFC-UNL 2612261918-2612262342",
+"reason": "SX STARLINK 15-21 26-82 ADDTL DAYS",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83588144",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-24T10:55:01.858Z"
 },
 {
 "areas": [
@@ -304013,6 +304141,58 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-21T23:01:19.389Z"
+},
+{
+"areas": [
+[
+[
+-5.8833,
+162.4
+],
+[
+-3.4,
+160.3167
+],
+[
+-2.9333,
+160.8667
+],
+[
+-5.4167,
+162.95
+],
+[
+-5.8833,
+162.4
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-27T06:00:00.000Z",
+"start": "2026-12-27T00:01:00.000Z"
+}
+],
+"height": null,
+"id": "nav-warning-HYDROPAC 3826/26",
+"kind": "NAVWARNING",
+"launches": [
+{
+"id": "launch-smart-dragon-3-geely-constellation-group-07",
+"title": "Geely Constellation Group 07?"
+}
+],
+"markers": [],
+"name": "HYDROPAC 3826/26",
+"page": "https://space-notices.com/notice/nav-warning-HYDROPAC%203826%2F26",
+"raw": "240912Z DEC 26\nHYDROPAC 3826/26.\nSOUTH PACIFIC.\nPAPUA NEW GUINEA.\n1. HAZARDOUS OPERATIONS, SPACE DEBRIS\n   270001Z TO 270600Z DEC \n   IN AREA BOUND BY\n   05-53.60S 162-24.92E, 03-24.63S 160-19.07E,\n   02-56.60S 160-52.02E, 05-25.65S 162-57.90E.\n2. CANCEL THIS MSG 270700Z DEC 26.//\n\n",
+"reason": "HAZARDOUS OPERATIONS, SPACE DEBRIS",
+"source": {
+"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=P&msgSqncNumber=3826&createdOn=26&category=14&output=html",
+"name": "US National Geospatial-Intelligence Agency"
+},
+"updated": "2026-12-24T09:16:18.281Z"
 },
 {
 "areas": [
@@ -309085,6 +309265,110 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-22T19:33:05.007Z"
+},
+{
+"areas": [
+[
+[
+31.6333,
+-119.05
+],
+[
+31.7333,
+-118.8333
+],
+[
+29.8,
+-117.65
+],
+[
+29.6,
+-117.2667
+],
+[
+28.8333,
+-117.3167
+],
+[
+28.25,
+-117.3167
+],
+[
+28.2333,
+-117.3333
+],
+[
+28.8333,
+-117.8167
+],
+[
+29.0333,
+-117.9833
+],
+[
+29.25,
+-118.0333
+],
+[
+29.4,
+-118.1333
+],
+[
+29.5833,
+-118.2
+],
+[
+31.6333,
+-119.05
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-27T00:01:00.000Z",
+"start": "2026-12-26T19:18:00.000Z"
+},
+{
+"end": "2026-12-27T23:47:00.000Z",
+"start": "2026-12-27T19:04:00.000Z"
+},
+{
+"end": "2026-12-28T23:33:00.000Z",
+"start": "2026-12-28T18:50:00.000Z"
+},
+{
+"end": "2026-12-29T23:18:00.000Z",
+"start": "2026-12-29T18:35:00.000Z"
+},
+{
+"end": "2027-01-03T22:06:00.000Z",
+"start": "2027-01-03T17:23:00.000Z"
+},
+{
+"end": "2027-01-04T21:52:00.000Z",
+"start": "2027-01-04T17:09:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-MMFR-B6170/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-starlink-15-21",
+"title": "Starlink Group 15-21"
+}
+],
+"markers": [],
+"name": "B6170/26",
+"page": "https://space-notices.com/notice/notam-MMFR-B6170%2F26",
+"raw": "B6170/26 NOTAMR B5691/26\r\r\nQ) MMFR/QRDCA/IV/BO/W/000/999/\r\r\nA) MMFR\r\r\nB) 2612261918\r\r\nC) 2701042152\r\r\nD) DEC 26 1918-0001, 27 1904-2347, 28 1850-2333, 29 1835-2318, 30\r\r\n   1821-2304, JAN 03 1723-2206, 04 1709-2152 \r\r\nE) DANGEROUS AREA FOR REENTRY OF ROCKET SPACEX 15-21 STAGE 1 \r\r\n   LATERAL LIMIT AREA FORMED BY THE UNION OF THE FLW POINTS:\r\r\n   3138N 11903W - 3144N 11850W - 2948N 11739W - 2936N 11716W -\r\r\n   2850N 11719W - 2815N 11719W - 2814N 11720W - 2850N 11749W -\r\r\n   2902N 11759W - 2915N 11802W - 2924N 11808W - 2935N 11812W -\r\r\n   3138N 11903W\r\r\n   (MMFR)\r\r\nF) SFC\r\r\nG) UNL",
+"reason": "DANGEROUS AREA FOR REENTRY OF ROCKET SPACEX 15-21 STAGE 1",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83590357",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-24T14:09:04.311Z"
 },
 {
 "areas": [
