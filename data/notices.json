@@ -1,6 +1,6 @@
 {
-"count": 558,
-"generated_utc": "2026-12-24T00:53:54Z",
+"count": 560,
+"generated_utc": "2026-12-24T07:54:45Z",
 "notices": [
 {
 "areas": [],
@@ -26340,186 +26340,6 @@
 "areas": [
 [
 [
-32.083333,
--119.133333
-],
-[
-32.5,
--119.3
-],
-[
-33.25,
--119.633333
-],
-[
-34.2,
--120.1
-],
-[
-34.516667,
--120.3
-],
-[
-34.666667,
--120.633333
-],
-[
-34.6,
--120.65
-],
-[
-34.45,
--120.616667
-],
-[
-34.316667,
--120.566667
-],
-[
-32.083333,
--119.15
-],
-[
-32.083333,
--119.133333
-]
-],
-[
-[
-30.766667,
--118.25
-],
-[
-31.383333,
--118.783333
-],
-[
-30.433333,
--118.516667
-],
-[
-29.583333,
--118.2
-],
-[
-29.866667,
--117.9
-],
-[
-29.8,
--117.65
-],
-[
-30.766667,
--118.25
-]
-],
-[
-[
-29.033333,
--117.983333
-],
-[
-29.25,
--118.033333
-],
-[
-29.4,
--118.133333
-],
-[
-29.583333,
--118.2
-],
-[
-29.866667,
--117.9
-],
-[
-29.8,
--117.65
-],
-[
-29.6,
--117.266667
-],
-[
-28.833333,
--117.316667
-],
-[
-28.25,
--117.316667
-],
-[
-28.266667,
--117.35
-],
-[
-28.833333,
--117.816667
-],
-[
-29.033333,
--117.983333
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-19T20:59:00.000Z",
-"start": "2026-12-19T16:35:00.000Z"
-},
-{
-"end": "2026-12-21T01:09:00.000Z",
-"start": "2026-12-20T20:45:00.000Z"
-},
-{
-"end": "2026-12-22T00:54:00.000Z",
-"start": "2026-12-21T20:30:00.000Z"
-},
-{
-"end": "2026-12-23T00:40:00.000Z",
-"start": "2026-12-22T20:16:00.000Z"
-},
-{
-"end": "2026-12-24T00:26:00.000Z",
-"start": "2026-12-23T20:02:00.000Z"
-},
-{
-"end": "2026-12-25T00:11:00.000Z",
-"start": "2026-12-24T19:47:00.000Z"
-},
-{
-"end": "2026-12-25T23:57:00.000Z",
-"start": "2026-12-25T19:33:00.000Z"
-}
-],
-"height": null,
-"id": "lnm-60385",
-"kind": "LNM",
-"launches": [
-{
-"id": "launch-f9-starlink-15-21",
-"title": "Starlink Group 15-21"
-}
-],
-"markers": [],
-"name": "60385",
-"page": "https://space-notices.com/notice/lnm-60385",
-"raw": "Hazardous operations will be conducted for Space X, Starlink g15-21 Launch Operations. Hazardous operation areas are bounded by the following coordinates and times:\nHazard Area A: \n32.08333333N\t-119.13333333W\n32.5N\t-119.3W\n33.25N\t-119.63333333W\n34.2N\t-120.1W\n34.51666667N\t-120.3W\n34.66666667N\t-120.63333333W\n34.6N\t-120.65W\n34.45N\t-120.61666667W\n34.31666667N\t-120.56666667W\n32.08333333N\t-119.15W\n(TO BEGINNING)\n \nHazard Time:             \n191635Z DEC TO 192058Z DEC 2026---- (PRIMARY) \n202045Z DEC TO 210108Z DEC 2026---- (BACKUP DAY) \n212030Z DEC TO 220053Z DEC 2026---- (BACKUP DAY) \n222016Z DEC TO 230039Z DEC 2026---- (BACKUP DAY) \n232002Z DEC TO 240025Z DEC 2026---- (BACKUP DAY) \n241947Z DEC TO 250010Z DEC 2026---- (BACKUP DAY) \n251933Z DEC TO 252356Z DEC 2026---- (BACKUP DAY) \n\nHazard Area B:\n30.76666667N\t-118.25W\n31.38333333N\t-118.78333333W\n30.43333333N\t-118.51666667W\n29.58333333N\t-118.2W\n29.86666667N\t-117.9W\n29.8N\t-117.65W\n (TO BEGINNING)\n \nHazard Time:                  \n191635Z DEC TO 192059Z DEC 2026---- (PRIMARY) \n202045Z DEC TO 210109Z DEC 2026---- (BACKUP DAY) \n212030Z DEC TO 220054Z DEC 2026---- (BACKUP DAY) \n222016Z DEC TO 230040Z DEC 2026---- (BACKUP DAY) \n232002Z DEC TO 240026Z DEC 2026---- (BACKUP DAY) \n241947Z DEC TO 250011Z DEC 2026---- (BACKUP DAY) \n251933Z DEC TO 252357Z DEC 2026---- (BACKUP DAY) \n\nHazard Area C:\n29.03333333N\t-117.98333333W\n29.25N\t-118.03333333W\n29.4N\t-118.13333333W\n29.58333333N\t-118.2W\n29.86666667N\t-117.9W\n29.8N\t-117.65W\n29.6N\t-117.26666667W\n28.83333333N\t-117.31666667W\n28.25N\t-117.31666667W\n28.26666667N\t-117.35W\n28.83333333N\t-117.81666667W\n(TO BEGINNING)\n\nHazard Time:       \n191635Z DEC TO 192118Z DEC 2026---- (PRIMARY) \n202045Z DEC TO 210128Z DEC 2026---- (BACKUP DAY) \n212030Z DEC TO 220113Z DEC 2026---- (BACKUP DAY) \n222016Z DEC TO 230059Z DEC 2026---- (BACKUP DAY) \n232002Z DEC TO 240045Z DEC 2026---- (BACKUP DAY) \n241947Z DEC TO 250030Z DEC 2026---- (BACKUP DAY) \n251933Z DEC TO 260016Z DEC 2026---- (BACKUP DAY) \n\nMariners are advised to remain clear of these areas for the duration of operations. For more details or comments contact Space X at regulatory@spacex.com or on VHF-FM Chan. 05, 06 or 16.",
-"reason": "Hazardous operations will be conducted for Space X, Starlink g15-21 Launch Operations",
-"source": {
-"link": "https://www.navcen.uscg.gov/msi",
-"name": "US Coast Guard"
-},
-"updated": "2026-12-14T18:30:33.619Z"
-},
-{
-"areas": [
-[
-[
 32.0833,
 -119.1333
 ],
@@ -30515,6 +30335,202 @@
 "areas": [
 [
 [
+32.083333,
+-119.133333
+],
+[
+32.5,
+-119.3
+],
+[
+33.25,
+-119.633333
+],
+[
+34.2,
+-120.1
+],
+[
+34.516667,
+-120.3
+],
+[
+34.666667,
+-120.633333
+],
+[
+34.6,
+-120.65
+],
+[
+34.45,
+-120.616667
+],
+[
+34.316667,
+-120.566667
+],
+[
+32.083333,
+-119.15
+],
+[
+32.083333,
+-119.133333
+]
+],
+[
+[
+30.766667,
+-118.25
+],
+[
+31.383333,
+-118.783333
+],
+[
+30.433333,
+-118.516667
+],
+[
+29.583333,
+-118.2
+],
+[
+29.866667,
+-117.9
+],
+[
+29.8,
+-117.65
+],
+[
+30.766667,
+-118.25
+]
+],
+[
+[
+29.033333,
+-117.983333
+],
+[
+29.25,
+-118.033333
+],
+[
+29.4,
+-118.133333
+],
+[
+29.583333,
+-118.2
+],
+[
+29.866667,
+-117.9
+],
+[
+29.8,
+-117.65
+],
+[
+29.6,
+-117.266667
+],
+[
+28.833333,
+-117.316667
+],
+[
+28.25,
+-117.316667
+],
+[
+28.266667,
+-117.35
+],
+[
+28.833333,
+-117.816667
+],
+[
+29.033333,
+-117.983333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-19T20:59:00.000Z",
+"start": "2026-12-19T16:35:00.000Z"
+},
+{
+"end": "2026-12-21T01:09:00.000Z",
+"start": "2026-12-20T20:45:00.000Z"
+},
+{
+"end": "2026-12-22T00:54:00.000Z",
+"start": "2026-12-21T20:30:00.000Z"
+},
+{
+"end": "2026-12-23T00:40:00.000Z",
+"start": "2026-12-22T20:16:00.000Z"
+},
+{
+"end": "2026-12-24T00:26:00.000Z",
+"start": "2026-12-23T20:02:00.000Z"
+},
+{
+"end": "2026-12-25T00:11:00.000Z",
+"start": "2026-12-24T19:47:00.000Z"
+},
+{
+"end": "2026-12-25T23:57:00.000Z",
+"start": "2026-12-25T19:33:00.000Z"
+},
+{
+"end": "2026-12-26T23:42:00.000Z",
+"start": "2026-12-26T19:18:00.000Z"
+},
+{
+"end": "2026-12-27T23:28:00.000Z",
+"start": "2026-12-27T19:04:00.000Z"
+},
+{
+"end": "2026-12-28T23:14:00.000Z",
+"start": "2026-12-28T18:50:00.000Z"
+},
+{
+"end": "2026-12-29T22:59:00.000Z",
+"start": "2026-12-29T18:35:00.000Z"
+}
+],
+"height": null,
+"id": "lnm-60385",
+"kind": "LNM",
+"launches": [
+{
+"id": "launch-f9-starlink-15-21",
+"title": "Starlink Group 15-21"
+}
+],
+"markers": [],
+"name": "60385",
+"page": "https://space-notices.com/notice/lnm-60385",
+"raw": "Hazardous operations will be conducted for Space X, Starlink g15-19 Launch Operations. Hazardous operation areas are bounded by the following coordinates and times:\nHazard Area A: \n32.08333333N, -119.13333333W\n32.5N, -119.3W\n33.25N, -119.63333333W\n34.2N, -120.1W\n34.51666667N, -120.3W\n34.66666667N, -120.63333333W\n34.6N, -120.65W\n34.45N, -120.61666667W\n34.31666667N, -120.56666667W\n32.08333333N, -119.15W (TO BEGINNING)\n\nHazard Times:             \n191635Z DEC TO 192058Z DEC 2026---- (PRIMARY) \n202045Z DEC TO 210108Z DEC 2026---- (BACKUP DAY) \n212030Z DEC TO 220053Z DEC 2026---- (BACKUP DAY) \n222016Z DEC TO 230039Z DEC 2026---- (BACKUP DAY) \n232002Z DEC TO 240025Z DEC 2026---- (PRIMARY) \n241947Z DEC TO 250010Z DEC 2026---- (BACKUP DAY) \n251933Z DEC TO 252356Z DEC 2026---- (BACKUP DAY) \n261918Z DEC TO 262341Z DEC 2026---- (BACKUP DAY) \n271904Z DEC TO 272327Z DEC 2026---- (BACKUP DAY) \n281850Z DEC TO 282313Z DEC 2026---- (BACKUP DAY) \n291835Z DEC TO 292258Z DEC 2026---- (BACKUP DAY) \n\nHazard Area B:\n30.76666667N, -118.25W\n31.38333333N, -118.78333333W\n30.43333333N, -118.51666667W\n29.58333333N, -118.2W\n29.86666667N, -117.9W\n29.8N, -117.65W (TO BEGINNING)\n\nHazard Times:                \n191635Z DEC TO 192059Z DEC 2026---- (PRIMARY) \n202045Z DEC TO 210109Z DEC 2026---- (BACKUP DAY) \n212030Z DEC TO 220054Z DEC 2026---- (BACKUP DAY) \n222016Z DEC TO 230040Z DEC 2026---- (BACKUP DAY) \n232002Z DEC TO 240026Z DEC 2026---- (PRIMARY) \n241947Z DEC TO 250011Z DEC 2026---- (BACKUP DAY) \n251933Z DEC TO 252357Z DEC 2026---- (BACKUP DAY) \n261918Z DEC TO 262342Z DEC 2026---- (BACKUP DAY) \n271904Z DEC TO 272328Z DEC 2026---- (BACKUP DAY) \n281850Z DEC TO 282314Z DEC 2026---- (BACKUP DAY) \n291835Z DEC TO 292259Z DEC 2026---- (BACKUP DAY) \n\nHazard Area C:\n29.03333333N, -117.98333333W\n29.25N, -118.03333333W\n29.4N, -118.13333333W\n29.58333333N, -118.2W\n29.86666667N, -117.9W\n29.8N, -117.65W\n29.6N, -117.26666667W\n28.83333333N, -117.31666667W\n28.25N, -117.31666667W\n28.26666667N, -117.35W\n28.83333333N, -117.81666667W (TO BEGINNING)\n\nHazard Times:    \n191635Z DEC TO 192118Z DEC 2026---- (PRIMARY) \n202045Z DEC TO 210128Z DEC 2026---- (BACKUP DAY) \n212030Z DEC TO 220113Z DEC 2026---- (BACKUP DAY) \n222016Z DEC TO 230059Z DEC 2026---- (BACKUP DAY) \n232002Z DEC TO 240045Z DEC 2026---- (PRIMARY) \n241947Z DEC TO 250030Z DEC 2026---- (BACKUP DAY) \n251933Z DEC TO 260016Z DEC 2026---- (BACKUP DAY) \n261918Z DEC TO 270001Z DEC 2026---- (BACKUP DAY) \n271904Z DEC TO 272347Z DEC 2026---- (BACKUP DAY) \n281850Z DEC TO 282333Z DEC 2026---- (BACKUP DAY) \n291835Z DEC TO 292318Z DEC 2026---- (BACKUP DAY) \n\nMariners are advised to remain clear of these areas for the duration of operations. For more details or comments contact Space X at regulatory@spacex.com or on VHF-FM Chan. 05, 06 or 16.",
+"reason": "Hazardous operations will be conducted for Space X, Starlink g15-19 Launch Operations.",
+"source": {
+"link": "https://www.navcen.uscg.gov/msi",
+"name": "US Coast Guard"
+},
+"updated": "2026-12-24T02:00:35.394Z"
+},
+{
+"areas": [
+[
+[
 34.3167,
 -120.5667
 ],
@@ -30695,6 +30711,190 @@
 "areas": [
 [
 [
+29.033333,
+-117.983333
+],
+[
+29.25,
+-118.033333
+],
+[
+29.4,
+-118.133333
+],
+[
+29.583333,
+-118.2
+],
+[
+29.866667,
+-117.9
+],
+[
+29.8,
+-117.65
+],
+[
+29.6,
+-117.266667
+],
+[
+28.833333,
+-117.316667
+],
+[
+28.25,
+-117.316667
+],
+[
+28.266667,
+-117.35
+],
+[
+28.833333,
+-117.816667
+],
+[
+29.033333,
+-117.983333
+]
+],
+[
+[
+30.766667,
+-118.25
+],
+[
+31.383333,
+-118.783333
+],
+[
+30.433333,
+-118.516667
+],
+[
+29.583333,
+-118.2
+],
+[
+29.866667,
+-117.9
+],
+[
+29.8,
+-117.65
+],
+[
+30.766667,
+-118.25
+]
+],
+[
+[
+32.083333,
+-119.133333
+],
+[
+32.5,
+-119.3
+],
+[
+33.25,
+-119.633333
+],
+[
+34.2,
+-120.1
+],
+[
+34.516667,
+-120.3
+],
+[
+34.666667,
+-120.633333
+],
+[
+34.6,
+-120.65
+],
+[
+34.45,
+-120.616667
+],
+[
+34.316667,
+-120.566667
+],
+[
+32.083333,
+-119.15
+],
+[
+32.083333,
+-119.133333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-23T00:59:00.000Z",
+"start": "2026-12-22T20:16:00.000Z"
+},
+{
+"end": "2026-12-24T00:45:00.000Z",
+"start": "2026-12-23T20:02:00.000Z"
+},
+{
+"end": "2026-12-25T00:30:00.000Z",
+"start": "2026-12-24T19:47:00.000Z"
+},
+{
+"end": "2026-12-26T00:16:00.000Z",
+"start": "2026-12-25T19:33:00.000Z"
+},
+{
+"end": "2026-12-27T00:01:00.000Z",
+"start": "2026-12-26T19:18:00.000Z"
+},
+{
+"end": "2026-12-27T23:47:00.000Z",
+"start": "2026-12-27T19:04:00.000Z"
+},
+{
+"end": "2026-12-28T23:33:00.000Z",
+"start": "2026-12-28T18:50:00.000Z"
+},
+{
+"end": "2026-12-29T23:18:00.000Z",
+"start": "2026-12-29T18:35:00.000Z"
+}
+],
+"height": null,
+"id": "bnm-CGD-SW BNM 9169-26",
+"kind": "BNM",
+"launches": [
+{
+"id": "launch-f9-starlink-15-21",
+"title": "Starlink Group 15-21"
+}
+],
+"markers": [],
+"name": "CGD-SW BNM 9169-26",
+"page": "https://space-notices.com/notice/bnm-CGD-SW%20BNM%209169-26",
+"raw": "Launch Hazard Area\nMission: SpaceX Starlink g15-21 Launch Operations\nMessage Id: CGD-SW BNM 9169-26\n\n\n22/2016 DEC 26 to 23/0059 DEC 26. \n23/2002 DEC 26 to 24/0045 DEC 26. \n24/1947 DEC 26 to 25/0030 DEC 26. \n25/1933 DEC 26 to 26/0016 DEC 26. \n26/1918 DEC 26 to 27/0001 DEC 26. \n27/1904 DEC 26 to 27/2347 DEC 26. \n28/1850 DEC 26 to 28/2333 DEC 26. \n29/1835 DEC 26 to 29/2318 DEC 26. \n(All times in Zulu unless otherwise noted.)\n\n\n",
+"reason": "Launch Hazard Area - SpaceX Starlink g15-21 Launch Operations",
+"source": {
+"link": "https://www.navcen.uscg.gov/chart",
+"name": "US Coast Guard"
+},
+"updated": "2026-12-24T02:44:19.622Z"
+},
+{
+"areas": [
+[
+[
 -38.35,
 -115.0667
 ],
@@ -30778,6 +30978,82 @@
 "name": "US National Geospatial-Intelligence Agency"
 },
 "updated": "2026-12-21T14:43:32.195Z"
+},
+{
+"areas": [
+[
+[
+-30.0,
+-121.8833
+],
+[
+-27.9833,
+-122.7333
+],
+[
+-27.15,
+-120.7167
+],
+[
+-28.7167,
+-120.0
+],
+[
+-30.0,
+-120.0
+],
+[
+-30.0,
+-121.8833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-25T02:12:00.000Z",
+"start": "2026-12-24T21:34:00.000Z"
+},
+{
+"end": "2026-12-26T01:58:00.000Z",
+"start": "2026-12-25T21:20:00.000Z"
+},
+{
+"end": "2026-12-27T01:43:00.000Z",
+"start": "2026-12-26T21:05:00.000Z"
+},
+{
+"end": "2026-12-28T01:29:00.000Z",
+"start": "2026-12-27T20:51:00.000Z"
+},
+{
+"end": "2026-12-29T01:15:00.000Z",
+"start": "2026-12-28T20:37:00.000Z"
+},
+{
+"end": "2026-12-30T01:00:00.000Z",
+"start": "2026-12-29T20:22:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-NTTT-A1663/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-starlink-15-21",
+"title": "Starlink Group 15-21"
+}
+],
+"markers": [],
+"name": "A1663/26",
+"page": "https://space-notices.com/notice/notam-NTTT-A1663%2F26",
+"raw": "A1663/26 NOTAMN\r\nQ) NTTT/QRDCA/IV/BO/W/000/999/2843S12107W099\r\nA) NTTT\r\nB) 2612242134 C) 2612300100\r\nD) 24 2134-0212,\r\n25 2120-0158,\r\n26 2105-0143,\r\n27 2051-0129,\r\n28 2037-0115,\r\n29 2022-0100\r\nE) TEMPORARY DANGER AREA DUE TO SPACE DEBRIS RETURN OF SPACEX\r\nSTARLINK 15-21 IN TAHITI FIR WITHIN AN AREA BOUNDED BY FOLLOWING\r\nPOINTS:\r\n3000S 12153W - 2759S 12244W - 2709S 12043W - 2843S 12000W -\r\n3000S 12000W - 3000S 12153W\r\nTHIS ACTIVITY ALSO IMPACTS SCIZ FIR.\r\nTHE FRENCH VERSION OF THIS NOTAM IS C3207/26.\r\nF) SFC G) UNL",
+"reason": "TEMPORARY DANGER AREA DUE TO SPACE DEBRIS RETURN OF SPACEX STARLINK 15-21",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83583505",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-24T01:00:06.469Z"
 },
 {
 "areas": [
@@ -43160,5 +43436,5 @@
 "pending": 15,
 "source": "space-notices.com",
 "source_url": "https://space-notices.com",
-"total_known": 4385
+"total_known": 4387
 }
