@@ -1,5 +1,5 @@
 {
-"count": 3275,
+"count": 3277,
 "notices": [
 {
 "areas": [
@@ -303006,6 +303006,110 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-24T18:48:41.511Z"
+},
+{
+"areas": [
+[
+[
+39.2167,
+89.0333
+],
+[
+39.2833,
+88.55
+],
+[
+39.0667,
+88.5
+],
+[
+38.9833,
+88.9667
+],
+[
+39.2167,
+89.0333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-28T03:56:00.000Z",
+"start": "2026-12-28T02:39:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZWUQ-A6718/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "collection-chinese-unknown",
+"title": "Chinese Notices"
+}
+],
+"markers": [],
+"name": "A6718/26",
+"page": "https://space-notices.com/notice/notam-ZWUQ-A6718%2F26",
+"raw": "A6718/26 NOTAMN\r\nQ)ZWUQ/QRDCA/IV/BO/W/000/999/3909N08846E013\r\nA)ZWUQ B)2612280239 C)2612280356 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY: \r\nN391309E0890226-N391704E0883336-N390422E0883012-N385927E0885841,\r\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL",
+"reason": "A TEMPORARY DANGER AREA",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83601973",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-25T17:20:55.851Z"
+},
+{
+"areas": [
+[
+[
+39.2167,
+89.0333
+],
+[
+39.2833,
+88.55
+],
+[
+39.0667,
+88.5
+],
+[
+38.9833,
+88.9667
+],
+[
+39.2167,
+89.0333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-28T08:31:00.000Z",
+"start": "2026-12-28T07:14:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZWUQ-A6719/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "collection-chinese-unknown",
+"title": "Chinese Notices"
+}
+],
+"markers": [],
+"name": "A6719/26",
+"page": "https://space-notices.com/notice/notam-ZWUQ-A6719%2F26",
+"raw": "A6719/26 NOTAMN\r\nQ)ZWUQ/QRDCA/IV/BO/W/000/999/3909N08846E013\r\nA)ZWUQ B)2612280714 C)2612280831 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY: \r\nN391309E0890226-N391704E0883336-N390422E0883012-N385927E0885841,\r\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL",
+"reason": "A TEMPORARY DANGER AREA",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83601979",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-25T17:20:52.168Z"
 },
 {
 "areas": [
