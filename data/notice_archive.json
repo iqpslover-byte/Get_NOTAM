@@ -307003,7 +307003,7 @@
 "link": "https://www.fly.faa.gov/adv/adv_spt",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-24T16:17:04.916Z"
+"updated": "2026-12-24T21:00:45.930Z"
 },
 {
 "areas": [
@@ -307076,39 +307076,6 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-18T14:38:24.371Z"
-},
-{
-"areas": [],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-30T23:04:00.000Z",
-"start": "2026-12-30T18:21:00.000Z"
-},
-{
-"end": "2026-12-31T22:50:00.000Z",
-"start": "2026-12-31T18:07:00.000Z"
-}
-],
-"height": null,
-"id": "infopage-faa-operations-advisory-spacex-starlink-15-19",
-"kind": "INFOPAGE",
-"launches": [
-{
-"id": "launch-f9-starlink-15-19",
-"title": "Starlink Group 15-19"
-}
-],
-"markers": [],
-"name": "FAA Operations Advisory",
-"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-starlink-15-19",
-"raw": "SPACEX STARLINK 15-19, VANDENBERG SFB, CA\nPRIMARY:\t12/30/26\t1821Z-2304Z\nBACKUP:\t\t12/31/26\t1807Z-2250Z",
-"reason": "SPACEX STARLINK 15-19, VANDENBERG SFB, CA",
-"source": {
-"link": "https://www.fly.faa.gov/adv/adv_spt",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-21T14:43:38.158Z"
 },
 {
 "areas": [],
@@ -308448,7 +308415,7 @@
 "link": "https://www.navcen.uscg.gov/msi",
 "name": "US Coast Guard"
 },
-"updated": "2026-12-24T18:16:31.183Z"
+"updated": "2026-12-24T20:16:29.212Z"
 },
 {
 "areas": [
@@ -308644,7 +308611,7 @@
 "link": "https://www.navcen.uscg.gov/chart",
 "name": "US Coast Guard"
 },
-"updated": "2026-12-24T19:45:07.400Z"
+"updated": "2026-12-24T20:52:19.049Z"
 },
 {
 "areas": [],
@@ -308686,6 +308653,35 @@
 "name": "Cadena OIS"
 },
 "updated": "2026-12-21T19:12:57.235Z"
+},
+{
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-02T22:21:00.000Z",
+"start": "2027-01-02T17:38:00.000Z"
+}
+],
+"height": null,
+"id": "infopage-faa-operations-advisory-spacex-starlink-15-19",
+"kind": "INFOPAGE",
+"launches": [
+{
+"id": "launch-f9-starlink-15-19",
+"title": "Starlink Group 15-19"
+}
+],
+"markers": [],
+"name": "FAA Operations Advisory",
+"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-starlink-15-19",
+"raw": "SPACEX STARLINK 15-19, VANDENBERG SFB, CA\nPRIMARY:\t01/02/27\t1738Z-2221Z",
+"reason": "SPACEX STARLINK 15-19, VANDENBERG SFB, CA",
+"source": {
+"link": "https://www.fly.faa.gov/adv/adv_spt",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-24T21:00:40.484Z"
 },
 {
 "areas": [
@@ -309689,7 +309685,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83594676",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-24T16:17:04.916Z"
+"updated": "2026-12-24T21:33:05.498Z"
 },
 {
 "areas": [

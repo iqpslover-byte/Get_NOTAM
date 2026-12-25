@@ -16916,7 +16916,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/bnm-CGD-SW%20BNM%209170-26": {
-"lastmod": "2026-12-24T19:45:07.400Z",
+"lastmod": "2026-12-24T20:52:19.049Z",
 "link_seen": [
 "launch-f9-starlink-15-19"
 ],
@@ -17114,9 +17114,9 @@
 "link": "https://www.navcen.uscg.gov/chart",
 "name": "US Coast Guard"
 },
-"updated": "2026-12-24T19:45:07.400Z"
+"updated": "2026-12-24T20:52:19.049Z"
 },
-"via": "entry"
+"via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-blueorigin-ng-2": {
 "lastmod": "2026-04-23T14:04:24.726Z",
@@ -20547,7 +20547,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-r-9": {
-"lastmod": "2026-12-24T16:17:04.916Z",
+"lastmod": "2026-12-24T21:00:45.930Z",
 "link_seen": [
 "launch-f9-ussf-494"
 ],
@@ -20582,9 +20582,9 @@
 "link": "https://www.fly.faa.gov/adv/adv_spt",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-24T16:17:04.916Z"
+"updated": "2026-12-24T21:00:45.930Z"
 },
-"via": "entry"
+"via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-r2": {
 "gone": "2026-09-25",
@@ -20777,7 +20777,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-starlink-15-19": {
-"lastmod": "2026-12-21T14:43:38.158Z",
+"lastmod": "2026-12-24T21:00:40.484Z",
 "link_seen": [
 "launch-f9-starlink-15-19"
 ],
@@ -20786,12 +20786,8 @@
 "cancelled": false,
 "dates": [
 {
-"end": "2026-12-30T23:04:00.000Z",
-"start": "2026-12-30T18:21:00.000Z"
-},
-{
-"end": "2026-12-31T22:50:00.000Z",
-"start": "2026-12-31T18:07:00.000Z"
+"end": "2027-01-02T22:21:00.000Z",
+"start": "2027-01-02T17:38:00.000Z"
 }
 ],
 "height": null,
@@ -20806,13 +20802,13 @@
 "markers": [],
 "name": "FAA Operations Advisory",
 "page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-starlink-15-19",
-"raw": "SPACEX STARLINK 15-19, VANDENBERG SFB, CA\nPRIMARY:\t12/30/26\t1821Z-2304Z\nBACKUP:\t\t12/31/26\t1807Z-2250Z",
+"raw": "SPACEX STARLINK 15-19, VANDENBERG SFB, CA\nPRIMARY:\t01/02/27\t1738Z-2221Z",
 "reason": "SPACEX STARLINK 15-19, VANDENBERG SFB, CA",
 "source": {
 "link": "https://www.fly.faa.gov/adv/adv_spt",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-21T14:43:38.158Z"
+"updated": "2026-12-24T21:00:40.484Z"
 },
 "via": "sitemap"
 },
@@ -36355,7 +36351,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/lnm-60452": {
-"lastmod": "2026-12-24T18:16:31.183Z",
+"lastmod": "2026-12-24T20:16:29.212Z",
 "link_seen": [
 "launch-f9-starlink-15-19"
 ],
@@ -36557,7 +36553,7 @@
 "link": "https://www.navcen.uscg.gov/msi",
 "name": "US Coast Guard"
 },
-"updated": "2026-12-24T18:16:31.183Z"
+"updated": "2026-12-24T20:16:29.212Z"
 },
 "via": "sitemap"
 },
@@ -285145,7 +285141,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NTTT-A1676%2F26": {
-"lastmod": "2026-12-24T16:17:04.916Z",
+"lastmod": "2026-12-24T21:33:05.498Z",
 "link_seen": [
 "launch-f9-ussf-494"
 ],
@@ -285219,9 +285215,9 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83594676",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-24T16:17:04.916Z"
+"updated": "2026-12-24T21:33:05.498Z"
 },
-"via": "entry"
+"via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NZZC-B4420%2F26": {
 "gone": "2026-09-26",
