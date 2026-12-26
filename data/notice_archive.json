@@ -1,5 +1,5 @@
 {
-"count": 3278,
+"count": 3281,
 "notices": [
 {
 "areas": [
@@ -303383,6 +303383,82 @@
 "areas": [
 [
 [
+32.7167,
+-119.5167
+],
+[
+32.75,
+-119.4667
+],
+[
+33.2167,
+-119.65
+],
+[
+34.1167,
+-120.1167
+],
+[
+34.5667,
+-120.3833
+],
+[
+34.6667,
+-120.5
+],
+[
+34.65,
+-120.6333
+],
+[
+34.5333,
+-120.6333
+],
+[
+34.3333,
+-120.5333
+],
+[
+32.9,
+-119.7
+],
+[
+32.7167,
+-119.5167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-28T23:12:00.000Z",
+"start": "2026-12-28T18:50:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/442-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-starlink-15-21",
+"title": "Starlink Group 15-21"
+}
+],
+"markers": [],
+"name": "12/442",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F442-26",
+"raw": "!CARF 12/442 ZLA AIRSPACE DCC SX STARLINK 15-21 26-82 ADDTL DAYS STNR ALT RESERVATION \nAREA A WI AN AREA DEFINED AS 324300N1193100W TO 324500N1192800W TO 331300N1193900W TO 340700N1200700W TO 343400N1202300W TO 344000N1203000W TO 343900N1203800W TO 343200N1203800W TO 342000N1203200W TO 325400N1194200W TO POINT OF ORIGIN SFC-UNL 2612281850-2612282312",
+"reason": "SX STARLINK 15-21 26-82 ADDTL DAYS",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83610330",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-26T19:24:11.411Z"
+},
+{
+"areas": [
+[
+[
 32.0833,
 -119.1333
 ],
@@ -303558,6 +303634,58 @@
 "name": "US National Geospatial-Intelligence Agency"
 },
 "updated": "2026-12-17T16:10:11.403Z"
+},
+{
+"areas": [
+[
+[
+31.6333,
+-119.05
+],
+[
+32.45,
+-119.3833
+],
+[
+32.5,
+-119.3167
+],
+[
+31.7333,
+-118.8333
+],
+[
+31.6333,
+-119.05
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-28T23:14:00.000Z",
+"start": "2026-12-28T18:50:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/441-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-starlink-15-21",
+"title": "Starlink Group 15-21"
+}
+],
+"markers": [],
+"name": "12/441",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F441-26",
+"raw": "!CARF 12/441 ZLA AIRSPACE DCC SX STARLINK 15-21 26-82 ADDTL DAYS STNR ALT RESERVATION \nAREA B WI AN AREA DEFINED AS 313800N1190300W TO 322700N1192300W TO 323000N1191900W TO 314400N1185000W TO POINT OF ORIGIN SFC-UNL 2612281850-2612282314",
+"reason": "SX STARLINK 15-21 26-82 ADDTL DAYS",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83610334",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-26T19:24:00.769Z"
 },
 {
 "areas": [
@@ -313357,6 +313485,98 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-24T19:45:06.946Z"
+},
+{
+"areas": [
+[
+[
+-30.0,
+-121.8833
+],
+[
+-30.0,
+-120.0
+],
+[
+-28.7167,
+-120.0
+],
+[
+-38.35,
+-115.0667
+],
+[
+-49.15,
+-107.3667
+],
+[
+-59.15,
+-95.5667
+],
+[
+-59.9667,
+-99.0833
+],
+[
+-44.5667,
+-114.2167
+],
+[
+-30.0,
+-121.8833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-03T23:48:00.000Z",
+"start": "2027-01-03T19:10:00.000Z"
+},
+{
+"end": "2027-01-04T23:34:00.000Z",
+"start": "2027-01-04T18:56:00.000Z"
+},
+{
+"end": "2027-01-05T23:20:00.000Z",
+"start": "2027-01-05T18:42:00.000Z"
+},
+{
+"end": "2027-01-06T23:05:00.000Z",
+"start": "2027-01-06T18:27:00.000Z"
+},
+{
+"end": "2027-01-07T22:51:00.000Z",
+"start": "2027-01-07T18:13:00.000Z"
+},
+{
+"end": "2027-01-08T22:36:00.000Z",
+"start": "2027-01-08T17:58:00.000Z"
+},
+{
+"end": "2027-01-09T22:22:00.000Z",
+"start": "2027-01-09T17:44:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-SCIZ-W4529/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-starlink-15-19",
+"title": "Starlink Group 15-19"
+}
+],
+"markers": [],
+"name": "W4529/26",
+"page": "https://space-notices.com/notice/notam-SCIZ-W4529%2F26",
+"raw": "W4529/26 NOTAMN \r\nQ)SCIZ/QXXXX/IV/NBO/W/000/999/3000S12153W500\r\nA)SCIZ B)2701031910 C)2701092222\r\nD)03 BTN 1910-2348, 04 BTN 1856-2334, 05 BTN 1842-2320, \r\n06 BTN 1827-2305, 07 BTN 1813-2251 ,08 BTN 1758-2236,\r\n09 BTN 1744-2222\r\nE)ZONE ...D... ACT DUE TO SPACEX STARLINK 15-17 STAGE2. BOUNDED BY\r\nCOORD:\r\n3000S/12153W\r\n3000S/12000W\r\n2843S/12000W\r\n3821S/11504W\r\n4909S/10722W\r\n5909S/09534W\r\n5958S/09905W\r\n4434S/11413W\r\n3000S/12153W\r\nINSTRUCTIONS: SANTIAGO OCEANICO CONTROL 10024KHZ\r\nF)SFC G)UNL",
+"reason": "SPACEX STARLINK 15-17 STAGE2",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83609953",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-26T18:40:05.059Z"
 },
 {
 "areas": [
