@@ -1,71 +1,7 @@
 {
-"count": 556,
-"generated_utc": "2026-12-27T06:37:46Z",
+"count": 557,
+"generated_utc": "2026-12-27T14:00:55Z",
 "notices": [
-{
-"areas": [
-[
-[
-9.2667,
-118.95
-],
-[
-9.4667,
-119.2167
-],
-[
-8.95,
-119.6
-],
-[
-8.75,
-119.3333
-],
-[
-9.2667,
-118.95
-]
-]
-],
-"cancelled": true,
-"dates": [
-{
-"end": "2026-11-24T10:00:00.000Z",
-"start": "2026-11-24T07:00:00.000Z"
-},
-{
-"end": "2026-11-25T10:00:00.000Z",
-"start": "2026-11-25T07:00:00.000Z"
-},
-{
-"end": "2026-11-26T10:00:00.000Z",
-"start": "2026-11-26T07:00:00.000Z"
-},
-{
-"end": "2026-11-27T10:00:00.000Z",
-"start": "2026-11-27T07:00:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-RPHI-B5831/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-long-march-12-satnet-leo-group-31",
-"title": "SatNet LEO Group 31"
-}
-],
-"markers": [],
-"name": "B5831/26",
-"page": "https://space-notices.com/notice/notam-RPHI-B5831%2F26",
-"raw": "B5831/26 NOTAMN\r\nQ) RPHI/QWMLW/IV/BO /W /000/999/0907N11917E023\r\nA) RPHI B) 2611240700 C) 2611271000\r\nD) 0700-1000\r\nE) SPECIAL OPS (AEROSPACE FLT ACT) WILL BE CONDUCTED BY CHINA.\r\nEST FALL AREA OF UNBURNED DEBRIS WI:\r\n091600N 1185700E - \r\n092800N 1191300E -\r\n085700N 1193600E -\r\n084500N 1192000E - \r\n091600N 1185700E\r\n(27NM SOUTHEAST OF PUERTO PRINCESA INTL AP).\r\nF) SFC G) UNL",
-"reason": "SPECIAL OPS (AEROSPACE FLT ACT) WILL BE CONDUCTED BY CHINA.",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=82921684",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-10-31T14:27:05.273Z"
-},
 {
 "areas": [
 [
@@ -29624,6 +29560,134 @@
 "areas": [
 [
 [
+32.7167,
+-119.5167
+],
+[
+32.75,
+-119.4667
+],
+[
+33.2167,
+-119.65
+],
+[
+34.1167,
+-120.1167
+],
+[
+34.5667,
+-120.3833
+],
+[
+34.6667,
+-120.5
+],
+[
+34.65,
+-120.6333
+],
+[
+34.5333,
+-120.6333
+],
+[
+34.3333,
+-120.5333
+],
+[
+32.9,
+-119.7
+],
+[
+32.7167,
+-119.5167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-30T05:42:00.000Z",
+"start": "2026-12-30T01:20:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/445-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-ussf-494",
+"title": "USSF-494"
+}
+],
+"markers": [],
+"name": "12/445",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F445-26",
+"raw": "!CARF 12/445 ZLA AIRSPACE DCC SX R-9 26-84 STNR ALT RESERVATION AREA A WI AN AREA DEFINED AS 324300N1193100W TO 324500N1192800W TO 331300N1193900W TO 340700N1200700W TO 343400N1202300W TO 344000N1203000W TO 343900N1203800W TO 343200N1203800W TO 342000N1203200W TO 325400N1194200W TO POINT OF ORIGIN SFC-UNL 2612300120-2612300542",
+"reason": "SX R-9 26-84",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83614858",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-27T12:47:00.489Z"
+},
+{
+"areas": [
+[
+[
+32.45,
+-119.3833
+],
+[
+32.5,
+-119.3167
+],
+[
+31.7333,
+-118.8333
+],
+[
+31.6333,
+-119.05
+],
+[
+32.45,
+-119.3833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-30T05:44:00.000Z",
+"start": "2026-12-30T01:20:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/446-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-ussf-494",
+"title": "USSF-494"
+}
+],
+"markers": [],
+"name": "12/446",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F446-26",
+"raw": "!CARF 12/446 ZLA AIRSPACE DCC SX R-9 26-84 STNR ALT RESERVATION AREA B WI AN AREA DEFINED AS 322700N1192300W TO 323000N1191900W TO 314400N1185000W TO 313800N1190300W TO POINT OF ORIGIN SFC-UNL 2612300120-2612300544",
+"reason": "SX R-9 26-84",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83614914",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-27T12:56:00.815Z"
+},
+{
+"areas": [
+[
+[
 21.3,
 -86.0
 ],
@@ -43432,5 +43496,5 @@
 "pending": 11,
 "source": "space-notices.com",
 "source_url": "https://space-notices.com",
-"total_known": 4413
+"total_known": 4415
 }
