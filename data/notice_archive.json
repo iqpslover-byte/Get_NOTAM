@@ -1,5 +1,5 @@
 {
-"count": 3281,
+"count": 3283,
 "notices": [
 {
 "areas": [
@@ -300720,8 +300720,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "collection-chinese-unknown",
-"title": "Chinese Notices"
+"id": "launch-long-march-4b-yaogan-56-04-to-09",
+"title": "Yaogan 56-04 to 09"
 }
 ],
 "markers": [],
@@ -300733,7 +300733,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83538607",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-21T03:58:34.802Z"
+"updated": "2026-12-27T02:21:24.629Z"
 },
 {
 "areas": [
@@ -301710,8 +301710,8 @@
 "kind": "NOTAM",
 "launches": [
 {
-"id": "collection-chinese-unknown",
-"title": "Chinese Notices"
+"id": "launch-smart-dragon-3-geely-constellation-group-07",
+"title": "Geely Constellation Group 07"
 }
 ],
 "markers": [],
@@ -301723,7 +301723,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83568148",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-23T02:50:07.131Z"
+"updated": "2026-12-27T02:22:09.491Z"
 },
 {
 "areas": [
@@ -311355,6 +311355,114 @@
 "areas": [
 [
 [
+-39.25,
+177.75
+],
+[
+-39.1,
+178.05
+],
+[
+-39.1,
+178.3
+],
+[
+-39.25,
+178.3
+],
+[
+-39.4,
+177.85
+],
+[
+-39.25,
+177.75
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-26T15:00:00.000Z",
+"start": "2026-12-26T05:15:00.000Z"
+},
+{
+"end": "2026-12-27T15:00:00.000Z",
+"start": "2026-12-27T05:15:00.000Z"
+},
+{
+"end": "2026-12-28T15:00:00.000Z",
+"start": "2026-12-28T05:15:00.000Z"
+},
+{
+"end": "2026-12-29T15:00:00.000Z",
+"start": "2026-12-29T05:15:00.000Z"
+},
+{
+"end": "2026-12-30T15:00:00.000Z",
+"start": "2026-12-30T05:15:00.000Z"
+},
+{
+"end": "2026-12-31T15:00:00.000Z",
+"start": "2026-12-31T05:15:00.000Z"
+},
+{
+"end": "2027-01-01T15:00:00.000Z",
+"start": "2027-01-01T05:15:00.000Z"
+},
+{
+"end": "2027-01-02T15:00:00.000Z",
+"start": "2027-01-02T05:15:00.000Z"
+},
+{
+"end": "2027-01-03T15:00:00.000Z",
+"start": "2027-01-03T05:15:00.000Z"
+},
+{
+"end": "2027-01-04T15:00:00.000Z",
+"start": "2027-01-04T05:15:00.000Z"
+},
+{
+"end": "2027-01-05T15:00:00.000Z",
+"start": "2027-01-05T05:15:00.000Z"
+},
+{
+"end": "2027-01-06T15:00:00.000Z",
+"start": "2027-01-06T05:15:00.000Z"
+},
+{
+"end": "2027-01-07T15:00:00.000Z",
+"start": "2027-01-07T05:15:00.000Z"
+},
+{
+"end": "2027-01-08T15:00:00.000Z",
+"start": "2027-01-08T05:15:00.000Z"
+}
+],
+"height": null,
+"id": "nav-warning-HYDROPAC 3782/26",
+"kind": "NAVWARNING",
+"launches": [
+{
+"id": "launch-long-march-4b-yaogan-56-04-to-09",
+"title": "Yaogan 56-04 to 09"
+}
+],
+"markers": [],
+"name": "HYDROPAC 3782/26",
+"page": "https://space-notices.com/notice/nav-warning-HYDROPAC%203782%2F26",
+"raw": "210226Z DEC 26\nHYDROPAC 3782/26.\nSOUTH PACIFIC.\nNEW ZEALAND.\n1. HAZARDOUS OPERATIONS, ROCKET LAUNCHING \n   0515Z TO 1500Z DAILY 26 DEC THRU 08 JAN 27\n   IN AREA BOUND BY\n   39-15.00S 177-45.00E, 39-06.00S 178-03.00E,\n   39-06.00S 178-18.00E, 39-15.00S 178-18.00E,\n   39-24.00S 177-51.00E.\n2. CANCEL THIS MSG 081600Z JAN 27.\n",
+"reason": "HAZARDOUS OPERATIONS, ROCKET LAUNCHING",
+"source": {
+"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=P&msgSqncNumber=3782&createdOn=26&category=14&output=html",
+"name": "US National Geospatial-Intelligence Agency"
+},
+"updated": "2026-12-23T20:12:32.097Z"
+},
+{
+"areas": [
+[
+[
 -36.8,
 -177.5
 ],
@@ -314465,6 +314573,74 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-16T18:59:10.480Z"
+},
+{
+"areas": [
+[
+[
+9.2667,
+118.95
+],
+[
+9.4667,
+119.2167
+],
+[
+8.95,
+119.6
+],
+[
+8.75,
+119.3333
+],
+[
+9.2667,
+118.95
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-16T18:00:00.000Z",
+"start": "2027-01-16T14:00:00.000Z"
+},
+{
+"end": "2027-01-17T18:00:00.000Z",
+"start": "2027-01-17T14:00:00.000Z"
+},
+{
+"end": "2027-01-18T18:00:00.000Z",
+"start": "2027-01-18T14:00:00.000Z"
+},
+{
+"end": "2027-01-19T18:00:00.000Z",
+"start": "2027-01-19T14:00:00.000Z"
+},
+{
+"end": "2027-01-20T18:00:00.000Z",
+"start": "2027-01-20T14:00:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-RPHI-B6779/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-long-march-12-satnet-leo-group-tbd",
+"title": "SatNet LEO Group TBD?"
+}
+],
+"markers": [],
+"name": "B6779/26",
+"page": "https://space-notices.com/notice/notam-RPHI-B6779%2F26",
+"raw": "B6779/26 NOTAMN\r\nQ) RPHI/QWMLW/IV/BO /W /000/999/0907N11917E023\r\nA) RPHI B) 2701161400 C) 2701201800\r\nD) 1400-1800\r\nE) SPECIAL OPS (AEROSPACE FLT ACT) WILL BE CONDUCTED BY CHINA. \r\nEST FALL AREA OF UNBURNED DEBRIS WI:\r\n091600N 1185700E - \r\n092800N 1191300E - \r\n085700N 1193600E - \r\n084500N 1192000E - \r\n091600N 1185700E\r\n(30NM SOUTHEAST OF RPVP).\r\nF) SFC G) UNL",
+"reason": "SPECIAL OPS (AEROSPACE FLT ACT) WILL BE CONDUCTED BY CHINA.",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83571465",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-27T02:22:37.781Z"
 },
 {
 "areas": [
