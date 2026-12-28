@@ -19451,7 +19451,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-cadenaois-advisory-2936": {
-"lastmod": "2026-12-21T19:14:57.736Z",
+"lastmod": "2026-12-24T12:20:57.142Z",
 "link_seen": [
 "launch-f9-starlink-15-21"
 ],
@@ -19459,6 +19459,22 @@
 "areas": [],
 "cancelled": false,
 "dates": [
+{
+"end": "2026-12-20T01:42:00.000Z",
+"start": "2026-12-19T20:59:00.000Z"
+},
+{
+"end": "2026-12-21T01:28:00.000Z",
+"start": "2026-12-20T20:45:00.000Z"
+},
+{
+"end": "2026-12-22T01:13:00.000Z",
+"start": "2026-12-21T20:30:00.000Z"
+},
+{
+"end": "2026-12-23T00:59:00.000Z",
+"start": "2026-12-22T20:16:00.000Z"
+},
 {
 "end": "2026-12-24T00:45:00.000Z",
 "start": "2026-12-23T20:02:00.000Z"
@@ -19480,13 +19496,13 @@
 "markers": [],
 "name": "Cadena OIS Advisory 2936",
 "page": "https://space-notices.com/notice/infopage-cadenaois-advisory-2936",
-"raw": "Backup Launch Day\t23 DEC\t2002Z-0045Z\nBackup Launch Day\t24 DEC\t1947Z-0030Z\n",
+"raw": "Backup Launch Day\t19 DEC\t2059Z-0142Z\nBackup Launch Day\t20 DEC\t2045Z-0128Z\nBackup Launch Day\t21 DEC\t2030Z-0113Z\nBackup Launch Day\t22 DEC\t2016Z-0059Z\nBackup Launch Day\t23 DEC\t2002Z-0045Z\nBackup Launch Day\t24 DEC\t1947Z-0030Z\n",
 "reason": "SpaceX Starlink 15-21",
 "source": {
 "link": "https://compass.atfm.aero/vpublic_anspdetail.jsp?view=4",
 "name": "Cadena OIS"
 },
-"updated": "2026-12-21T19:14:57.736Z"
+"updated": "2026-12-24T12:20:57.142Z"
 },
 "via": "sitemap"
 },
@@ -19551,7 +19567,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-cadenaois-advisory-2941": {
-"lastmod": "2026-12-21T19:12:57.235Z",
+"lastmod": "2026-12-28T14:25:57.414Z",
 "link_seen": [
 "launch-f9-starlink-15-19"
 ],
@@ -19560,20 +19576,32 @@
 "cancelled": false,
 "dates": [
 {
-"end": "2026-12-30T23:04:00.000Z",
-"start": "2026-12-30T18:21:00.000Z"
-},
-{
-"end": "2026-12-31T22:50:00.000Z",
-"start": "2026-12-31T18:07:00.000Z"
-},
-{
-"end": "2027-01-01T22:35:00.000Z",
-"start": "2027-01-01T17:52:00.000Z"
-},
-{
 "end": "2027-01-02T22:21:00.000Z",
 "start": "2027-01-02T17:38:00.000Z"
+},
+{
+"end": "2027-01-03T22:11:00.000Z",
+"start": "2027-01-03T17:28:00.000Z"
+},
+{
+"end": "2027-01-04T21:52:00.000Z",
+"start": "2027-01-04T17:09:00.000Z"
+},
+{
+"end": "2027-01-05T21:38:00.000Z",
+"start": "2027-01-05T16:55:00.000Z"
+},
+{
+"end": "2027-01-06T21:23:00.000Z",
+"start": "2027-01-06T16:40:00.000Z"
+},
+{
+"end": "2027-01-07T21:09:00.000Z",
+"start": "2027-01-07T16:26:00.000Z"
+},
+{
+"end": "2027-01-08T20:54:00.000Z",
+"start": "2027-01-08T16:11:00.000Z"
 }
 ],
 "height": null,
@@ -19588,13 +19616,13 @@
 "markers": [],
 "name": "Cadena OIS Advisory 2941",
 "page": "https://space-notices.com/notice/infopage-cadenaois-advisory-2941",
-"raw": "Primary Launch Day\t30 DEC\t1821Z-2304Z\nBackup Launch Day\t31 DEC\t1807Z-2250Z\nBackup Launch Day\t01 JAN\t1752Z-2235Z\nBackup Launch Day\t02 JAN\t1738Z-2221Z\n",
+"raw": "Primary Launch Day\t02 JAN\t1738Z-2221Z\nBackup Launch Day\t03 JAN\t1728Z-2211Z\nBackup Launch Day\t04 JAN\t1709Z-2152Z\nBackup Launch Day\t05 JAN\t1655Z-2138Z\nBackup Launch Day\t06 JAN\t1640Z-2123Z\nBackup Launch Day\t07 JAN\t1626Z-2109Z\nBackup Launch Day\t08 JAN\t1611Z-2054Z\n",
 "reason": "SpaceX Starlink 15-19",
 "source": {
 "link": "https://compass.atfm.aero/vpublic_anspdetail.jsp?view=4",
 "name": "Cadena OIS"
 },
-"updated": "2026-12-21T19:12:57.235Z"
+"updated": "2026-12-28T14:25:57.414Z"
 },
 "via": "sitemap"
 },
@@ -120719,6 +120747,7 @@
 "via": "backfill"
 },
 "https://space-notices.com/notice/nav-warning-HYDROPAC%203623%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-14T13:37:10.559Z",
 "link_seen": [
 "launch-electron-insight-in-shining-armor-blacksky-gen-3-6"
@@ -120804,6 +120833,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/nav-warning-HYDROPAC%203624%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-14T13:48:03.979Z",
 "link_seen": [
 "launch-electron-insight-in-shining-armor-blacksky-gen-3-6"
@@ -271600,7 +271630,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-MMFR-B6095%2F26": {
-"lastmod": "2026-12-22T15:56:05.141Z",
+"lastmod": "2026-12-28T13:17:40.183Z",
 "link_seen": [
 "launch-f9-starlink-15-19"
 ],
@@ -271661,7 +271691,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-12-30T23:04:00.000Z",
@@ -271698,7 +271728,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83561414",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-22T15:56:05.141Z"
+"updated": "2026-12-28T13:17:40.183Z"
 },
 "via": "sitemap"
 },
@@ -271925,6 +271955,232 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-24T16:17:04.884Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-MMFR-B6242%2F26": {
+"lastmod": "2026-12-28T20:02:12.363Z",
+"link_seen": [
+"launch-f9-starlink-15-19"
+],
+"notice": {
+"areas": [
+[
+[
+31.6333,
+-119.05
+],
+[
+31.7333,
+-118.8333
+],
+[
+29.8,
+-117.65
+],
+[
+29.6,
+-117.2667
+],
+[
+28.8333,
+-117.3167
+],
+[
+28.25,
+-117.3167
+],
+[
+28.2333,
+-117.3333
+],
+[
+28.8333,
+-117.8167
+],
+[
+29.0333,
+-117.9833
+],
+[
+29.25,
+-118.0333
+],
+[
+29.4,
+-118.1333
+],
+[
+29.5833,
+-118.2
+],
+[
+31.6333,
+-119.05
+]
+]
+],
+"cancelled": true,
+"dates": [
+{
+"end": "2027-01-03T22:11:00.000Z",
+"start": "2027-01-03T17:28:00.000Z"
+},
+{
+"end": "2027-01-04T21:52:00.000Z",
+"start": "2027-01-04T17:09:00.000Z"
+},
+{
+"end": "2027-01-05T21:38:00.000Z",
+"start": "2027-01-05T16:55:00.000Z"
+},
+{
+"end": "2027-01-06T21:23:00.000Z",
+"start": "2027-01-06T16:40:00.000Z"
+},
+{
+"end": "2027-01-07T21:09:00.000Z",
+"start": "2027-01-07T16:26:00.000Z"
+},
+{
+"end": "2027-01-08T20:54:00.000Z",
+"start": "2027-01-08T16:11:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-MMFR-B6242/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-starlink-15-19",
+"title": "Starlink Group 15-19"
+}
+],
+"markers": [],
+"name": "B6242/26",
+"page": "https://space-notices.com/notice/notam-MMFR-B6242%2F26",
+"raw": "B6242/26 NOTAMR B6095/26\r\r\nQ) MMFR/QRDCA/IV/BO/W/000/999/\r\r\nA) MMFR\r\r\nB) 2701021738\r\r\nC) 2701082054\r\r\nD) 02 1738-221, 03 1728-2211, 04 1709-2152, 05 1655-2138, 06 1640-2123,\r\r\n   07 1626-2109, 08 1611-2054\r\r\nE) DANGEROUS AREA DUE REENTRY OF ROCKET SPACEX 15-19\r\r\n   LATERAL LIMIT AREA FORMED BY THE UNION OF THE FLW POINTS:\r\r\n   \r\r\n   3138N11903W - 3144N11850W - 2948N11739W - 2936N11716W - 2850N11719W -\r\r\n   2815N11719W - 2814N11720W - 2850N11749W - 2902N11759W - \r\r\n   2915N11802W - 2924N11808W - 2935N11812W - 3138N11903W \r\r\n   MMFR\r\r\nF) SFC\r\r\nG) UNL",
+"reason": "DANGEROUS AREA DUE REENTRY OF ROCKET SPACEX 15-19",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83624227",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-28T20:02:12.363Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-MMFR-B6254%2F26": {
+"lastmod": "2026-12-28T20:02:04.733Z",
+"link_seen": [
+"launch-f9-starlink-15-19"
+],
+"notice": {
+"areas": [
+[
+[
+31.6333,
+-119.05
+],
+[
+31.7333,
+-118.8333
+],
+[
+29.8,
+-117.65
+],
+[
+29.6,
+-117.2667
+],
+[
+28.8333,
+-117.3167
+],
+[
+28.25,
+-117.3167
+],
+[
+28.2333,
+-117.3333
+],
+[
+28.8333,
+-117.8167
+],
+[
+29.0333,
+-117.9833
+],
+[
+29.25,
+-118.0333
+],
+[
+29.4,
+-118.1333
+],
+[
+29.5833,
+-118.2
+],
+[
+31.6333,
+-119.05
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-02T22:21:00.000Z",
+"start": "2027-01-02T17:38:00.000Z"
+},
+{
+"end": "2027-01-03T22:11:00.000Z",
+"start": "2027-01-03T17:28:00.000Z"
+},
+{
+"end": "2027-01-04T21:52:00.000Z",
+"start": "2027-01-04T17:09:00.000Z"
+},
+{
+"end": "2027-01-05T21:38:00.000Z",
+"start": "2027-01-05T16:55:00.000Z"
+},
+{
+"end": "2027-01-06T21:23:00.000Z",
+"start": "2027-01-06T16:40:00.000Z"
+},
+{
+"end": "2027-01-07T21:09:00.000Z",
+"start": "2027-01-07T16:26:00.000Z"
+},
+{
+"end": "2027-01-08T20:54:00.000Z",
+"start": "2027-01-08T16:11:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-MMFR-B6254/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-starlink-15-19",
+"title": "Starlink Group 15-19"
+}
+],
+"markers": [],
+"name": "B6254/26",
+"page": "https://space-notices.com/notice/notam-MMFR-B6254%2F26",
+"raw": "B6254/26 NOTAMR B6242/26\r\r\nQ) MMFR/QRDCA/IV/BO/W/000/999/\r\r\nA) MMFR\r\r\nB) 2701021738\r\r\nC) 2701082054\r\r\nD) 02 1738-2221, 03 1728-2211, 04 1709-2152, 05 1655-2138, 06 1640-2123,\r\r\n   07 1626-2109, 08 1611-2054\r\r\nE) DANGEROUS AREA DUE REENTRY OF ROCKET SPACEX 15-19\r\r\n   LATERAL LIMIT AREA FORMED BY THE UNION OF THE FLW POINTS:\r\r\n   \r\r\n   3138N11903W - 3144N11850W - 2948N11739W - 2936N11716W - 2850N11719W -\r\r\n   2815N11719W - 2814N11720W - 2850N11749W - 2902N11759W - \r\r\n   2915N11802W - 2924N11808W - 2935N11812W - 3138N11903W \r\r\n   MMFR\r\r\nF) SFC\r\r\nG) UNL",
+"reason": "DANGEROUS AREA DUE REENTRY OF ROCKET SPACEX 15-19",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83628440",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-28T20:02:04.733Z"
 },
 "via": "sitemap"
 },
@@ -285932,6 +286188,93 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/notam-NTTT-A1685%2F26": {
+"lastmod": "2026-12-28T18:53:05.639Z",
+"link_seen": [
+"launch-f9-starlink-15-19"
+],
+"notice": {
+"areas": [
+[
+[
+-30.0,
+-121.8833
+],
+[
+-27.9833,
+-122.7333
+],
+[
+-27.15,
+-120.7167
+],
+[
+-28.7167,
+-120.0
+],
+[
+-30.0,
+-120.0
+],
+[
+-30.0,
+-121.8833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-03T00:03:00.000Z",
+"start": "2027-01-02T19:25:00.000Z"
+},
+{
+"end": "2027-01-03T23:53:00.000Z",
+"start": "2027-01-03T19:15:00.000Z"
+},
+{
+"end": "2027-01-04T23:34:00.000Z",
+"start": "2027-01-04T18:56:00.000Z"
+},
+{
+"end": "2027-01-05T23:20:00.000Z",
+"start": "2027-01-05T18:42:00.000Z"
+},
+{
+"end": "2027-01-06T23:05:00.000Z",
+"start": "2027-01-06T18:27:00.000Z"
+},
+{
+"end": "2027-01-07T22:51:00.000Z",
+"start": "2027-01-07T18:13:00.000Z"
+},
+{
+"end": "2027-01-08T22:36:00.000Z",
+"start": "2027-01-08T17:58:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-NTTT-A1685/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-starlink-15-19",
+"title": "Starlink Group 15-19"
+}
+],
+"markers": [],
+"name": "A1685/26",
+"page": "https://space-notices.com/notice/notam-NTTT-A1685%2F26",
+"raw": "A1685/26 NOTAMN\r\nQ) NTTT/QRDCA/IV/BO/W/000/999/2843S12107W099\r\nA) NTTT\r\nB) 2701021925 C) 2701082236\r\nD) JAN 02 1925-0003, 03 1915-2353, 04 1856-2334, 05 1842-2320, \r\n06 1827-2305, 07 1813-2251, 08 1758-2236\r\nE) TEMPORARY DANGER AREA DUE TO SPACE DEBRIS RETURN OF SPACEX\r\nSTARLINK 15-19 IN TAHITI FIR WITHIN AN AREA BOUNDED BY FOLLOWING\r\nPOINTS:\r\n3000S 12153W, 2759S 12244W, 2709S 12043W, 2843S 12000W, 3000S\r\n12000W, 3000S 12153W\r\nTHIS ACTIVITY ALSO IMPACTS THE FOLLOWING FIR : SCIZ.\r\n\r\nTHE FRENCH VERSION OF THIS NOTAM IS C3242/26\r\nF) SFC G) UNL",
+"reason": "SPACE DEBRIS RETURN OF SPACEX STARLINK 15-19",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83627745",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-28T18:53:05.639Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/notam-NZZC-B4420%2F26": {
 "gone": "2026-09-26",
 "lastmod": "2026-09-06T00:57:03.240Z",
@@ -287196,6 +287539,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NZZC-B5951%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-09T19:57:46.012Z",
 "link_seen": [
 "launch-electron-insight-in-shining-armor-blacksky-gen-3-6"
@@ -287259,6 +287603,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NZZC-B5955%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-09T20:54:40.731Z",
 "link_seen": [
 "launch-electron-insight-in-shining-armor-blacksky-gen-3-6"
@@ -287322,6 +287667,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NZZC-B5997%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-10T22:01:50.724Z",
 "link_seen": [
 "launch-electron-insight-in-shining-armor-blacksky-gen-3-6"
@@ -287385,6 +287731,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NZZC-B6023%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-11T18:31:09.282Z",
 "link_seen": [
 "launch-electron-insight-in-shining-armor-blacksky-gen-3-6"
@@ -287448,6 +287795,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NZZC-B6039%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-13T12:20:14.638Z",
 "link_seen": [
 "launch-electron-insight-in-shining-armor-blacksky-gen-3-6"
@@ -291868,6 +292216,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NZZO-B5952%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-09T20:00:40.383Z",
 "link_seen": [
 "launch-electron-insight-in-shining-armor-blacksky-gen-3-6"
@@ -291927,6 +292276,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NZZO-B5953%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-09T20:09:42.211Z",
 "link_seen": [
 "launch-electron-insight-in-shining-armor-blacksky-gen-3-6"
@@ -291986,6 +292336,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NZZO-B5956%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-09T20:54:46.240Z",
 "link_seen": [
 "launch-electron-insight-in-shining-armor-blacksky-gen-3-6"
@@ -292045,6 +292396,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NZZO-B5957%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-09T21:03:39.156Z",
 "link_seen": [
 "launch-electron-insight-in-shining-armor-blacksky-gen-3-6"
@@ -292161,6 +292513,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NZZO-B5998%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-10T22:04:47.581Z",
 "link_seen": [
 "launch-electron-insight-in-shining-armor-blacksky-gen-3-6"
@@ -292220,6 +292573,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NZZO-B5999%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-10T22:04:59.863Z",
 "link_seen": [
 "launch-electron-insight-in-shining-armor-blacksky-gen-3-6"
@@ -292279,6 +292633,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NZZO-B6024%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-11T18:31:15.145Z",
 "link_seen": [
 "launch-electron-insight-in-shining-armor-blacksky-gen-3-6"
@@ -292338,6 +292693,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NZZO-B6025%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-11T18:31:23.600Z",
 "link_seen": [
 "launch-electron-insight-in-shining-armor-blacksky-gen-3-6"
@@ -292397,6 +292753,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NZZO-B6040%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-13T12:23:08.571Z",
 "link_seen": [
 "launch-electron-insight-in-shining-armor-blacksky-gen-3-6"
@@ -292456,6 +292813,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NZZO-B6041%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-13T12:23:17.500Z",
 "link_seen": [
 "launch-electron-insight-in-shining-armor-blacksky-gen-3-6"
