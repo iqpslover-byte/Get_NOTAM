@@ -121475,6 +121475,7 @@
 "via": "backfill"
 },
 "https://space-notices.com/notice/nav-warning-HYDROPAC%203667%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-10T14:56:31.386Z",
 "link_seen": [
 "launch-long-march-12-satnet-leo-group-31"
@@ -125005,6 +125006,101 @@
 "name": "US National Geospatial-Intelligence Agency"
 },
 "updated": "2026-12-21T14:43:22.586Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/nav-warning-HYDROPAC%203814%2F26": {
+"lastmod": "2026-12-23T04:52:27.438Z",
+"link_seen": [
+"launch-f9-ussf-494"
+],
+"notice": {
+"areas": [
+[
+[
+-27.9833,
+-122.7333
+],
+[
+-27.15,
+-120.7167
+],
+[
+-38.35,
+-115.0667
+],
+[
+-49.15,
+-107.3667
+],
+[
+-59.15,
+-95.5667
+],
+[
+-59.9667,
+-99.0833
+],
+[
+-44.5667,
+-114.2167
+],
+[
+-27.9833,
+-122.7333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-28T08:13:00.000Z",
+"start": "2026-12-28T03:35:00.000Z"
+},
+{
+"end": "2026-12-29T07:59:00.000Z",
+"start": "2026-12-29T03:21:00.000Z"
+},
+{
+"end": "2026-12-30T07:45:00.000Z",
+"start": "2026-12-30T03:07:00.000Z"
+},
+{
+"end": "2026-12-31T07:31:00.000Z",
+"start": "2026-12-31T02:53:00.000Z"
+},
+{
+"end": "2027-01-01T07:17:00.000Z",
+"start": "2027-01-01T02:39:00.000Z"
+},
+{
+"end": "2027-01-02T07:04:00.000Z",
+"start": "2027-01-02T02:26:00.000Z"
+},
+{
+"end": "2027-01-03T06:50:00.000Z",
+"start": "2027-01-03T02:12:00.000Z"
+}
+],
+"height": null,
+"id": "nav-warning-HYDROPAC 3814/26",
+"kind": "NAVWARNING",
+"launches": [
+{
+"id": "launch-f9-ussf-494",
+"title": "USSF-494"
+}
+],
+"markers": [],
+"name": "HYDROPAC 3814/26",
+"page": "https://space-notices.com/notice/nav-warning-HYDROPAC%203814%2F26",
+"raw": "230445Z DEC 26\nHYDROPAC 3814/26.\nSOUTH PACIFIC.\n1. HAZARDOUS OPERATIONS, SPACE DEBRIS\n   280335Z TO 280813Z, 290321Z TO 290759Z,\n   300307Z TO 300745Z, 310253Z TO 310731Z DEC,\n   010239Z TO 010717Z, 020226Z TO 020704Z\n   AND 030212Z TO 030650Z JAN 27\n   IN AREA BOUND BY\n   27-59.00S 122-44.00W, 27-09.00S 120-43.00W,\n   38-21.00S 115-04.00W, 49-09.00S 107-22.00W,\n   59-09.00S 095-34.00W, 59-58.00S 099-05.00W,\n   44-34.00S 114-13.00W.\n2. CANCEL THIS MSG 030750Z JAN 27.//\n\n",
+"reason": "HAZARDOUS OPERATIONS, SPACE DEBRIS",
+"source": {
+"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=P&msgSqncNumber=3814&createdOn=26&category=14&output=html",
+"name": "US National Geospatial-Intelligence Agency"
+},
+"updated": "2026-12-23T04:52:27.438Z"
 },
 "via": "sitemap"
 },
@@ -302842,6 +302938,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-RPHI-B5831%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-10-31T14:27:05.273Z",
 "link_seen": [
 "launch-long-march-12-satnet-leo-group-31"
@@ -303092,6 +303189,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-RPHI-B6158%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-11-19T11:07:49.378Z",
 "link_seen": [
 "launch-long-march-12-satnet-leo-group-31"
@@ -303163,6 +303261,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-RPHI-B6480%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-10T14:54:55.260Z",
 "link_seen": [
 "launch-long-march-12-satnet-leo-group-31"
@@ -373985,6 +374084,148 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-27T12:56:00.815Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZLA-12%2F449-26": {
+"lastmod": "2026-12-28T11:43:51.862Z",
+"link_seen": [
+"launch-f9-ussf-494"
+],
+"notice": {
+"areas": [
+[
+[
+32.7167,
+-119.5167
+],
+[
+32.75,
+-119.4667
+],
+[
+33.2167,
+-119.65
+],
+[
+34.1167,
+-120.1167
+],
+[
+34.5667,
+-120.3833
+],
+[
+34.6667,
+-120.5
+],
+[
+34.65,
+-120.6333
+],
+[
+34.5333,
+-120.6333
+],
+[
+34.3333,
+-120.5333
+],
+[
+32.9,
+-119.7
+],
+[
+32.7167,
+-119.5167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-31T05:28:00.000Z",
+"start": "2026-12-31T01:06:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/449-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-ussf-494",
+"title": "USSF-494"
+}
+],
+"markers": [],
+"name": "12/449",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F449-26",
+"raw": "!CARF 12/449 ZLA AIRSPACE DCC SX R-9 26-84 STNR ALT RESERVATION \nAREA A WI AN AREA DEFINED AS 324300N1193100W TO 324500N1192800W TO 331300N1193900W TO 340700N1200700W TO 343400N1202300W TO 344000N1203000W TO 343900N1203800W TO 343200N1203800W TO 342000N1203200W TO 325400N1194200W TO POINT OF ORIGIN SFC-UNL 2612310106-2612310528",
+"reason": "SX R-9 26-84",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83623164",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-28T11:43:51.862Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-ZLA-12%2F450-26": {
+"lastmod": "2026-12-28T11:43:54.342Z",
+"link_seen": [
+"launch-f9-ussf-494"
+],
+"notice": {
+"areas": [
+[
+[
+32.45,
+-119.3833
+],
+[
+32.5,
+-119.3167
+],
+[
+31.7333,
+-118.8333
+],
+[
+31.6333,
+-119.05
+],
+[
+32.45,
+-119.3833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-31T05:30:00.000Z",
+"start": "2026-12-31T01:06:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-ZLA-12/450-26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-ussf-494",
+"title": "USSF-494"
+}
+],
+"markers": [],
+"name": "12/450",
+"page": "https://space-notices.com/notice/notam-ZLA-12%2F450-26",
+"raw": "!CARF 12/450 ZLA AIRSPACE DCC SX R-9 26-84 STNR ALT RESERVATION \nAREA B WI AN AREA DEFINED AS 322700N1192300W TO 323000N1191900W TO 314400N1185000W TO 313800N1190300W TO POINT OF ORIGIN SFC-UNL 2612310106-2612310530",
+"reason": "SX R-9 26-84",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83623196",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-28T11:43:54.342Z"
 },
 "via": "sitemap"
 },
