@@ -15808,6 +15808,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/bnm-CGD-SW%20BNM%209164-26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-07T21:52:17.695Z",
 "notice": {
 "areas": [
@@ -21293,6 +21294,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-th-4": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-11T20:28:36.746Z",
 "notice": {
 "areas": [],
@@ -35331,6 +35333,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/lnm-59930": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-07T21:16:29.907Z",
 "notice": {
 "areas": [
@@ -121247,6 +121250,7 @@
 "via": "backfill"
 },
 "https://space-notices.com/notice/nav-warning-HYDROPAC%203642%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-08T03:47:05.640Z",
 "notice": {
 "areas": [
@@ -247142,6 +247146,7 @@
 "via": "backfill"
 },
 "https://space-notices.com/notice/nav-warning-NAVAREA%20XII%20873%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-11T13:25:08.286Z",
 "notice": {
 "areas": [
@@ -259699,6 +259704,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-MMFO-B5399%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-04T19:20:22.243Z",
 "link_seen": [
 "launch-f9-ussf-321"
@@ -269729,6 +269735,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-MMFR-B5396%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-04T19:16:22.378Z",
 "link_seen": [
 "launch-f9-ussf-321"
@@ -284117,6 +284124,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NTTT-A1580%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-05T17:56:22.560Z",
 "link_seen": [
 "launch-f9-ussf-321"
@@ -284287,6 +284295,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NTTT-A1599%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-10T21:04:36.505Z",
 "notice": {
 "areas": [
@@ -291703,6 +291712,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NZZO-B5915%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-06T23:09:23.127Z",
 "link_seen": [
 "launch-f9-ussf-321"
@@ -291998,6 +292008,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NZZO-B5992%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-10T19:16:54.982Z",
 "notice": {
 "areas": [
@@ -308331,6 +308342,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-SCIZ-W4327%2F26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-09T13:41:35.093Z",
 "notice": {
 "areas": [
@@ -369819,6 +369831,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-12%2F176-26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-09T19:10:30.535Z",
 "notice": {
 "areas": [
@@ -370041,6 +370054,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-12%2F191-26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-10T19:17:33.903Z",
 "notice": {
 "areas": [
@@ -370117,6 +370131,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-12%2F214-26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-12T13:37:52.237Z",
 "notice": {
 "areas": [
@@ -370193,6 +370208,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-12%2F237-26": {
+"gone": "2026-12-28",
 "lastmod": "2026-12-13T11:29:19.205Z",
 "link_seen": [
 "launch-f9-ussf-321"
