@@ -36547,26 +36547,6 @@
 {
 "end": "2026-12-28T23:14:00.000Z",
 "start": "2026-12-28T18:50:00.000Z"
-},
-{
-"end": "2026-12-29T22:59:00.000Z",
-"start": "2026-12-29T18:36:00.000Z"
-},
-{
-"end": "2026-12-30T22:45:00.000Z",
-"start": "2026-12-30T18:21:00.000Z"
-},
-{
-"end": "2026-12-31T22:31:00.000Z",
-"start": "2026-12-31T18:07:00.000Z"
-},
-{
-"end": "2027-01-02T12:16:00.000Z",
-"start": "2027-01-01T17:52:00.000Z"
-},
-{
-"end": "2027-01-02T22:01:00.000Z",
-"start": "2027-01-02T17:38:00.000Z"
 }
 ],
 "height": null,
@@ -36581,7 +36561,7 @@
 "markers": [],
 "name": "60452",
 "page": "https://space-notices.com/notice/lnm-60452",
-"raw": "$3f",
+"raw": "Hazardous operations will be conducted for Space X, Starlink g15-19 Launch Operations. Hazardous operation areas are bounded by the following coordinates and times:\nHazard Area A: \n32.08333333N, -119.13333333W\n32.5N,  -119.3W\n33.25N, -119.63333333W\n34.2N, -120.1W\n34.51666667N, -120.3W\n34.66666667N, -120.63333333W\n34.6N, -120.65W\n34.45N, -120.61666667W\n34.31666667N, -120.56666667W\n32.08333333N, -119.15W (TO BEGINNING)\n\nHazard Time:            \n222016Z DEC TO 230039Z DEC 2026---- (PRIMARY) \n232002Z DEC TO 240025Z DEC 2026---- (BACKUP DAY) \n241947Z DEC TO 250010Z DEC 2026---- (BACKUP DAY) \n251933Z DEC TO 252356Z DEC 2026---- (BACKUP DAY) \n261919Z DEC TO 262342Z DEC 2026---- (BACKUP DAY) \n271904Z DEC TO 272327Z DEC 2026---- (BACKUP DAY) \n281850Z DEC TO 282313Z DEC 2026---- (BACKUP DAY) \n\nHazard Area B:\n30.76666667N, -118.25W\n31.38333333N, -118.78333333W\n30.43333333N, -118.51666667W\n29.58333333N, -118.2W\n29.86666667N, -117.9W\n29.8N, -117.65W (TO BEGINNING)\n \nHazard Time:            \n222016Z DEC TO 230040Z DEC 2026---- (PRIMARY) \n232002Z DEC TO 240026Z DEC 2026---- (BACKUP DAY) \n241947Z DEC TO 250011Z DEC 2026---- (BACKUP DAY) \n251933Z DEC TO 252357Z DEC 2026---- (BACKUP DAY) \n261919Z DEC TO 262343Z DEC 2026---- (BACKUP DAY) \n271904Z DEC TO 272328Z DEC 2026---- (BACKUP DAY) \n281850Z DEC TO 282314Z DEC 2026---- (BACKUP DAY) \n\nHazard Area C:\n29.03333333N, -117.98333333W\n29.25N, -118.03333333W\n29.4N, -118.13333333W\n29.58333333N, -118.2W\n29.86666667N, -117.9W\n29.8N, -117.65W\n29.6N, -117.26666667W\n28.83333333N, -117.31666667W\n28.25N, -117.31666667W\n28.26666667N, -117.35W\n28.83333333N, -117.81666667W (TO BEGINNING)\n\nHazard Time: \n222016Z DEC TO 230059Z DEC 2026---- (PRIMARY) \n232002Z DEC TO 240045Z DEC 2026---- (BACKUP DAY) \n241947Z DEC TO 250030Z DEC 2026---- (BACKUP DAY) \n251933Z DEC TO 260016Z DEC 2026---- (BACKUP DAY) \n261919Z DEC TO 270002Z DEC 2026---- (BACKUP DAY) \n271904Z DEC TO 272347Z DEC 2026---- (BACKUP DAY) \n281850Z DEC TO 282333Z DEC 2026---- (BACKUP DAY) \n\nMariners are advised to remain clear of these areas for the duration of operations. For more details or comments contact Space X at regulatory@spacex.com or on VHF-FM Chan. 05, 06 or 16.",
 "reason": "Hazardous operations will be conducted for Space X, Starlink g15-19 Launch Operations",
 "source": {
 "link": "https://www.navcen.uscg.gov/msi",
@@ -411625,6 +411605,42 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/starbase-road-delay-bed6a31a-1e15-4894-9bb0-bf45a1b6ebac": {
+"lastmod": "2026-12-29T14:04:31.465Z",
+"link_seen": [
+"collection-starbase-tx-construction-testing"
+],
+"notice": {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-30T10:00:00.000Z",
+"start": "2026-12-30T05:59:00.000Z"
+}
+],
+"height": null,
+"id": "starbase-road-delay-bed6a31a-1e15-4894-9bb0-bf45a1b6ebac",
+"kind": "ROAD_DELAY",
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
+"markers": [],
+"name": "Dec 30 Production -> Pad",
+"page": "https://space-notices.com/notice/starbase-road-delay-bed6a31a-1e15-4894-9bb0-bf45a1b6ebac",
+"raw": "Description: Production to Pad\nDate: December 29 11:59 PM to December 30 4:00 AM",
+"reason": "Production to Pad",
+"source": {
+"link": "https://www.starbase.texas.gov/beach-road-access",
+"name": "City of Starbase"
+},
+"updated": "2026-12-29T14:04:31.465Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/starbase-road-delay-c8ebfdf8-9f59-4bd0-a74a-256898261848": {
 "lastmod": "2026-11-10T18:11:32.079Z",
 "notice": {
@@ -435948,6 +435964,445 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-11-27T00:32:55.197Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/usace-public-notice-mvn-2026-00521-SGG-central-wharf": {
+"lastmod": "2026-12-29T20:52:36.115Z",
+"notice": {
+"areas": [],
+"cancelled": false,
+"dates": [],
+"height": null,
+"id": "usace-public-notice-mvn-2026-00521-SGG-central-wharf",
+"kind": "USACE_PUBLIC_NOTICE",
+"launches": [
+{
+"id": "collection-starbase-la-construction",
+"title": "Starbase, La"
+}
+],
+"markers": [
+[
+29.588912,
+-92.427377
+]
+],
+"name": "MVN-2026-00521-SGG Central Wharf",
+"page": "https://space-notices.com/notice/usace-public-notice-mvn-2026-00521-SGG-central-wharf",
+"raw": null,
+"reason": "Central Wharf",
+"source": {
+"link": "https://www.mvn.usace.army.mil/Portals/56/docs/regulatory/publicnotices/2026-00521-SGG_PNall_.pdf?ver=ihsLP-VR1AakGX-TIwHJRA%3d%3d",
+"name": "US Army Corps of Engineers"
+},
+"updated": "2026-12-29T20:52:36.115Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/usace-public-notice-mvn-2026-00521-SGG-east-wharf": {
+"lastmod": "2026-12-29T20:52:36.141Z",
+"notice": {
+"areas": [],
+"cancelled": false,
+"dates": [],
+"height": null,
+"id": "usace-public-notice-mvn-2026-00521-SGG-east-wharf",
+"kind": "USACE_PUBLIC_NOTICE",
+"launches": [
+{
+"id": "collection-starbase-la-construction",
+"title": "Starbase, La"
+}
+],
+"markers": [
+[
+29.581984,
+-92.374188
+]
+],
+"name": "MVN-2026-00521-SGG East Wharf",
+"page": "https://space-notices.com/notice/usace-public-notice-mvn-2026-00521-SGG-east-wharf",
+"raw": null,
+"reason": "East Wharf",
+"source": {
+"link": "https://www.mvn.usace.army.mil/Portals/56/docs/regulatory/publicnotices/2026-00521-SGG_PNall_.pdf?ver=ihsLP-VR1AakGX-TIwHJRA%3d%3d",
+"name": "US Army Corps of Engineers"
+},
+"updated": "2026-12-29T20:52:36.141Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/usace-public-notice-mvn-2026-00521-SGG-gulf-wharf": {
+"lastmod": "2026-12-29T20:04:50.623Z",
+"notice": {
+"areas": [
+[
+[
+29.5508,
+-92.3114
+],
+[
+29.55,
+-92.3081
+],
+[
+29.5486,
+-92.3067
+],
+[
+29.5392,
+-92.3089
+],
+[
+29.54,
+-92.3142
+],
+[
+29.5481,
+-92.3128
+],
+[
+29.5508,
+-92.3114
+]
+]
+],
+"cancelled": false,
+"dates": [],
+"height": null,
+"id": "usace-public-notice-mvn-2026-00521-SGG-gulf-wharf",
+"kind": "USACE_PUBLIC_NOTICE",
+"launches": [
+{
+"id": "collection-starbase-la-construction",
+"title": "Starbase, La"
+}
+],
+"markers": [
+[
+29.544373,
+-92.309963
+]
+],
+"name": "MVN-2026-00521-SGG Gulf Wharf",
+"page": "https://space-notices.com/notice/usace-public-notice-mvn-2026-00521-SGG-gulf-wharf",
+"raw": null,
+"reason": "Gulf Wharf",
+"source": {
+"link": "https://www.mvn.usace.army.mil/Portals/56/docs/regulatory/publicnotices/2026-00521-SGG_PNall_.pdf?ver=ihsLP-VR1AakGX-TIwHJRA%3d%3d",
+"name": "US Army Corps of Engineers"
+},
+"updated": "2026-12-29T20:04:50.623Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/usace-public-notice-mvn-2026-00521-SGG-south-wharf": {
+"lastmod": "2026-12-29T20:29:07.414Z",
+"notice": {
+"areas": [
+[
+[
+29.5643,
+-92.3741
+],
+[
+29.5641,
+-92.3733
+],
+[
+29.564,
+-92.3731
+],
+[
+29.5627,
+-92.3717
+],
+[
+29.5599,
+-92.3725
+],
+[
+29.5604,
+-92.3752
+],
+[
+29.5643,
+-92.3741
+]
+],
+[
+[
+29.5666,
+-92.3733
+],
+[
+29.5638,
+-92.3703
+],
+[
+29.5635,
+-92.3703
+],
+[
+29.5626,
+-92.3716
+],
+[
+29.5643,
+-92.3733
+],
+[
+29.5665,
+-92.3735
+],
+[
+29.5666,
+-92.3733
+]
+]
+],
+"cancelled": false,
+"dates": [],
+"height": null,
+"id": "usace-public-notice-mvn-2026-00521-SGG-south-wharf",
+"kind": "USACE_PUBLIC_NOTICE",
+"launches": [
+{
+"id": "collection-starbase-la-construction",
+"title": "Starbase, La"
+}
+],
+"markers": [
+[
+29.561759,
+-92.373196
+]
+],
+"name": "MVN-2026-00521-SGG South Wharf",
+"page": "https://space-notices.com/notice/usace-public-notice-mvn-2026-00521-SGG-south-wharf",
+"raw": null,
+"reason": "South Wharf (Temporary)",
+"source": {
+"link": "https://www.mvn.usace.army.mil/Portals/56/docs/regulatory/publicnotices/2026-00521-SGG_PNall_.pdf?ver=ihsLP-VR1AakGX-TIwHJRA%3d%3d",
+"name": "US Army Corps of Engineers"
+},
+"updated": "2026-12-29T20:29:07.414Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/usace-public-notice-mvn-2026-00521-SGG-tempory-laydown": {
+"lastmod": "2026-12-29T20:13:03.874Z",
+"notice": {
+"areas": [
+[
+[
+29.5669,
+-92.3033
+],
+[
+29.5631,
+-92.3038
+],
+[
+29.5613,
+-92.3039
+],
+[
+29.5608,
+-92.3055
+],
+[
+29.5607,
+-92.3056
+],
+[
+29.5604,
+-92.3054
+],
+[
+29.5604,
+-92.305
+],
+[
+29.5601,
+-92.3045
+],
+[
+29.5575,
+-92.3047
+],
+[
+29.5576,
+-92.3083
+],
+[
+29.561,
+-92.3081
+],
+[
+29.5667,
+-92.3064
+],
+[
+29.5669,
+-92.3033
+]
+]
+],
+"cancelled": false,
+"dates": [],
+"height": null,
+"id": "usace-public-notice-mvn-2026-00521-SGG-tempory-laydown",
+"kind": "USACE_PUBLIC_NOTICE",
+"launches": [
+{
+"id": "collection-starbase-la-construction",
+"title": "Starbase, La"
+}
+],
+"markers": [
+[
+29.562361,
+-92.305834
+]
+],
+"name": "MVN-2026-00521-SGG Temporary Laydown",
+"page": "https://space-notices.com/notice/usace-public-notice-mvn-2026-00521-SGG-tempory-laydown",
+"raw": null,
+"reason": "Temporary Laydown",
+"source": {
+"link": "https://www.mvn.usace.army.mil/Portals/56/docs/regulatory/publicnotices/2026-00521-SGG_PNall_.pdf?ver=ihsLP-VR1AakGX-TIwHJRA%3d%3d",
+"name": "US Army Corps of Engineers"
+},
+"updated": "2026-12-29T20:13:03.874Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/usace-public-notice-mvn-2026-00521-SGG-turn-around-basin": {
+"lastmod": "2026-12-29T20:52:36.154Z",
+"notice": {
+"areas": [],
+"cancelled": false,
+"dates": [],
+"height": null,
+"id": "usace-public-notice-mvn-2026-00521-SGG-turn-around-basin",
+"kind": "USACE_PUBLIC_NOTICE",
+"launches": [
+{
+"id": "collection-starbase-la-construction",
+"title": "Starbase, La"
+}
+],
+"markers": [
+[
+29.568129,
+-92.430717
+]
+],
+"name": "MVN-2026-00521-SGG Turn Around Basin",
+"page": "https://space-notices.com/notice/usace-public-notice-mvn-2026-00521-SGG-turn-around-basin",
+"raw": null,
+"reason": "Turn Around Basin",
+"source": {
+"link": "https://www.mvn.usace.army.mil/Portals/56/docs/regulatory/publicnotices/2026-00521-SGG_PNall_.pdf?ver=ihsLP-VR1AakGX-TIwHJRA%3d%3d",
+"name": "US Army Corps of Engineers"
+},
+"updated": "2026-12-29T20:52:36.154Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/usace-public-notice-mvn-2026-00521-SGG-west-wharf": {
+"lastmod": "2026-12-29T20:29:07.446Z",
+"notice": {
+"areas": [
+[
+[
+29.5942,
+-92.4461
+],
+[
+29.5926,
+-92.4459
+],
+[
+29.5923,
+-92.4482
+],
+[
+29.594,
+-92.4484
+],
+[
+29.5942,
+-92.4461
+]
+],
+[
+[
+29.5944,
+-92.4461
+],
+[
+29.5942,
+-92.4459
+],
+[
+29.5944,
+-92.4456
+],
+[
+29.5939,
+-92.4443
+],
+[
+29.5926,
+-92.4442
+],
+[
+29.592,
+-92.444
+],
+[
+29.5919,
+-92.444
+],
+[
+29.5923,
+-92.4459
+],
+[
+29.5944,
+-92.4461
+]
+]
+],
+"cancelled": false,
+"dates": [],
+"height": null,
+"id": "usace-public-notice-mvn-2026-00521-SGG-west-wharf",
+"kind": "USACE_PUBLIC_NOTICE",
+"launches": [
+{
+"id": "collection-starbase-la-construction",
+"title": "Starbase, La"
+}
+],
+"markers": [
+[
+29.593261,
+-92.447213
+]
+],
+"name": "MVN-2026-00521-SGG West Wharf",
+"page": "https://space-notices.com/notice/usace-public-notice-mvn-2026-00521-SGG-west-wharf",
+"raw": null,
+"reason": "West Wharf",
+"source": {
+"link": "https://www.mvn.usace.army.mil/Portals/56/docs/regulatory/publicnotices/2026-00521-SGG_PNall_.pdf?ver=ihsLP-VR1AakGX-TIwHJRA%3d%3d",
+"name": "US Army Corps of Engineers"
+},
+"updated": "2026-12-29T20:29:07.446Z"
 },
 "via": "sitemap"
 }

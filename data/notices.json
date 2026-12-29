@@ -1,265 +1,7 @@
 {
-"count": 528,
-"generated_utc": "2026-12-29T14:00:01Z",
+"count": 534,
+"generated_utc": "2026-12-29T21:36:33Z",
 "notices": [
-{
-"areas": [
-[
-[
-34.466667,
--120.35
-],
-[
-34.666667,
--120.616667
-],
-[
-34.633333,
--120.65
-],
-[
-34.516667,
--120.65
-],
-[
-34.333333,
--120.633333
-],
-[
-33.283333,
--120.35
-],
-[
-33.216667,
--120.266667
-],
-[
-32.616667,
--120.15
-],
-[
-32.016667,
--120.033333
-],
-[
-32.0,
--120.0
-],
-[
-32.1,
--120.0
-],
-[
-33.233333,
--120.216667
-],
-[
-33.966667,
--120.233333
-],
-[
-34.466667,
--120.35
-]
-],
-[
-[
-30.616667,
--119.75
-],
-[
-29.1,
--119.783333
-],
-[
-28.95,
--119.916667
-],
-[
-28.683333,
--119.883333
-],
-[
-28.3,
--119.383333
-],
-[
-27.716667,
--119.3
-],
-[
-27.7,
--119.25
-],
-[
-28.3,
--119.066667
-],
-[
-28.65,
--118.716667
-],
-[
-28.916667,
--118.766667
-],
-[
-29.15,
--119.066667
-],
-[
-30.55,
--119.666667
-],
-[
-30.616667,
--119.75
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-10-22T03:33:00.000Z",
-"start": "2026-10-21T22:50:00.000Z"
-},
-{
-"end": "2026-11-16T21:50:00.000Z",
-"start": "2026-11-16T17:07:00.000Z"
-},
-{
-"end": "2026-11-17T21:41:00.000Z",
-"start": "2026-11-17T16:58:00.000Z"
-},
-{
-"end": "2026-11-18T21:32:00.000Z",
-"start": "2026-11-18T16:49:00.000Z"
-},
-{
-"end": "2026-11-19T21:23:00.000Z",
-"start": "2026-11-19T16:40:00.000Z"
-},
-{
-"end": "2026-11-20T21:14:00.000Z",
-"start": "2026-11-20T16:31:00.000Z"
-},
-{
-"end": "2026-11-21T21:05:00.000Z",
-"start": "2026-11-21T16:22:00.000Z"
-},
-{
-"end": "2026-11-22T21:56:00.000Z",
-"start": "2026-11-22T16:13:00.000Z"
-},
-{
-"end": "2026-11-23T20:47:00.000Z",
-"start": "2026-11-23T16:04:00.000Z"
-},
-{
-"end": "2026-11-24T20:38:00.000Z",
-"start": "2026-11-24T15:55:00.000Z"
-},
-{
-"end": "2026-11-25T20:29:00.000Z",
-"start": "2026-11-25T15:46:00.000Z"
-},
-{
-"end": "2026-11-26T20:20:00.000Z",
-"start": "2026-11-26T15:37:00.000Z"
-},
-{
-"end": "2026-11-27T20:11:00.000Z",
-"start": "2026-11-27T15:28:00.000Z"
-},
-{
-"end": "2026-11-28T20:02:00.000Z",
-"start": "2026-11-28T15:19:00.000Z"
-},
-{
-"end": "2026-11-29T19:53:00.000Z",
-"start": "2026-11-29T15:10:00.000Z"
-}
-],
-"height": null,
-"id": "lnm-58218",
-"kind": "LNM",
-"launches": [
-{
-"id": "launch-f9-ussf-266",
-"title": "USSF-266"
-}
-],
-"markers": [],
-"name": "58218",
-"page": "https://space-notices.com/notice/lnm-58218",
-"raw": "{\"component\":{\"type\":17,\"accent_color\":45823,\"components\":[{\"type\":10,\"content\":\"# <:SpaceNotices:1557125250725060668> 58218 - LNM\"},{\"type\":10,\"content\":\"Hazardous operations will be conducted for Space X TH-3\\n\\n**Times**\\n<t:1792623000:f> - <t:1792639980:t>\\n<t:1794848820:f> - <t:1794865800:t>\\n<t:1794934680:f> - <t:1794951660:t>\\n<t:1795020540:f> - <t:1795037520:t>\\n<t:1795106400:f> - <t:1795123380:t>\\n<t:1795192260:f> - <t:1795209240:t>\\n<t:1795278120:f> - <t:1795295100:t>\\n<t:1795363980:f> - <t:1795384560:t>\\n<t:1795449840:f> - <t:1795466820:t>\\n<t:1795535700:f> - <t:1795552680:t>\\n<t:1795621560:f> - <t:1795638540:t>\\n<t:1795707420:f> - <t:1795724400:t>\\n<t:1795793280:f> - <t:1795810260:t>\\n<t:1795879140:f> - <t:1795896120:t>\\n<t:1795965000:f> - <t:1795981980:t>\"},{\"type\":1,\"components\":[{\"type\":2,\"style\":5,\"url\":\"https://space-notices.com/notice/lnm-58218\",\"label\":\"View notice\"},{\"type\":2,\"style\":5,\"url\":\"https://space-notices.com/notice/lnm-58218#changes\",\"label\":\"View changes\"},{\"type\":2,\"style\":5,\"url\":\"https://space-notices.com/entry/launch-f9-ussf-266\",\"label\":\"View USSF-266\"}]}]}}",
-"reason": "Hazardous operations will be conducted for Space X TH-3",
-"source": {
-"link": "https://www.navcen.uscg.gov/msi",
-"name": "US Coast Guard"
-},
-"updated": "2026-11-16T21:16:33.250Z"
-},
-{
-"areas": [
-[
-[
-41.35,
-99.65
-],
-[
-41.8333,
-99.65
-],
-[
-41.8167,
-101.5
-],
-[
-40.6667,
-101.5
-],
-[
-40.6667,
-100.4
-],
-[
-41.0,
-100.4
-],
-[
-41.35,
-99.65
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-11-29T21:36:00.000Z",
-"start": "2026-11-29T21:06:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-ZLHW-A6096/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "collection-chinese-unknown",
-"title": "Chinese Notices"
-}
-],
-"markers": [],
-"name": "A6096/26",
-"page": "https://space-notices.com/notice/notam-ZLHW-A6096%2F26",
-"raw": "A6096/26 NOTAMN\r\nQ)ZLHW/QRTCA/IV/BO/W/000/999/4115N10034E055\r\nA)ZLHW B)2611292106 C)2611292136 \r\nE) A TEMPORARY RESTRICTED AREA ESTABLISHED BOUNDED BY:\r\nN412111E0993947-N415038E0993947-N414959E1013000-N404001E1013000-N40\r\n4001E1002422-N410000E1002422, BACK TO START.VERTICAL \r\nLIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL",
-"reason": "A TEMPORARY RESTRICTED AREA ESTABLISHED",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83152647",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-11-20T10:59:05.970Z"
-},
 {
 "areas": [],
 "cancelled": false,
@@ -25305,6 +25047,186 @@
 "areas": [
 [
 [
+32.083333,
+-119.133333
+],
+[
+32.5,
+-119.3
+],
+[
+33.25,
+-119.633333
+],
+[
+34.2,
+-120.1
+],
+[
+34.516667,
+-120.3
+],
+[
+34.666667,
+-120.633333
+],
+[
+34.6,
+-120.65
+],
+[
+34.45,
+-120.616667
+],
+[
+34.316667,
+-120.566667
+],
+[
+32.083333,
+-119.15
+],
+[
+32.083333,
+-119.133333
+]
+],
+[
+[
+30.766667,
+-118.25
+],
+[
+31.383333,
+-118.783333
+],
+[
+30.433333,
+-118.516667
+],
+[
+29.583333,
+-118.2
+],
+[
+29.866667,
+-117.9
+],
+[
+29.8,
+-117.65
+],
+[
+30.766667,
+-118.25
+]
+],
+[
+[
+29.033333,
+-117.983333
+],
+[
+29.25,
+-118.033333
+],
+[
+29.4,
+-118.133333
+],
+[
+29.583333,
+-118.2
+],
+[
+29.866667,
+-117.9
+],
+[
+29.8,
+-117.65
+],
+[
+29.6,
+-117.266667
+],
+[
+28.833333,
+-117.316667
+],
+[
+28.25,
+-117.316667
+],
+[
+28.266667,
+-117.35
+],
+[
+28.833333,
+-117.816667
+],
+[
+29.033333,
+-117.983333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-23T00:40:00.000Z",
+"start": "2026-12-22T20:16:00.000Z"
+},
+{
+"end": "2026-12-24T00:26:00.000Z",
+"start": "2026-12-23T20:02:00.000Z"
+},
+{
+"end": "2026-12-25T00:11:00.000Z",
+"start": "2026-12-24T19:47:00.000Z"
+},
+{
+"end": "2026-12-25T23:57:00.000Z",
+"start": "2026-12-25T19:33:00.000Z"
+},
+{
+"end": "2026-12-26T23:43:00.000Z",
+"start": "2026-12-26T19:19:00.000Z"
+},
+{
+"end": "2026-12-27T23:28:00.000Z",
+"start": "2026-12-27T19:04:00.000Z"
+},
+{
+"end": "2026-12-28T23:14:00.000Z",
+"start": "2026-12-28T18:50:00.000Z"
+}
+],
+"height": null,
+"id": "lnm-60452",
+"kind": "LNM",
+"launches": [
+{
+"id": "launch-f9-starlink-15-19",
+"title": "Starlink Group 15-19"
+}
+],
+"markers": [],
+"name": "60452",
+"page": "https://space-notices.com/notice/lnm-60452",
+"raw": "Hazardous operations will be conducted for Space X, Starlink g15-19 Launch Operations. Hazardous operation areas are bounded by the following coordinates and times:\nHazard Area A: \n32.08333333N, -119.13333333W\n32.5N,  -119.3W\n33.25N, -119.63333333W\n34.2N, -120.1W\n34.51666667N, -120.3W\n34.66666667N, -120.63333333W\n34.6N, -120.65W\n34.45N, -120.61666667W\n34.31666667N, -120.56666667W\n32.08333333N, -119.15W (TO BEGINNING)\n\nHazard Time:            \n222016Z DEC TO 230039Z DEC 2026---- (PRIMARY) \n232002Z DEC TO 240025Z DEC 2026---- (BACKUP DAY) \n241947Z DEC TO 250010Z DEC 2026---- (BACKUP DAY) \n251933Z DEC TO 252356Z DEC 2026---- (BACKUP DAY) \n261919Z DEC TO 262342Z DEC 2026---- (BACKUP DAY) \n271904Z DEC TO 272327Z DEC 2026---- (BACKUP DAY) \n281850Z DEC TO 282313Z DEC 2026---- (BACKUP DAY) \n\nHazard Area B:\n30.76666667N, -118.25W\n31.38333333N, -118.78333333W\n30.43333333N, -118.51666667W\n29.58333333N, -118.2W\n29.86666667N, -117.9W\n29.8N, -117.65W (TO BEGINNING)\n \nHazard Time:            \n222016Z DEC TO 230040Z DEC 2026---- (PRIMARY) \n232002Z DEC TO 240026Z DEC 2026---- (BACKUP DAY) \n241947Z DEC TO 250011Z DEC 2026---- (BACKUP DAY) \n251933Z DEC TO 252357Z DEC 2026---- (BACKUP DAY) \n261919Z DEC TO 262343Z DEC 2026---- (BACKUP DAY) \n271904Z DEC TO 272328Z DEC 2026---- (BACKUP DAY) \n281850Z DEC TO 282314Z DEC 2026---- (BACKUP DAY) \n\nHazard Area C:\n29.03333333N, -117.98333333W\n29.25N, -118.03333333W\n29.4N, -118.13333333W\n29.58333333N, -118.2W\n29.86666667N, -117.9W\n29.8N, -117.65W\n29.6N, -117.26666667W\n28.83333333N, -117.31666667W\n28.25N, -117.31666667W\n28.26666667N, -117.35W\n28.83333333N, -117.81666667W (TO BEGINNING)\n\nHazard Time: \n222016Z DEC TO 230059Z DEC 2026---- (PRIMARY) \n232002Z DEC TO 240045Z DEC 2026---- (BACKUP DAY) \n241947Z DEC TO 250030Z DEC 2026---- (BACKUP DAY) \n251933Z DEC TO 260016Z DEC 2026---- (BACKUP DAY) \n261919Z DEC TO 270002Z DEC 2026---- (BACKUP DAY) \n271904Z DEC TO 272347Z DEC 2026---- (BACKUP DAY) \n281850Z DEC TO 282333Z DEC 2026---- (BACKUP DAY) \n\nMariners are advised to remain clear of these areas for the duration of operations. For more details or comments contact Space X at regulatory@spacex.com or on VHF-FM Chan. 05, 06 or 16.",
+"reason": "Hazardous operations will be conducted for Space X, Starlink g15-19 Launch Operations",
+"source": {
+"link": "https://www.navcen.uscg.gov/msi",
+"name": "US Coast Guard"
+},
+"updated": "2026-12-24T20:16:29.212Z"
+},
+{
+"areas": [
+[
+[
 32.0833,
 -119.1333
 ],
@@ -27000,6 +26922,35 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-27T12:56:00.815Z"
+},
+{
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-30T10:00:00.000Z",
+"start": "2026-12-30T05:59:00.000Z"
+}
+],
+"height": null,
+"id": "starbase-road-delay-bed6a31a-1e15-4894-9bb0-bf45a1b6ebac",
+"kind": "ROAD_DELAY",
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
+"markers": [],
+"name": "Dec 30 Production -> Pad",
+"page": "https://space-notices.com/notice/starbase-road-delay-bed6a31a-1e15-4894-9bb0-bf45a1b6ebac",
+"raw": "Description: Production to Pad\nDate: December 29 11:59 PM to December 30 4:00 AM",
+"reason": "Production to Pad",
+"source": {
+"link": "https://www.starbase.texas.gov/beach-road-access",
+"name": "City of Starbase"
+},
+"updated": "2026-12-29T14:04:31.465Z"
 },
 {
 "areas": [
@@ -28939,206 +28890,6 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-09T17:54:36.653Z"
-},
-{
-"areas": [
-[
-[
-32.083333,
--119.133333
-],
-[
-32.5,
--119.3
-],
-[
-33.25,
--119.633333
-],
-[
-34.2,
--120.1
-],
-[
-34.516667,
--120.3
-],
-[
-34.666667,
--120.633333
-],
-[
-34.6,
--120.65
-],
-[
-34.45,
--120.616667
-],
-[
-34.316667,
--120.566667
-],
-[
-32.083333,
--119.15
-],
-[
-32.083333,
--119.133333
-]
-],
-[
-[
-30.766667,
--118.25
-],
-[
-31.383333,
--118.783333
-],
-[
-30.433333,
--118.516667
-],
-[
-29.583333,
--118.2
-],
-[
-29.866667,
--117.9
-],
-[
-29.8,
--117.65
-],
-[
-30.766667,
--118.25
-]
-],
-[
-[
-29.033333,
--117.983333
-],
-[
-29.25,
--118.033333
-],
-[
-29.4,
--118.133333
-],
-[
-29.583333,
--118.2
-],
-[
-29.866667,
--117.9
-],
-[
-29.8,
--117.65
-],
-[
-29.6,
--117.266667
-],
-[
-28.833333,
--117.316667
-],
-[
-28.25,
--117.316667
-],
-[
-28.266667,
--117.35
-],
-[
-28.833333,
--117.816667
-],
-[
-29.033333,
--117.983333
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-23T00:40:00.000Z",
-"start": "2026-12-22T20:16:00.000Z"
-},
-{
-"end": "2026-12-24T00:26:00.000Z",
-"start": "2026-12-23T20:02:00.000Z"
-},
-{
-"end": "2026-12-25T00:11:00.000Z",
-"start": "2026-12-24T19:47:00.000Z"
-},
-{
-"end": "2026-12-25T23:57:00.000Z",
-"start": "2026-12-25T19:33:00.000Z"
-},
-{
-"end": "2026-12-26T23:43:00.000Z",
-"start": "2026-12-26T19:19:00.000Z"
-},
-{
-"end": "2026-12-27T23:28:00.000Z",
-"start": "2026-12-27T19:04:00.000Z"
-},
-{
-"end": "2026-12-28T23:14:00.000Z",
-"start": "2026-12-28T18:50:00.000Z"
-},
-{
-"end": "2026-12-29T22:59:00.000Z",
-"start": "2026-12-29T18:36:00.000Z"
-},
-{
-"end": "2026-12-30T22:45:00.000Z",
-"start": "2026-12-30T18:21:00.000Z"
-},
-{
-"end": "2026-12-31T22:31:00.000Z",
-"start": "2026-12-31T18:07:00.000Z"
-},
-{
-"end": "2027-01-02T12:16:00.000Z",
-"start": "2027-01-01T17:52:00.000Z"
-},
-{
-"end": "2027-01-02T22:01:00.000Z",
-"start": "2027-01-02T17:38:00.000Z"
-}
-],
-"height": null,
-"id": "lnm-60452",
-"kind": "LNM",
-"launches": [
-{
-"id": "launch-f9-starlink-15-19",
-"title": "Starlink Group 15-19"
-}
-],
-"markers": [],
-"name": "60452",
-"page": "https://space-notices.com/notice/lnm-60452",
-"raw": "$3f",
-"reason": "Hazardous operations will be conducted for Space X, Starlink g15-19 Launch Operations",
-"source": {
-"link": "https://www.navcen.uscg.gov/msi",
-"name": "US Coast Guard"
-},
-"updated": "2026-12-24T20:16:29.212Z"
 },
 {
 "areas": [
@@ -41576,10 +41327,421 @@
 "name": "Texas Commission on Environmental Quality"
 },
 "updated": "2026-10-12T14:08:59.809Z"
+},
+{
+"areas": [],
+"cancelled": false,
+"dates": [],
+"height": null,
+"id": "usace-public-notice-mvn-2026-00521-SGG-central-wharf",
+"kind": "USACE_PUBLIC_NOTICE",
+"launches": [
+{
+"id": "collection-starbase-la-construction",
+"title": "Starbase, La"
 }
 ],
-"pending": 8,
+"markers": [
+[
+29.588912,
+-92.427377
+]
+],
+"name": "MVN-2026-00521-SGG Central Wharf",
+"page": "https://space-notices.com/notice/usace-public-notice-mvn-2026-00521-SGG-central-wharf",
+"raw": null,
+"reason": "Central Wharf",
+"source": {
+"link": "https://www.mvn.usace.army.mil/Portals/56/docs/regulatory/publicnotices/2026-00521-SGG_PNall_.pdf?ver=ihsLP-VR1AakGX-TIwHJRA%3d%3d",
+"name": "US Army Corps of Engineers"
+},
+"updated": "2026-12-29T20:52:36.115Z"
+},
+{
+"areas": [],
+"cancelled": false,
+"dates": [],
+"height": null,
+"id": "usace-public-notice-mvn-2026-00521-SGG-east-wharf",
+"kind": "USACE_PUBLIC_NOTICE",
+"launches": [
+{
+"id": "collection-starbase-la-construction",
+"title": "Starbase, La"
+}
+],
+"markers": [
+[
+29.581984,
+-92.374188
+]
+],
+"name": "MVN-2026-00521-SGG East Wharf",
+"page": "https://space-notices.com/notice/usace-public-notice-mvn-2026-00521-SGG-east-wharf",
+"raw": null,
+"reason": "East Wharf",
+"source": {
+"link": "https://www.mvn.usace.army.mil/Portals/56/docs/regulatory/publicnotices/2026-00521-SGG_PNall_.pdf?ver=ihsLP-VR1AakGX-TIwHJRA%3d%3d",
+"name": "US Army Corps of Engineers"
+},
+"updated": "2026-12-29T20:52:36.141Z"
+},
+{
+"areas": [
+[
+[
+29.5508,
+-92.3114
+],
+[
+29.55,
+-92.3081
+],
+[
+29.5486,
+-92.3067
+],
+[
+29.5392,
+-92.3089
+],
+[
+29.54,
+-92.3142
+],
+[
+29.5481,
+-92.3128
+],
+[
+29.5508,
+-92.3114
+]
+]
+],
+"cancelled": false,
+"dates": [],
+"height": null,
+"id": "usace-public-notice-mvn-2026-00521-SGG-gulf-wharf",
+"kind": "USACE_PUBLIC_NOTICE",
+"launches": [
+{
+"id": "collection-starbase-la-construction",
+"title": "Starbase, La"
+}
+],
+"markers": [
+[
+29.544373,
+-92.309963
+]
+],
+"name": "MVN-2026-00521-SGG Gulf Wharf",
+"page": "https://space-notices.com/notice/usace-public-notice-mvn-2026-00521-SGG-gulf-wharf",
+"raw": null,
+"reason": "Gulf Wharf",
+"source": {
+"link": "https://www.mvn.usace.army.mil/Portals/56/docs/regulatory/publicnotices/2026-00521-SGG_PNall_.pdf?ver=ihsLP-VR1AakGX-TIwHJRA%3d%3d",
+"name": "US Army Corps of Engineers"
+},
+"updated": "2026-12-29T20:04:50.623Z"
+},
+{
+"areas": [
+[
+[
+29.5643,
+-92.3741
+],
+[
+29.5641,
+-92.3733
+],
+[
+29.564,
+-92.3731
+],
+[
+29.5627,
+-92.3717
+],
+[
+29.5599,
+-92.3725
+],
+[
+29.5604,
+-92.3752
+],
+[
+29.5643,
+-92.3741
+]
+],
+[
+[
+29.5666,
+-92.3733
+],
+[
+29.5638,
+-92.3703
+],
+[
+29.5635,
+-92.3703
+],
+[
+29.5626,
+-92.3716
+],
+[
+29.5643,
+-92.3733
+],
+[
+29.5665,
+-92.3735
+],
+[
+29.5666,
+-92.3733
+]
+]
+],
+"cancelled": false,
+"dates": [],
+"height": null,
+"id": "usace-public-notice-mvn-2026-00521-SGG-south-wharf",
+"kind": "USACE_PUBLIC_NOTICE",
+"launches": [
+{
+"id": "collection-starbase-la-construction",
+"title": "Starbase, La"
+}
+],
+"markers": [
+[
+29.561759,
+-92.373196
+]
+],
+"name": "MVN-2026-00521-SGG South Wharf",
+"page": "https://space-notices.com/notice/usace-public-notice-mvn-2026-00521-SGG-south-wharf",
+"raw": null,
+"reason": "South Wharf (Temporary)",
+"source": {
+"link": "https://www.mvn.usace.army.mil/Portals/56/docs/regulatory/publicnotices/2026-00521-SGG_PNall_.pdf?ver=ihsLP-VR1AakGX-TIwHJRA%3d%3d",
+"name": "US Army Corps of Engineers"
+},
+"updated": "2026-12-29T20:29:07.414Z"
+},
+{
+"areas": [
+[
+[
+29.5669,
+-92.3033
+],
+[
+29.5631,
+-92.3038
+],
+[
+29.5613,
+-92.3039
+],
+[
+29.5608,
+-92.3055
+],
+[
+29.5607,
+-92.3056
+],
+[
+29.5604,
+-92.3054
+],
+[
+29.5604,
+-92.305
+],
+[
+29.5601,
+-92.3045
+],
+[
+29.5575,
+-92.3047
+],
+[
+29.5576,
+-92.3083
+],
+[
+29.561,
+-92.3081
+],
+[
+29.5667,
+-92.3064
+],
+[
+29.5669,
+-92.3033
+]
+]
+],
+"cancelled": false,
+"dates": [],
+"height": null,
+"id": "usace-public-notice-mvn-2026-00521-SGG-tempory-laydown",
+"kind": "USACE_PUBLIC_NOTICE",
+"launches": [
+{
+"id": "collection-starbase-la-construction",
+"title": "Starbase, La"
+}
+],
+"markers": [
+[
+29.562361,
+-92.305834
+]
+],
+"name": "MVN-2026-00521-SGG Temporary Laydown",
+"page": "https://space-notices.com/notice/usace-public-notice-mvn-2026-00521-SGG-tempory-laydown",
+"raw": null,
+"reason": "Temporary Laydown",
+"source": {
+"link": "https://www.mvn.usace.army.mil/Portals/56/docs/regulatory/publicnotices/2026-00521-SGG_PNall_.pdf?ver=ihsLP-VR1AakGX-TIwHJRA%3d%3d",
+"name": "US Army Corps of Engineers"
+},
+"updated": "2026-12-29T20:13:03.874Z"
+},
+{
+"areas": [],
+"cancelled": false,
+"dates": [],
+"height": null,
+"id": "usace-public-notice-mvn-2026-00521-SGG-turn-around-basin",
+"kind": "USACE_PUBLIC_NOTICE",
+"launches": [
+{
+"id": "collection-starbase-la-construction",
+"title": "Starbase, La"
+}
+],
+"markers": [
+[
+29.568129,
+-92.430717
+]
+],
+"name": "MVN-2026-00521-SGG Turn Around Basin",
+"page": "https://space-notices.com/notice/usace-public-notice-mvn-2026-00521-SGG-turn-around-basin",
+"raw": null,
+"reason": "Turn Around Basin",
+"source": {
+"link": "https://www.mvn.usace.army.mil/Portals/56/docs/regulatory/publicnotices/2026-00521-SGG_PNall_.pdf?ver=ihsLP-VR1AakGX-TIwHJRA%3d%3d",
+"name": "US Army Corps of Engineers"
+},
+"updated": "2026-12-29T20:52:36.154Z"
+},
+{
+"areas": [
+[
+[
+29.5942,
+-92.4461
+],
+[
+29.5926,
+-92.4459
+],
+[
+29.5923,
+-92.4482
+],
+[
+29.594,
+-92.4484
+],
+[
+29.5942,
+-92.4461
+]
+],
+[
+[
+29.5944,
+-92.4461
+],
+[
+29.5942,
+-92.4459
+],
+[
+29.5944,
+-92.4456
+],
+[
+29.5939,
+-92.4443
+],
+[
+29.5926,
+-92.4442
+],
+[
+29.592,
+-92.444
+],
+[
+29.5919,
+-92.444
+],
+[
+29.5923,
+-92.4459
+],
+[
+29.5944,
+-92.4461
+]
+]
+],
+"cancelled": false,
+"dates": [],
+"height": null,
+"id": "usace-public-notice-mvn-2026-00521-SGG-west-wharf",
+"kind": "USACE_PUBLIC_NOTICE",
+"launches": [
+{
+"id": "collection-starbase-la-construction",
+"title": "Starbase, La"
+}
+],
+"markers": [
+[
+29.593261,
+-92.447213
+]
+],
+"name": "MVN-2026-00521-SGG West Wharf",
+"page": "https://space-notices.com/notice/usace-public-notice-mvn-2026-00521-SGG-west-wharf",
+"raw": null,
+"reason": "West Wharf",
+"source": {
+"link": "https://www.mvn.usace.army.mil/Portals/56/docs/regulatory/publicnotices/2026-00521-SGG_PNall_.pdf?ver=ihsLP-VR1AakGX-TIwHJRA%3d%3d",
+"name": "US Army Corps of Engineers"
+},
+"updated": "2026-12-29T20:29:07.446Z"
+}
+],
+"pending": 9,
 "source": "space-notices.com",
 "source_url": "https://space-notices.com",
-"total_known": 4423
+"total_known": 4431
 }
