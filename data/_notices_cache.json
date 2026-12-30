@@ -121567,6 +121567,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/nav-warning-HYDROPAC%203668%2F26": {
+"gone": "2026-12-30",
 "lastmod": "2026-12-10T14:56:18.202Z",
 "link_seen": [
 "launch-kinetica-1-2-satellites"
@@ -122794,6 +122795,7 @@
 "via": "backfill"
 },
 "https://space-notices.com/notice/nav-warning-HYDROPAC%203706%2F26": {
+"gone": "2026-12-30",
 "lastmod": "2026-12-14T16:18:33.296Z",
 "link_seen": [
 "launch-kinetica-1-2-satellites"
@@ -250079,6 +250081,7 @@
 "via": "backfill"
 },
 "https://space-notices.com/notice/notam-AYPM-A1837%2F26": {
+"gone": "2026-12-30",
 "lastmod": "2026-12-11T01:13:42.795Z",
 "link_seen": [
 "launch-kinetica-1-2-satellites"
@@ -250138,6 +250141,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-AYPM-A1892%2F26": {
+"gone": "2026-12-30",
 "lastmod": "2026-12-11T04:44:14.579Z",
 "link_seen": [
 "launch-kinetica-1-2-satellites"
@@ -250197,6 +250201,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-AYPM-A1901%2F26": {
+"gone": "2026-12-30",
 "lastmod": "2026-12-14T22:12:43.299Z",
 "link_seen": [
 "launch-kinetica-1-2-satellites"
@@ -250256,6 +250261,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-AYPM-A1933%2F26": {
+"gone": "2026-12-30",
 "lastmod": "2026-12-14T22:12:35.948Z",
 "link_seen": [
 "launch-kinetica-1-2-satellites"
@@ -286437,6 +286443,77 @@
 },
 "via": "sitemap"
 },
+"https://space-notices.com/notice/notam-NTTT-A1691%2F26": {
+"lastmod": "2026-12-30T03:28:06.009Z",
+"link_seen": [
+"launch-f9-ussf-494"
+],
+"notice": {
+"areas": [
+[
+[
+-30.0,
+-121.8833
+],
+[
+-27.9833,
+-122.7333
+],
+[
+-27.15,
+-120.7167
+],
+[
+-28.7167,
+-120.0
+],
+[
+-30.0,
+-120.0
+],
+[
+-30.0,
+-121.8833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-01T07:17:00.000Z",
+"start": "2027-01-01T02:39:00.000Z"
+},
+{
+"end": "2027-01-02T07:04:00.000Z",
+"start": "2027-01-02T02:26:00.000Z"
+},
+{
+"end": "2027-01-03T06:50:00.000Z",
+"start": "2027-01-03T02:12:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-NTTT-A1691/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-ussf-494",
+"title": "USSF-494"
+}
+],
+"markers": [],
+"name": "A1691/26",
+"page": "https://space-notices.com/notice/notam-NTTT-A1691%2F26",
+"raw": "A1691/26 NOTAMN\r\nQ) NTTT/QRDCA/IV/BO/W/000/999/2843S12112W110\r\nA) NTTT\r\nB) 2701010239 C) 2701030650\r\nD) JAN 01 0239-0717\r\nJAN 02 0226-0704\r\nJAN 03 0212-0650\r\nE) TEMPORARY DANGER AREA DUE TO SPACE DEBRIS RETURN OF SPACEX R-9\r\nIN TAHITI FIR WITHIN AN AREA BOUNDED BY FOLLOWING POINTS:\r\n3000S 12153W, 2759S 12244W, 2709S 12043W, 2843S 12000W, \r\n3000S 12000W, 3000S 12153W\r\nTHIS ACTIVITY ALSO IMPACTS THE FOLLOWING FIR : SCIZ\r\nTHE FRENCH VERSION OF THIS NOTAM IS C3272/26.\r\nF) SFC G) UNL",
+"reason": "TEMPORARY DANGER AREA DUE TO SPACE DEBRIS RETURN OF SPACEX R-9",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83642405",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-30T03:28:06.009Z"
+},
+"via": "sitemap"
+},
 "https://space-notices.com/notice/notam-NZZC-B4420%2F26": {
 "gone": "2026-09-26",
 "lastmod": "2026-09-06T00:57:03.240Z",
@@ -297051,6 +297128,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-RJJJ-P6145%2F26": {
+"gone": "2026-12-30",
 "lastmod": "2026-12-10T14:56:54.415Z",
 "link_seen": [
 "launch-kinetica-1-2-satellites"
@@ -297498,6 +297576,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-RJJJ-P6363%2F26": {
+"gone": "2026-12-30",
 "lastmod": "2026-12-18T14:38:58.163Z",
 "link_seen": [
 "launch-kinetica-1-2-satellites"
@@ -397651,6 +397730,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZSHA-A6472%2F26": {
+"gone": "2026-12-30",
 "lastmod": "2026-12-10T14:53:35.821Z",
 "link_seen": [
 "launch-kinetica-1-2-satellites"
@@ -397710,6 +397790,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZSHA-A6505%2F26": {
+"gone": "2026-12-30",
 "lastmod": "2026-12-14T03:01:06.559Z",
 "link_seen": [
 "launch-kinetica-1-2-satellites"
@@ -411562,6 +411643,42 @@
 "name": "City of Starbase"
 },
 "updated": "2026-11-24T18:17:30.784Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/starbase-road-delay-a8d74636-86b7-49b2-9bba-4b90cb8bce46": {
+"lastmod": "2026-12-30T06:32:30.984Z",
+"link_seen": [
+"collection-starbase-tx-construction-testing"
+],
+"notice": {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-30T10:00:00.000Z",
+"start": "2026-12-30T05:59:00.000Z"
+}
+],
+"height": null,
+"id": "starbase-road-delay-a8d74636-86b7-49b2-9bba-4b90cb8bce46",
+"kind": "ROAD_DELAY",
+"launches": [
+{
+"id": "collection-starbase-tx-construction-testing",
+"title": "Starbase, Tx"
+}
+],
+"markers": [],
+"name": "Dec 30 Production -> Pad",
+"page": "https://space-notices.com/notice/starbase-road-delay-a8d74636-86b7-49b2-9bba-4b90cb8bce46",
+"raw": "Description: Production to Pad\nDate: December 29 11:59 PM to December 30 4:00 AM",
+"reason": "Production to Pad",
+"source": {
+"link": "https://www.starbase.texas.gov/beach-road-access",
+"name": "City of Starbase"
+},
+"updated": "2026-12-30T06:32:30.984Z"
 },
 "via": "sitemap"
 },
