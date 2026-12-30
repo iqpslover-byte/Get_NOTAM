@@ -1,5 +1,5 @@
 {
-"count": 3264,
+"count": 3265,
 "notices": [
 {
 "areas": [
@@ -306078,7 +306078,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-12-28T08:13:00.000Z",
@@ -306127,7 +306127,7 @@
 "link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=P&msgSqncNumber=3814&createdOn=26&category=14&output=html",
 "name": "US National Geospatial-Intelligence Agency"
 },
-"updated": "2026-12-23T04:52:27.438Z"
+"updated": "2026-12-30T01:49:21.524Z"
 },
 {
 "areas": [
@@ -312007,6 +312007,94 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-26T18:40:05.059Z"
+},
+{
+"areas": [
+[
+[
+-27.9833,
+-122.7333
+],
+[
+-27.15,
+-120.7167
+],
+[
+-38.35,
+-115.0667
+],
+[
+-49.15,
+-107.3667
+],
+[
+-59.15,
+-95.5667
+],
+[
+-59.9667,
+-99.0833
+],
+[
+-44.5667,
+-114.2167
+],
+[
+-27.9833,
+-122.7333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-04T06:36:00.000Z",
+"start": "2027-01-04T01:58:00.000Z"
+},
+{
+"end": "2027-01-05T06:22:00.000Z",
+"start": "2027-01-05T01:44:00.000Z"
+},
+{
+"end": "2027-01-06T06:08:00.000Z",
+"start": "2027-01-06T01:30:00.000Z"
+},
+{
+"end": "2027-01-07T05:54:00.000Z",
+"start": "2027-01-07T01:16:00.000Z"
+},
+{
+"end": "2027-01-08T05:40:00.000Z",
+"start": "2027-01-08T01:02:00.000Z"
+},
+{
+"end": "2027-01-09T05:27:00.000Z",
+"start": "2027-01-09T00:49:00.000Z"
+},
+{
+"end": "2027-01-10T05:13:00.000Z",
+"start": "2027-01-10T00:35:00.000Z"
+}
+],
+"height": null,
+"id": "nav-warning-HYDROPAC 3877/26",
+"kind": "NAVWARNING",
+"launches": [
+{
+"id": "launch-f9-ussf-494",
+"title": "USSF-494"
+}
+],
+"markers": [],
+"name": "HYDROPAC 3877/26",
+"page": "https://space-notices.com/notice/nav-warning-HYDROPAC%203877%2F26",
+"raw": "300144Z DEC 26\nHYDROPAC 3877/26.\nSOUTH PACIFIC.\n1. HAZARDOUS OPERATIONS, SPACE DEBRIS\n   040158Z TO 040636Z, 050144Z TO 050622Z,\n   060130Z TO 060608Z, 070116Z TO 070554Z,\n   080102Z TO 080540Z, 090049Z TO 090527Z\n   AND 100035Z TO 100513Z JAN 27\n   IN AREA BOUND BY\n   27-59.00S 122-44.00W, 27-09.00S 120-43.00W,\n   38-21.00S 115-04.00W, 49-09.00S 107-22.00W,\n   59-09.00S 095-34.00W, 59-58.00S 099-05.00W,\n   44-34.00S 114-13.00W.\n2. CANCEL HYDROPAC 3814/26.\n3. CANCEL THIS MSG 100613Z JAN 27.\n",
+"reason": "HAZARDOUS OPERATIONS, SPACE DEBRIS",
+"source": {
+"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=P&msgSqncNumber=3877&createdOn=26&category=14&output=html",
+"name": "US National Geospatial-Intelligence Agency"
+},
+"updated": "2026-12-30T01:49:13.025Z"
 },
 {
 "areas": [
