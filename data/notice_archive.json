@@ -1,5 +1,5 @@
 {
-"count": 3216,
+"count": 3218,
 "notices": [
 {
 "areas": [
@@ -301844,39 +301844,6 @@
 "updated": "2026-12-24T18:26:05.519Z"
 },
 {
-"areas": [],
-"cancelled": false,
-"dates": [
-{
-"end": "2027-01-04T04:54:00.000Z",
-"start": "2027-01-04T00:11:00.000Z"
-},
-{
-"end": "2027-01-05T04:40:00.000Z",
-"start": "2027-01-04T23:57:00.000Z"
-}
-],
-"height": null,
-"id": "infopage-faa-operations-advisory-spacex-r-9",
-"kind": "INFOPAGE",
-"launches": [
-{
-"id": "launch-f9-ussf-494",
-"title": "USSF-494"
-}
-],
-"markers": [],
-"name": "FAA Operations Advisory",
-"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-r-9",
-"raw": "SPACEX R-9, VANDENBERG SFB, CA\nPRIMARY:\t01/04/27\t0011Z-0454Z\nBACKUP:\t\t01/04/27\t2357Z-0440Z",
-"reason": "SPACEX R-9, VANDENBERG SFB, CA",
-"source": {
-"link": "https://www.fly.faa.gov/adv/adv_spt",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-30T17:16:44.956Z"
-},
-{
 "areas": [
 [
 [
@@ -307373,6 +307340,39 @@
 "updated": "2026-12-30T14:30:11.694Z"
 },
 {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-09T03:45:00.000Z",
+"start": "2027-01-08T23:02:00.000Z"
+},
+{
+"end": "2027-01-10T03:31:00.000Z",
+"start": "2027-01-09T22:48:00.000Z"
+}
+],
+"height": null,
+"id": "infopage-faa-operations-advisory-spacex-r-9",
+"kind": "INFOPAGE",
+"launches": [
+{
+"id": "launch-f9-ussf-494",
+"title": "USSF-494"
+}
+],
+"markers": [],
+"name": "FAA Operations Advisory",
+"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-r-9",
+"raw": "SPACEX R-9, VANDENBERG SFB, CA\nPRIMARY:\t01/08/27\t2302Z-0345Z\nBACKUP:\t\t01/09/27\t2248Z-0331Z",
+"reason": "SPACEX R-9, VANDENBERG SFB, CA",
+"source": {
+"link": "https://www.fly.faa.gov/adv/adv_spt",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-31T14:42:43.335Z"
+},
+{
 "areas": [
 [
 [
@@ -307662,8 +307662,8 @@
 "kind": "INFOPAGE",
 "launches": [
 {
-"id": "other-virgin-galactic-a01",
-"title": "A01"
+"id": "other-virgin-galactic-a02",
+"title": "A02"
 }
 ],
 "markers": [],
@@ -307676,6 +307676,39 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-30T17:31:52.287Z"
+},
+{
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-09T21:00:00.000Z",
+"start": "2027-01-09T16:00:00.000Z"
+},
+{
+"end": "2027-01-10T21:00:00.000Z",
+"start": "2027-01-10T16:00:00.000Z"
+}
+],
+"height": null,
+"id": "infopage-faa-operations-advisory-virgin-galactic-a02",
+"kind": "INFOPAGE",
+"launches": [
+{
+"id": "other-virgin-galactic-a02",
+"title": "A02"
+}
+],
+"markers": [],
+"name": "FAA Operations Advisory",
+"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-virgin-galactic-a02",
+"raw": "VIRGIN GALACTIC A02, SPACEPORT AMERICA, NM\nPRIMARY: \t01/09/27 \t1600Z-2100Z\nBACKUP: \t01/10/27 \t1600Z-2100Z",
+"reason": "VIRGIN GALACTIC A02, SPACEPORT AMERICA, NM",
+"source": {
+"link": "https://www.fly.faa.gov/adv/adv_spt",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-31T14:50:46.836Z"
 },
 {
 "areas": [
@@ -307728,6 +307761,39 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-22T04:46:09.398Z"
+},
+{
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-12T07:01:00.000Z",
+"start": "2027-01-12T02:18:00.000Z"
+},
+{
+"end": "2027-01-13T06:47:00.000Z",
+"start": "2027-01-13T02:04:00.000Z"
+}
+],
+"height": null,
+"id": "infopage-faa-operations-advisory-spacex-r10",
+"kind": "INFOPAGE",
+"launches": [
+{
+"id": "launch-f9-ussf-xxx-r-10",
+"title": "USSF-xxx (\"R-10\")"
+}
+],
+"markers": [],
+"name": "FAA Operations Advisory",
+"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-r10",
+"raw": "SPACEX R10, VANDENBERG SFB, CA\nPRIMARY:\t01/12/27\t0218Z-0701Z\nBACKUP:\t\t01/13/27\t0204Z-0647Z",
+"reason": "SPACEX R10, VANDENBERG SFB, CA",
+"source": {
+"link": "https://www.fly.faa.gov/adv/adv_spt",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-31T14:42:43.491Z"
 },
 {
 "areas": [],
