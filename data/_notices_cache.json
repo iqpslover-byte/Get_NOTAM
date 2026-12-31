@@ -15979,6 +15979,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/bnm-CGD-SW%20BNM%209165-26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-09T18:28:11.950Z",
 "link_seen": [
 "launch-f9-ussf-491"
@@ -17117,6 +17118,237 @@
 "name": "US Coast Guard"
 },
 "updated": "2026-12-24T20:52:19.049Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/bnm-CGD-SW%20BNM%209171-26": {
+"lastmod": "2026-12-31T02:00:26.236Z",
+"link_seen": [
+"launch-f9-ussf-xxx-r-10"
+],
+"notice": {
+"areas": [
+[
+[
+29.033333,
+-117.983333
+],
+[
+29.25,
+-118.033333
+],
+[
+29.4,
+-118.133333
+],
+[
+29.583333,
+-118.2
+],
+[
+29.866667,
+-117.9
+],
+[
+29.8,
+-117.65
+],
+[
+29.6,
+-117.266667
+],
+[
+28.833333,
+-117.316667
+],
+[
+28.25,
+-117.316667
+],
+[
+28.266667,
+-117.35
+],
+[
+28.833333,
+-117.816667
+],
+[
+29.033333,
+-117.983333
+]
+],
+[
+[
+30.766667,
+-118.25
+],
+[
+31.383333,
+-118.783333
+],
+[
+30.433333,
+-118.516667
+],
+[
+29.583333,
+-118.2
+],
+[
+29.866667,
+-117.9
+],
+[
+29.8,
+-117.65
+],
+[
+30.766667,
+-118.25
+]
+],
+[
+[
+32.083333,
+-119.133333
+],
+[
+32.5,
+-119.3
+],
+[
+33.25,
+-119.633333
+],
+[
+34.2,
+-120.1
+],
+[
+34.516667,
+-120.3
+],
+[
+34.666667,
+-120.633333
+],
+[
+34.6,
+-120.65
+],
+[
+34.45,
+-120.616667
+],
+[
+34.316667,
+-120.566667
+],
+[
+32.083333,
+-119.15
+],
+[
+32.083333,
+-119.133333
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2026-12-29T06:17:00.000Z",
+"start": "2026-12-29T01:34:00.000Z"
+},
+{
+"end": "2026-12-30T06:03:00.000Z",
+"start": "2026-12-30T01:20:00.000Z"
+},
+{
+"end": "2026-12-31T05:49:00.000Z",
+"start": "2026-12-31T01:06:00.000Z"
+},
+{
+"end": "2027-01-01T05:35:00.000Z",
+"start": "2027-01-01T00:52:00.000Z"
+},
+{
+"end": "2027-01-02T05:22:00.000Z",
+"start": "2027-01-02T00:39:00.000Z"
+},
+{
+"end": "2027-01-03T05:08:00.000Z",
+"start": "2027-01-03T00:25:00.000Z"
+},
+{
+"end": "2027-01-04T04:54:00.000Z",
+"start": "2027-01-04T00:11:00.000Z"
+},
+{
+"end": "2027-01-05T04:40:00.000Z",
+"start": "2027-01-04T23:57:00.000Z"
+},
+{
+"end": "2027-01-06T04:26:00.000Z",
+"start": "2027-01-05T23:43:00.000Z"
+},
+{
+"end": "2027-01-07T04:12:00.000Z",
+"start": "2027-01-06T23:29:00.000Z"
+},
+{
+"end": "2027-01-08T03:58:00.000Z",
+"start": "2027-01-07T23:15:00.000Z"
+},
+{
+"end": "2027-01-09T03:45:00.000Z",
+"start": "2027-01-08T23:02:00.000Z"
+},
+{
+"end": "2027-01-10T03:31:00.000Z",
+"start": "2027-01-09T22:48:00.000Z"
+},
+{
+"end": "2027-01-11T03:17:00.000Z",
+"start": "2027-01-10T22:34:00.000Z"
+},
+{
+"end": "2027-01-12T03:03:00.000Z",
+"start": "2027-01-11T22:20:00.000Z"
+},
+{
+"end": "2027-01-13T02:49:00.000Z",
+"start": "2027-01-12T22:06:00.000Z"
+},
+{
+"end": "2027-01-14T02:35:00.000Z",
+"start": "2027-01-13T21:52:00.000Z"
+},
+{
+"end": "2027-01-15T02:21:00.000Z",
+"start": "2027-01-14T21:38:00.000Z"
+}
+],
+"height": null,
+"id": "bnm-CGD-SW BNM 9171-26",
+"kind": "BNM",
+"launches": [
+{
+"id": "launch-f9-ussf-xxx-r-10",
+"title": "USSF-xxx (\"R-10\")"
+}
+],
+"markers": [],
+"name": "CGD-SW BNM 9171-26",
+"page": "https://space-notices.com/notice/bnm-CGD-SW%20BNM%209171-26",
+"raw": "Launch Hazard Area\nMission: SpaceX R-9 Launch Operations\nMessage Id: CGD-SW BNM 9171-26\n\n\n29/0134 DEC 26 to 29/0617 DEC 26. \n30/0120 DEC 26 to 30/0603 DEC 26. \n31/0106 DEC 26 to 31/0549 DEC 26. \n01/0052 JAN 27 to 01/0535 JAN 27. \n02/0039 JAN 27 to 02/0522 JAN 27. \n03/0025 JAN 27 to 03/0508 JAN 27. \n04/0011 JAN 27 to 04/0454 JAN 27. \n04/2357 JAN 27 to 05/0440 JAN 27. \n05/2343 JAN 27 to 06/0426 JAN 27. \n06/2329 JAN 27 to 07/0412 JAN 27. \n07/2315 JAN 27 to 08/0358 JAN 27. \n08/2302 JAN 27 to 09/0345 JAN 27. \n09/2248 JAN 27 to 10/0331 JAN 27. \n10/2234 JAN 27 to 11/0317 JAN 27. \n11/2220 JAN 27 to 12/0303 JAN 27. \n12/2206 JAN 27 to 13/0249 JAN 27. \n13/2152 JAN 27 to 14/0235 JAN 27. \n14/2138 JAN 27 to 15/0221 JAN 27. \n(All times in Zulu unless otherwise noted.)\n\n\n",
+"reason": "Launch Hazard Area - SpaceX R-9 Launch Operations",
+"source": {
+"link": "https://www.navcen.uscg.gov/chart",
+"name": "US Coast Guard"
+},
+"updated": "2026-12-31T02:00:26.236Z"
 },
 "via": "sitemap"
 },
@@ -19251,6 +19483,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-cadenaois-advisory-2928": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-10T14:55:12.475Z",
 "link_seen": [
 "launch-f9-ussf-491"
@@ -19392,6 +19625,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-cadenaois-advisory-2935": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-09T13:36:50.796Z",
 "link_seen": [
 "launch-f9-ussf-491"
@@ -20640,6 +20874,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-r-8": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-10T22:26:36.406Z",
 "link_seen": [
 "launch-f9-ussf-491"
@@ -35682,6 +35917,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/lnm-60117": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-09T18:00:47.740Z",
 "link_seen": [
 "launch-f9-ussf-491"
@@ -37008,7 +37244,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/lnm-60824": {
-"lastmod": "2026-12-21T18:00:34.376Z",
+"lastmod": "2026-12-31T00:08:36.179Z",
 "link_seen": [
 "launch-f9-ussf-494"
 ],
@@ -37144,32 +37380,36 @@
 "cancelled": false,
 "dates": [
 {
-"end": "2026-12-28T06:12:00.000Z",
+"end": "2026-12-28T06:11:00.000Z",
 "start": "2026-12-28T01:48:00.000Z"
 },
 {
-"end": "2026-12-29T05:58:00.000Z",
+"end": "2026-12-29T05:57:00.000Z",
 "start": "2026-12-29T01:34:00.000Z"
 },
 {
-"end": "2026-12-30T05:44:00.000Z",
+"end": "2026-12-30T05:43:00.000Z",
 "start": "2026-12-30T01:20:00.000Z"
 },
 {
-"end": "2026-12-31T05:30:00.000Z",
+"end": "2026-12-31T05:29:00.000Z",
 "start": "2026-12-31T01:06:00.000Z"
 },
 {
-"end": "2027-01-01T05:16:00.000Z",
+"end": "2027-01-01T05:15:00.000Z",
 "start": "2027-01-01T00:52:00.000Z"
 },
 {
-"end": "2027-01-02T05:03:00.000Z",
+"end": "2027-01-02T05:02:00.000Z",
 "start": "2027-01-02T00:39:00.000Z"
 },
 {
-"end": "2027-01-03T04:49:00.000Z",
+"end": "2027-01-03T04:48:00.000Z",
 "start": "2027-01-03T00:25:00.000Z"
+},
+{
+"end": "2027-01-04T04:34:00.000Z",
+"start": "2027-01-04T00:11:00.000Z"
 }
 ],
 "height": null,
@@ -37184,13 +37424,13 @@
 "markers": [],
 "name": "60824",
 "page": "https://space-notices.com/notice/lnm-60824",
-"raw": "Hazardous operations will be conducted for Space X, Starlink R-9 Launch Operations. Hazardous operation areas are bounded by the following coordinates and times:\nHazard Area A: \n32.08333333N, -119.13333333W\n32.5N, -119.3W\n33.25N, -119.63333333W\n34.2N, -120.1W\n34.51666667N, -120.3W\n34.66666667N, -120.63333333W\n34.6N, -120.65W\n34.45N, -120.61666667W\n34.31666667N, -120.56666667W\n32.08333333N, -119.15W (TO BEGINNING)\n\nHazard Times:             \n280148Z DEC TO 280611Z DEC 2026---- (PRIMARY) \n290134Z DEC TO 290557Z DEC 2026---- (BACKUP DAY) \n300120Z DEC TO 300543Z DEC 2026---- (BACKUP DAY) \n310106Z DEC TO 310529Z DEC 2026---- (BACKUP DAY) \n010052Z JAN TO 010515Z JAN 2027---- (BACKUP DAY) \n020039Z JAN TO 020502Z JAN 2027---- (BACKUP DAY) \n030025Z JAN TO 030448Z JAN 2027---- (BACKUP DAY) \n\nHazard Area B:\n30.76666667N, -118.25W\n31.38333333N, -118.78333333W\n30.43333333N, -118.51666667W\n29.58333333N, -118.2W\n29.86666667N, -117.9W\n29.8N, -117.65W (TO BEGINNING)\n \nHazard Times:                        \n280148Z DEC TO 280612Z DEC 2026---- (PRIMARY) \n290134Z DEC TO 290558Z DEC 2026---- (BACKUP DAY) \n300120Z DEC TO 300544Z DEC 2026---- (BACKUP DAY) \n310106Z DEC TO 310530Z DEC 2026---- (BACKUP DAY) \n010052Z JAN TO 010516Z JAN 2027---- (BACKUP DAY) \n020039Z JAN TO 020503Z JAN 2027---- (BACKUP DAY) \n030025Z JAN TO 030449Z JAN 2027---- (BACKUP DAY) \n     \nHazard Area C:\n29.03333333N, -117.98333333W\n29.25N, -118.03333333W\n29.4N, -118.13333333W\n29.58333333N, -118.2W\n29.86666667N, -117.9W\n29.8N, -117.65W\n29.6N, -117.26666667W\n28.83333333N, -117.31666667W\n28.25N, -117.31666667W\n28.26666667N, -117.35W\n28.83333333N, -117.81666667W (TO BEGINNING)\n\nHazard Times:             \n280148Z DEC TO 280631Z DEC 2026---- (PRIMARY) \n290134Z DEC TO 290617Z DEC 2026---- (BACKUP DAY) \n300120Z DEC TO 300603Z DEC 2026---- (BACKUP DAY) \n310106Z DEC TO 310549Z DEC 2026---- (BACKUP DAY) \n010052Z JAN TO 010535Z JAN 2027---- (BACKUP DAY) \n020039Z JAN TO 020522Z JAN 2027---- (BACKUP DAY) \n030025Z JAN TO 030508Z JAN 2027---- (BACKUP DAY) \n\nMariners are advised to remain clear of these areas for the duration of operations. For more details or comments contact Space X at regulatory@spacex.com or on VHF-FM Chan. 05, 06 or 16.",
+"raw": "Hazardous operations will be conducted for Space X, Starlink R-9 Launch Operations. Hazardous operation areas are bounded by the following coordinates and times:\nHazard Area A: \n32.08333333N, -119.13333333W\n32.5N, -119.3W\n33.25N, -119.63333333W\n34.2N, -120.1W\n34.51666667N, -120.3W\n34.66666667N, -120.63333333W\n34.6N, -120.65W\n34.45N, -120.61666667W\n34.31666667N, -120.56666667W\n32.08333333N, -119.15W (TO BEGINNING)\n\nHazard Times:             \n280148Z DEC TO 280611Z DEC 2026---- (PRIMARY) \n290134Z DEC TO 290557Z DEC 2026---- (BACKUP DAY) \n300120Z DEC TO 300543Z DEC 2026---- (BACKUP DAY) \n310106Z DEC TO 310529Z DEC 2026---- (BACKUP DAY) \n010052Z JAN TO 010515Z JAN 2027---- (BACKUP DAY) \n020039Z JAN TO 020502Z JAN 2027---- (BACKUP DAY) \n030025Z JAN TO 030448Z JAN 2027---- (BACKUP DAY) \n040011Z JAN TO 040434Z JAN 2027---- (PRIMARY) \n042357Z JAN TO 050420Z JAN 2027---- (BACKUP DAY) \n052343Z JAN TO 060406Z JAN 2027---- (BACKUP DAY) \n062329Z JAN TO 070352Z JAN 2027---- (BACKUP DAY) \n072315Z JAN TO 080338Z JAN 2027---- (BACKUP DAY) \n082302Z JAN TO 090325Z JAN 2027---- (PRIMARY) \n092248Z JAN TO 100311Z JAN 2027---- (BACKUP DAY) \n102234Z JAN TO 110257Z JAN 2027---- (BACKUP DAY) \n112220Z JAN TO 120243Z JAN 2027---- (BACKUP DAY) \n122206Z JAN TO 130229Z JAN 2027---- (BACKUP DAY) \n132152Z JAN TO 140215Z JAN 2027---- (BACKUP DAY) \n142138Z JAN TO 150201Z JAN 2027---- (BACKUP DAY) \n\nHazard Area B:\n30.76666667N, -118.25W\n31.38333333N, -118.78333333W\n30.43333333N, -118.51666667W\n29.58333333N, -118.2W\n29.86666667N, -117.9W\n29.8N, -117.65W (TO BEGINNING)\n \nHazard Times:                        \n280148Z DEC TO 280612Z DEC 2026---- (PRIMARY) \n290134Z DEC TO 290558Z DEC 2026---- (BACKUP DAY) \n300120Z DEC TO 300544Z DEC 2026---- (BACKUP DAY) \n310106Z DEC TO 310530Z DEC 2026---- (BACKUP DAY) \n010052Z JAN TO 010516Z JAN 2027---- (BACKUP DAY) \n020039Z JAN TO 020503Z JAN 2027---- (BACKUP DAY) \n030025Z JAN TO 030449Z JAN 2027---- (BACKUP DAY) \n040011Z JAN TO 040435Z JAN 2027---- (PRIMARY) \n042357Z JAN TO 050421Z JAN 2027---- (BACKUP DAY) \n052343Z JAN TO 060407Z JAN 2027---- (BACKUP DAY) \n062329Z JAN TO 070353Z JAN 2027---- (BACKUP DAY) \n072315Z JAN TO 080339Z JAN 2027---- (BACKUP DAY) \n082302Z JAN TO 090326Z JAN 2027---- (PRIMARY)  \n092248Z JAN TO 100312Z JAN 2027---- (BACKUP DAY) \n102234Z JAN TO 110258Z JAN 2027---- (BACKUP DAY) \n112220Z JAN TO 120244Z JAN 2027---- (BACKUP DAY) \n122206Z JAN TO 130230Z JAN 2027---- (BACKUP DAY) \n132152Z JAN TO 140216Z JAN 2027---- (BACKUP DAY) \n142138Z JAN TO 150202Z JAN 2027---- (BACKUP DAY) \n\nHazard Area C:\n29.03333333N, -117.98333333W\n29.25N, -118.03333333W\n29.4N, -118.13333333W\n29.58333333N, -118.2W\n29.86666667N, -117.9W\n29.8N, -117.65W\n29.6N, -117.26666667W\n28.83333333N, -117.31666667W\n28.25N, -117.31666667W\n28.26666667N, -117.35W\n28.83333333N, -117.81666667W (TO BEGINNING)\n\nHazard Times:             \n280148Z DEC TO 280631Z DEC 2026---- (PRIMARY) \n290134Z DEC TO 290617Z DEC 2026---- (BACKUP DAY) \n300120Z DEC TO 300603Z DEC 2026---- (BACKUP DAY) \n310106Z DEC TO 310549Z DEC 2026---- (BACKUP DAY) \n010052Z JAN TO 010535Z JAN 2027---- (BACKUP DAY) \n020039Z JAN TO 020522Z JAN 2027---- (BACKUP DAY) \n030025Z JAN TO 030508Z JAN 2027---- (BACKUP DAY) \n040011Z JAN TO 040454Z JAN 2027---- (PRIMARY) \n042357Z JAN TO 050440Z JAN 2027---- (BACKUP DAY) \n052343Z JAN TO 060426Z JAN 2027---- (BACKUP DAY) \n062329Z JAN TO 070412Z JAN 2027---- (BACKUP DAY) \n072315Z JAN TO 080358Z JAN 2027---- (BACKUP DAY) \n082302Z JAN TO 090345Z JAN 2027---- (PRIMARY) \n092248Z JAN TO 100331Z JAN 2027---- (BACKUP DAY) \n102234Z JAN TO 110317Z JAN 2027---- (BACKUP DAY) \n112220Z JAN TO 120303Z JAN 2027---- (BACKUP DAY) \n122206Z JAN TO 130249Z JAN 2027---- (BACKUP DAY) \n132152Z JAN TO 140235Z JAN 2027---- (BACKUP DAY) \n142138Z JAN TO 150221Z JAN 2027---- (BACKUP DAY) \n\nMariners are advised to remain clear of these areas for the duration of operations. For more details or comments contact Space X at regulatory@spacex.com or on VHF-FM Chan. 05, 06 or 16.",
 "reason": "Hazardous operations will be conducted for Space X, Starlink R-9 Launch Operations",
 "source": {
 "link": "https://www.navcen.uscg.gov/msi",
 "name": "US Coast Guard"
 },
-"updated": "2026-12-21T18:00:34.376Z"
+"updated": "2026-12-31T00:08:36.179Z"
 },
 "via": "sitemap"
 },
@@ -247748,6 +247988,7 @@
 "via": "backfill"
 },
 "https://space-notices.com/notice/nav-warning-NAVAREA%20XII%20880%2F26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-15T15:20:41.179Z",
 "link_seen": [
 "launch-f9-ussf-491"
@@ -270446,6 +270687,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-MMFR-B5591%2F26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-09T17:45:34.915Z",
 "link_seen": [
 "launch-f9-ussf-491"
@@ -285091,6 +285333,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NTTT-A1594%2F26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-09T19:09:38.185Z",
 "link_seen": [
 "launch-f9-ussf-491"
@@ -285358,6 +285601,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-NTTT-A1604%2F26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-11T19:35:36.455Z",
 "link_seen": [
 "launch-f9-ussf-491"
@@ -305377,6 +305621,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-SCIZ-R0246%2F26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-11T16:01:05.151Z",
 "link_seen": [
 "launch-f9-ussf-491"
@@ -305700,6 +305945,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-SCIZ-R0252%2F26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-14T14:56:05.280Z",
 "link_seen": [
 "launch-f9-ussf-491"
@@ -330494,6 +330740,105 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-22T04:46:09.398Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-YMMM-F5367%2F26": {
+"lastmod": "2026-12-31T01:24:40.354Z",
+"link_seen": [
+"launch-f9-amazon-leo-lf-05"
+],
+"notice": {
+"areas": [
+[
+[
+-41.2833,
+83.6167
+],
+[
+-47.35,
+100.3167
+],
+[
+-50.4667,
+120.1333
+],
+[
+-49.9167,
+141.0333
+],
+[
+-52.6333,
+140.0333
+],
+[
+-53.1167,
+119.0
+],
+[
+-50.0,
+99.1833
+],
+[
+-44.0,
+82.75
+],
+[
+-41.2833,
+83.6167
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-08T05:20:00.000Z",
+"start": "2027-01-08T02:14:00.000Z"
+},
+{
+"end": "2027-01-09T04:58:00.000Z",
+"start": "2027-01-09T01:52:00.000Z"
+},
+{
+"end": "2027-01-10T04:38:00.000Z",
+"start": "2027-01-10T01:31:00.000Z"
+},
+{
+"end": "2027-01-11T04:16:00.000Z",
+"start": "2027-01-11T01:10:00.000Z"
+},
+{
+"end": "2027-01-12T03:55:00.000Z",
+"start": "2027-01-12T00:48:00.000Z"
+},
+{
+"end": "2027-01-13T03:34:00.000Z",
+"start": "2027-01-13T00:27:00.000Z"
+},
+{
+"end": "2027-01-14T03:13:00.000Z",
+"start": "2027-01-14T00:06:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-YMMM-F5367/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-amazon-leo-lf-05",
+"title": "Amazon Leo (LF-05)"
+}
+],
+"markers": [],
+"name": "F5367/26",
+"page": "https://space-notices.com/notice/notam-YMMM-F5367%2F26",
+"raw": "F5367/26 NOTAMN\r\nQ) YMMM/QWMLW/IV/BO/W/000/999/4641S11157E999\r\nA) YMMM\r\nB) 2701080214 C) 2701140313\r\nD) 2701080214 TO 2701080520\r\n   2701090152 TO 2701090458\r\n   2701100131 TO 2701100438\r\n   2701110110 TO 2701110416\r\n   2701120048 TO 2701120355\r\n   2701130027 TO 2701130334\r\n   2701140006 TO 2701140313\r\nE) ROCKET LAUNCH WILL TAKE PLACE\r\nFLW RECEIVED FROM GOVERNMENT OF UNITED STATES OF AMERICA:\r\nHAZARDOUS OPS WILL BE CONDUCTED FOR ATMOSPHERIC RE-ENTRY AND\r\nSPLASHDOWN OF SPACEX KF-5 STAGE 2 WI THE FOLLOWING AREAS:\r\n4117S 08337E \r\n4721S 10019E \r\n5028S 12008E \r\n4955S 14102E \r\n5238S 14002E \r\n5307S 11900E \r\n5000S 09911E \r\n4400S 08245E TO BEGINNING\r\nF) SFC G) UNL",
+"reason": "ATMOSPHERIC RE-ENTRY AND SPLASHDOWN OF SPACEX KF-5 STAGE 2",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83653234",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-31T01:24:40.354Z"
 },
 "via": "sitemap"
 },
@@ -371532,6 +371877,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-12%2F272-26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-15T00:04:12.323Z",
 "link_seen": [
 "launch-f9-ussf-491"
@@ -371615,6 +371961,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-12%2F273-26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-15T00:04:00.876Z",
 "link_seen": [
 "launch-f9-ussf-491"
@@ -371674,6 +372021,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-12%2F287-26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-15T12:14:05.099Z",
 "link_seen": [
 "launch-f9-ussf-491"
@@ -371733,6 +372081,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-12%2F288-26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-15T12:14:11.993Z",
 "link_seen": [
 "launch-f9-ussf-491"
@@ -371816,6 +372165,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-12%2F293-26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-15T13:32:47.579Z",
 "link_seen": [
 "launch-f9-ussf-491"
@@ -371899,6 +372249,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-12%2F294-26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-15T13:32:45.127Z",
 "link_seen": [
 "launch-f9-ussf-491"
@@ -371958,6 +372309,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-12%2F322-26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-16T13:55:40.092Z",
 "link_seen": [
 "launch-f9-ussf-491"
@@ -372041,6 +372393,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZLA-12%2F324-26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-16T13:55:31.288Z",
 "link_seen": [
 "launch-f9-ussf-491"
