@@ -19351,6 +19351,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-cadenaois-advisory-2934": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-15T14:46:57.242Z",
 "link_seen": [
 "launch-haste-blizzard"
@@ -20021,6 +20022,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-faa-operations-advisory-rocket-lab-blizzard": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-14T20:34:36.035Z",
 "link_seen": [
 "launch-haste-blizzard"
@@ -20214,6 +20216,46 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-19T10:48:35.973Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-kf5": {
+"lastmod": "2026-12-30T18:44:43.122Z",
+"link_seen": [
+"launch-f9-amazon-leo-lf-05"
+],
+"notice": {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-08T03:06:00.000Z",
+"start": "2027-01-07T23:49:00.000Z"
+},
+{
+"end": "2027-01-09T02:44:00.000Z",
+"start": "2027-01-08T23:27:00.000Z"
+}
+],
+"height": null,
+"id": "infopage-faa-operations-advisory-spacex-kf5",
+"kind": "INFOPAGE",
+"launches": [
+{
+"id": "launch-f9-amazon-leo-lf-05",
+"title": "Amazon Leo (LF-05)"
+}
+],
+"markers": [],
+"name": "FAA Operations Advisory",
+"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-kf5",
+"raw": "SPACEX KF5, CAPE CANAAVERAL SFS, FL\nPRIMARY:\t01/07/27\t2349Z-0306Z\nBACKUP:\t\t01/08/27\t2327Z-0244Z",
+"reason": "SPACEX KF5, CAPE CANAVERAL SFS, FL",
+"source": {
+"link": "https://www.fly.faa.gov/adv/adv_spt",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-30T18:44:43.122Z"
 },
 "via": "sitemap"
 },
@@ -20638,7 +20680,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-r-9": {
-"lastmod": "2026-12-24T21:00:45.930Z",
+"lastmod": "2026-12-30T17:16:44.956Z",
 "link_seen": [
 "launch-f9-ussf-494"
 ],
@@ -20647,12 +20689,12 @@
 "cancelled": false,
 "dates": [
 {
-"end": "2026-12-30T06:03:00.000Z",
-"start": "2026-12-30T01:20:00.000Z"
+"end": "2027-01-04T04:54:00.000Z",
+"start": "2027-01-04T00:11:00.000Z"
 },
 {
-"end": "2026-12-31T05:49:00.000Z",
-"start": "2026-12-31T01:06:00.000Z"
+"end": "2027-01-05T04:40:00.000Z",
+"start": "2027-01-04T23:57:00.000Z"
 }
 ],
 "height": null,
@@ -20667,13 +20709,13 @@
 "markers": [],
 "name": "FAA Operations Advisory",
 "page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-r-9",
-"raw": "SPACEX R-9, VANDENBERG SFB, CA\nPRIMARY:\t12/30/26\t0120Z-0603Z\nBACKUP:\t\t12/31/26\t0106Z-0549Z",
+"raw": "SPACEX R-9, VANDENBERG SFB, CA\nPRIMARY:\t01/04/27\t0011Z-0454Z\nBACKUP:\t\t01/04/27\t2357Z-0440Z",
 "reason": "SPACEX R-9, VANDENBERG SFB, CA",
 "source": {
 "link": "https://www.fly.faa.gov/adv/adv_spt",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-24T21:00:45.930Z"
+"updated": "2026-12-30T17:16:44.956Z"
 },
 "via": "sitemap"
 },
@@ -20868,7 +20910,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-starlink-15-19": {
-"lastmod": "2026-12-24T21:00:40.484Z",
+"lastmod": "2026-12-30T17:16:43.427Z",
 "link_seen": [
 "launch-f9-starlink-15-19"
 ],
@@ -20879,6 +20921,10 @@
 {
 "end": "2027-01-02T22:21:00.000Z",
 "start": "2027-01-02T17:38:00.000Z"
+},
+{
+"end": "2027-01-03T22:11:00.000Z",
+"start": "2027-01-03T17:28:00.000Z"
 }
 ],
 "height": null,
@@ -20893,13 +20939,13 @@
 "markers": [],
 "name": "FAA Operations Advisory",
 "page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-starlink-15-19",
-"raw": "SPACEX STARLINK 15-19, VANDENBERG SFB, CA\nPRIMARY:\t01/02/27\t1738Z-2221Z",
+"raw": "SPACEX STARLINK 15-19, VANDENBERG SFB, CA\nPRIMARY:\t01/02/27\t1738Z-2221Z\nBACKUP:\t\t01/03/27\t1728Z-2211Z",
 "reason": "SPACEX STARLINK 15-19, VANDENBERG SFB, CA",
 "source": {
 "link": "https://www.fly.faa.gov/adv/adv_spt",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-24T21:00:40.484Z"
+"updated": "2026-12-30T17:16:43.427Z"
 },
 "via": "sitemap"
 },
@@ -21825,6 +21871,46 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-11-14T14:42:35.978Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/infopage-faa-operations-advisory-virgin-galactic-a01": {
+"lastmod": "2026-12-30T17:31:52.287Z",
+"link_seen": [
+"other-virgin-galactic-a01"
+],
+"notice": {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-09T21:00:00.000Z",
+"start": "2027-01-09T16:00:00.000Z"
+},
+{
+"end": "2027-01-10T21:00:00.000Z",
+"start": "2027-01-10T16:00:00.000Z"
+}
+],
+"height": null,
+"id": "infopage-faa-operations-advisory-virgin-galactic-a01",
+"kind": "INFOPAGE",
+"launches": [
+{
+"id": "other-virgin-galactic-a01",
+"title": "A01"
+}
+],
+"markers": [],
+"name": "FAA Operations Advisory",
+"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-virgin-galactic-a01",
+"raw": "VIRGIN GALACTIC A01, SPACEPORT AMERICA, NM\nPRIMARY:\t01/09/27\t1600Z-2100Z\nBACKUP:\t\t01/10/27\t1600Z-2100Z",
+"reason": "VIRGIN GALACTIC A01, SPACEPORT AMERICA, NM",
+"source": {
+"link": "https://www.fly.faa.gov/adv/adv_spt",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-30T17:31:52.287Z"
 },
 "via": "sitemap"
 },
@@ -34292,6 +34378,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/lnm-59425": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-14T18:46:26.621Z",
 "link_seen": [
 "launch-haste-blizzard"
@@ -34371,6 +34458,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/lnm-59426": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-14T18:46:33.695Z",
 "link_seen": [
 "launch-haste-blizzard"
@@ -34430,6 +34518,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/lnm-59427": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-14T18:46:44.708Z",
 "link_seen": [
 "launch-haste-blizzard"
@@ -34489,6 +34578,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/lnm-59435": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-06T00:06:09.910Z",
 "link_seen": [
 "launch-haste-blizzard"
@@ -125319,7 +125409,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/nav-warning-HYDROPAC%203877%2F26": {
-"lastmod": "2026-12-30T01:49:13.025Z",
+"lastmod": "2026-12-30T21:28:48.014Z",
 "link_seen": [
 "launch-f9-ussf-494"
 ],
@@ -125409,7 +125499,7 @@
 "link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=P&msgSqncNumber=3877&createdOn=26&category=14&output=html",
 "name": "US National Geospatial-Intelligence Agency"
 },
-"updated": "2026-12-30T01:49:13.025Z"
+"updated": "2026-12-30T21:28:48.014Z"
 },
 "via": "sitemap"
 },
@@ -153038,6 +153128,7 @@
 "via": "backfill"
 },
 "https://space-notices.com/notice/nav-warning-NAVAREA%20IV%201194%2F26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-11T23:33:30.631Z",
 "notice": {
 "areas": [
@@ -166877,6 +166968,7 @@
 "via": "backfill"
 },
 "https://space-notices.com/notice/nav-warning-NAVAREA%20IV%202009%2F26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-11T23:33:24.946Z",
 "notice": {
 "areas": [
@@ -272172,7 +272264,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-MMFR-B6177%2F26": {
-"lastmod": "2026-12-24T16:17:04.884Z",
+"lastmod": "2026-12-30T19:25:42.184Z",
 "link_seen": [
 "launch-f9-ussf-494"
 ],
@@ -272233,7 +272325,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-12-28T06:31:00.000Z",
@@ -272282,7 +272374,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83591835",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-24T16:17:04.884Z"
+"updated": "2026-12-30T19:25:42.184Z"
 },
 "via": "sitemap"
 },
@@ -272509,6 +272601,117 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-28T20:02:04.733Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-MMFR-B6334%2F26": {
+"lastmod": "2026-12-30T19:25:34.598Z",
+"link_seen": [
+"launch-f9-ussf-494"
+],
+"notice": {
+"areas": [
+[
+[
+31.6333,
+-119.05
+],
+[
+31.7333,
+-118.8333
+],
+[
+29.8,
+-117.65
+],
+[
+29.6,
+-117.2667
+],
+[
+28.8333,
+-117.3167
+],
+[
+28.25,
+-117.3167
+],
+[
+28.2333,
+-117.3333
+],
+[
+28.8333,
+-117.8167
+],
+[
+29.0333,
+-117.9833
+],
+[
+29.25,
+-118.0333
+],
+[
+29.4,
+-118.1333
+],
+[
+29.5833,
+-118.2
+],
+[
+31.6333,
+-119.05
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-04T04:54:00.000Z",
+"start": "2027-01-04T00:11:00.000Z"
+},
+{
+"end": "2027-01-05T04:40:00.000Z",
+"start": "2027-01-04T23:57:00.000Z"
+},
+{
+"end": "2027-01-06T04:26:00.000Z",
+"start": "2027-01-05T23:43:00.000Z"
+},
+{
+"end": "2027-01-07T04:12:00.000Z",
+"start": "2027-01-06T23:29:00.000Z"
+},
+{
+"end": "2027-01-08T03:58:00.000Z",
+"start": "2027-01-07T23:15:00.000Z"
+},
+{
+"end": "2027-01-10T03:31:00.000Z",
+"start": "2027-01-09T22:48:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-MMFR-B6334/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-ussf-494",
+"title": "USSF-494"
+}
+],
+"markers": [],
+"name": "B6334/26",
+"page": "https://space-notices.com/notice/notam-MMFR-B6334%2F26",
+"raw": "B6334/26 NOTAMR B6177/26\r\r\nQ) MMFR/QRDCA/IV/BO/W/000/999/\r\r\nA) MMFR\r\r\nB) 2701040011\r\r\nC) 2701100331\r\r\nD) 04 0011-0454 2357-0440, 05 2343-0426, 06 2329-0412, 07 2315-0358, 08\r\r\n   2302-0345, 09 2248-0331\r\r\nE) DANGEROUS AREA FOR REENTRY OF ROCKET SPACEX R-9 STAGE 1 \r\r\n   LATERAL LIMIT AREA FORMED BY THE UNION OF THE FLW POINTS:\r\r\n   3138N 11903W - 3144N 11850W - 2948N 11739W - 2936N 11716W -\r\r\n   2850N 11719W - 2815N 11719W - 2814N 11720W - 2850N 11749W -\r\r\n   2902N 11759W - 2915N 11802W - 2924N 11808W - 2935N 11812W -\r\r\n   3138N 11903W\r\r\n   (MMFR)\r\r\nF) SFC\r\r\nG) UNL",
+"reason": "DANGEROUS AREA FOR REENTRY OF ROCKET SPACEX R-9 STAGE 1",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83650665",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-30T19:25:34.598Z"
 },
 "via": "sitemap"
 },
@@ -286758,6 +286961,93 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-30T03:28:06.009Z"
+},
+"via": "sitemap"
+},
+"https://space-notices.com/notice/notam-NTTT-A1694%2F26": {
+"lastmod": "2026-12-30T20:22:35.797Z",
+"link_seen": [
+"launch-f9-ussf-494"
+],
+"notice": {
+"areas": [
+[
+[
+-30.0,
+-121.8833
+],
+[
+-27.9833,
+-122.7333
+],
+[
+-27.15,
+-120.7167
+],
+[
+-28.7167,
+-120.0
+],
+[
+-30.0,
+-120.0
+],
+[
+-30.0,
+-121.8833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-04T06:36:00.000Z",
+"start": "2027-01-04T01:58:00.000Z"
+},
+{
+"end": "2027-01-05T06:22:00.000Z",
+"start": "2027-01-05T01:44:00.000Z"
+},
+{
+"end": "2027-01-06T06:08:00.000Z",
+"start": "2027-01-06T01:30:00.000Z"
+},
+{
+"end": "2027-01-07T05:54:00.000Z",
+"start": "2027-01-07T01:16:00.000Z"
+},
+{
+"end": "2027-01-08T05:40:00.000Z",
+"start": "2027-01-08T01:02:00.000Z"
+},
+{
+"end": "2027-01-09T05:27:00.000Z",
+"start": "2027-01-09T00:49:00.000Z"
+},
+{
+"end": "2027-01-10T05:13:00.000Z",
+"start": "2027-01-10T00:35:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-NTTT-A1694/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-ussf-494",
+"title": "USSF-494"
+}
+],
+"markers": [],
+"name": "A1694/26",
+"page": "https://space-notices.com/notice/notam-NTTT-A1694%2F26",
+"raw": "A1694/26 NOTAMN\r\nQ) NTTT/QRDCA/IV/BO/W/000/999/2843S12112W110\r\nA) NTTT\r\nB) 2701010239 C) 2701100513\r\nD) JAN 04 0158-0636, 05 0144-0622, 06 0130-0608, 07 0116-0554, \r\n08 0102-0540, 09 0049-0527, 10 0035-0513\r\nE) TEMPORARY DANGER AREA DUE TO SPACE DEBRIS RETURN OF SPACEX R-9\r\nIN TAHITI FIR WITHIN AN AREA BOUNDED BY FOLLOWING POINTS:\r\n3000S 12153W, 2759S 12244W, 2709S 12043W, 2843S 12000W, \r\n3000S 12000W, 3000S 12153W\r\nTHIS ACTIVITY ALSO IMPACTS THE FOLLOWING FIR : SCIZ\r\nTHE FRENCH VERSION OF THIS NOTAM IS C3276/26.\r\nF) SFC G) UNL",
+"reason": "SPACE DEBRIS RETURN OF SPACEX R-9",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83651072",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-30T20:22:35.797Z"
 },
 "via": "sitemap"
 },
@@ -304670,6 +304960,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-SBAO-N0104%2F26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-09T17:00:35.850Z",
 "notice": {
 "areas": [
@@ -304750,6 +305041,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-SBAO-N0107%2F26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-10T17:25:36.062Z",
 "notice": {
 "areas": [],
@@ -311148,6 +311440,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-SOOO-G0413%2F26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-10T14:55:04.573Z",
 "notice": {
 "areas": [
@@ -320015,6 +320308,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-TTZP-A2009%2F26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-08T14:06:21.195Z",
 "link_seen": [
 "launch-haste-blizzard"
@@ -320138,6 +320432,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-TTZP-A2066%2F26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-14T13:45:16.471Z",
 "link_seen": [
 "launch-haste-blizzard"
@@ -320205,6 +320500,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-TTZP-A2078%2F26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-15T12:13:42.964Z",
 "link_seen": [
 "launch-haste-blizzard"
@@ -342853,6 +343149,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZDC-12%2F227-26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-13T10:49:53.801Z",
 "link_seen": [
 "launch-haste-blizzard"
@@ -342920,6 +343217,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZDC-12%2F246-26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-13T14:59:25.312Z",
 "link_seen": [
 "launch-haste-blizzard"
@@ -342987,6 +343285,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZDC-12%2F279-26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-15T11:26:39.214Z",
 "link_seen": [
 "launch-haste-blizzard"
@@ -394082,6 +394381,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZNY-12%2F224-26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-13T10:49:47.110Z",
 "link_seen": [
 "launch-haste-blizzard"
@@ -394141,6 +394441,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZNY-12%2F242-26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-13T14:59:06.640Z",
 "link_seen": [
 "launch-haste-blizzard"
@@ -394200,6 +394501,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZNY-12%2F283-26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-15T11:26:51.032Z",
 "link_seen": [
 "launch-haste-blizzard"
@@ -407835,6 +408137,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZWY-12%2F225-26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-13T10:49:39.683Z",
 "link_seen": [
 "launch-haste-blizzard"
@@ -407894,6 +408197,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZWY-12%2F226-26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-13T10:49:30.675Z",
 "link_seen": [
 "launch-haste-blizzard"
@@ -407953,6 +408257,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZWY-12%2F244-26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-13T14:59:31.264Z",
 "link_seen": [
 "launch-haste-blizzard"
@@ -408012,6 +408317,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZWY-12%2F245-26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-13T14:59:15.312Z",
 "link_seen": [
 "launch-haste-blizzard"
@@ -408071,6 +408377,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZWY-12%2F281-26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-15T11:26:30.779Z",
 "link_seen": [
 "launch-haste-blizzard"
@@ -408130,6 +408437,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/notam-ZWY-12%2F282-26": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-15T11:26:43.823Z",
 "link_seen": [
 "launch-haste-blizzard"
@@ -414597,6 +414905,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/tfr-ZDC-6%2F2653": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-11T16:41:50.928Z",
 "notice": {
 "areas": [
@@ -414669,6 +414978,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/tfr-ZDC-6%2F2661": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-11T16:59:51.076Z",
 "notice": {
 "areas": [
@@ -414741,6 +415051,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/tfr-ZDC-6%2F2665": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-11T17:03:35.886Z",
 "notice": {
 "areas": [
@@ -414813,6 +415124,7 @@
 "via": "sitemap"
 },
 "https://space-notices.com/notice/tfr-ZDC-6%2F2667": {
+"gone": "2026-12-31",
 "lastmod": "2026-12-11T17:03:01.797Z",
 "notice": {
 "areas": [

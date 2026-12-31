@@ -1,118 +1,7 @@
 {
-"count": 524,
-"generated_utc": "2026-12-30T18:05:51Z",
+"count": 496,
+"generated_utc": "2026-12-31T00:05:57Z",
 "notices": [
-{
-"areas": [],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-11-30T23:00:00.000Z",
-"start": "2026-07-27T10:00:00.000Z"
-}
-],
-"height": "76.2 meters",
-"id": "oeaaa-2026-ASO-14445-OE",
-"kind": "OEAAA",
-"launches": [],
-"markers": [
-[
-28.510839,
--80.692269
-]
-],
-"name": "2026-ASO-14445-OE",
-"page": "https://space-notices.com/notice/oeaaa-2026-ASO-14445-OE",
-"raw": null,
-"reason": "Blue Origin MILA Site",
-"source": {
-"link": "https://oeaaa.faa.gov/oeaaa/oe3a/main/#/search/records",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-08-09T22:16:24.683Z"
-},
-{
-"areas": [
-[
-[
-24.4667,
-132.7667
-],
-[
-25.0333,
-133.7667
-],
-[
-22.1833,
-135.65
-],
-[
-21.6167,
-134.6667
-],
-[
-24.4667,
-132.7667
-]
-],
-[
-[
-15.7,
-138.9167
-],
-[
-16.1333,
-139.7333
-],
-[
-13.9167,
-140.9833
-],
-[
-13.4833,
-140.1833
-],
-[
-15.7,
-138.9167
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-11-02T09:00:00.000Z",
-"start": "2026-11-02T05:00:00.000Z"
-},
-{
-"end": "2026-11-04T09:00:00.000Z",
-"start": "2026-11-04T05:00:00.000Z"
-},
-{
-"end": "2026-11-30T23:59:00.000Z",
-"start": "2026-11-05T00:00:00.000Z"
-}
-],
-"height": null,
-"id": "nav-warning-HYDROPAC 3133/26",
-"kind": "NAVWARNING",
-"launches": [
-{
-"id": "launch-mir-demo-flight",
-"title": "Demo Flight"
-}
-],
-"markers": [],
-"name": "HYDROPAC 3133/26",
-"page": "https://space-notices.com/notice/nav-warning-HYDROPAC%203133%2F26",
-"raw": "281154Z OCT 26\nHYDROPAC 3133/26\nNORTH PACIFIC.\nPHILIPPINE SEA.\n1. HAZARDOUS OPERATIONS, ROCKET LAUNCHING \n   040500Z TO 040900Z NOV, ALTERNATE\n   0500Z TO 0900Z DAILY 02 TO 03 AND\n   05 THRU 30 NOV. IN AREAS BOUND BY:\n   A. 24-28.29N 132-46.04E, 25-02.30N 133-46.43E,\n      22-11.33N 135-39.51E, 21-37.52N 134-40.15E.\n   B. 15-42.03N 138-55.05E, 16-08.26N 139-44.02E,\n      13-55.46N 140-59.49E, 13-29.29N 140-11.17E.\n2. CANCEL THIS MSG 301000Z OCT 26.//\n",
-"reason": "HAZARDOUS OPERATIONS, ROCKET LAUNCHING",
-"source": {
-"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=P&msgSqncNumber=3133&createdOn=26&category=14&output=html",
-"name": "US National Geospatial-Intelligence Agency"
-},
-"updated": "2026-10-28T19:33:20.776Z"
-},
 {
 "areas": [
 [
@@ -1049,134 +938,6 @@
 "areas": [
 [
 [
-37.95,
--75.45
-],
-[
-37.9167,
--75.35
-],
-[
-37.9667,
--74.9833
-],
-[
-37.9,
--75.05
-],
-[
-37.7333,
--75.15
-],
-[
-37.6333,
--75.3333
-],
-[
-37.6667,
--75.5167
-],
-[
-37.85,
--75.5167
-],
-[
-37.95,
--75.45
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-14T23:15:00.000Z",
-"start": "2026-12-14T17:20:00.000Z"
-}
-],
-"height": "18000ft",
-"id": "tfr-ZDC-6/2653",
-"kind": "TFR",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "FDC 6/2653",
-"page": "https://space-notices.com/notice/tfr-ZDC-6%2F2653",
-"raw": "!FDC 6/2653 ZDC VA..AIRSPACE WALLOPS, VA..TEMPORARY FLIGHT RESTRICTIONS. PURSUANT TO 14 CFR SECTION 91.143, SPACE OPS AREA, ACFT OPS ARE PROHIBITED WI AN AREA DEFINED AS 375700N0752700W (ATR201052.8) TO 375500N0752100W (ATR196053.9) TO 375800N0745900W (ATR177051.7) TO 375400N0750300W (ATR181055.1) TO 374400N0750900W (ATR186064.6) TO 373800N0752000W (ORF050060.8) TO 374000N0753100W (ORF042056.8) TO 375100N0753100W (ATR203059.3) TO POINT OF ORIGIN SFC-FL180 EFFECTIVE 2612141720 UTC (1220 LOCAL 12/14/26) UNTIL 2612142315 UTC (1815 LOCAL 12/14/26). SPACE OPS AREA: ACFT OPS ARE PROHIBITIED. WASHINGTON /ZDC/ ARTCC TEL 703-771-3470 IS THE FAA CDN FAC. 2612141720-2612142315",
-"reason": "SPACE OPS AREA",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83408726",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-11T16:41:50.928Z"
-},
-{
-"areas": [
-[
-[
-10.5,
--46.5833
-],
-[
-12.5833,
--48.75
-],
-[
-13.45,
--48.8
-],
-[
-16.3167,
--45.3333
-],
-[
-16.3,
--44.5
-],
-[
-12.4333,
--40.9
-],
-[
-10.5,
--46.5833
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-15T00:35:00.000Z",
-"start": "2026-12-14T17:30:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-TTZP-A2009/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "A2009/26",
-"page": "https://space-notices.com/notice/notam-TTZP-A2009%2F26",
-"raw": "A2009/26 NOTAMN\r\nQ) TTZP/QRDCA/IV/BO/W/000/999/1450N05112W999\r\nA) TTZP\r\nB) 2612141730 C) 2612150035\r\nE) DANGER AREA ACTIVATED WITHIN TTZP DUE TO ROCKET LAB BLIZZARD\r\nLAUNCH. THE PIARCO ACC STRONGLY CAUTIONS AIRCRAFT NOT TO OPERATE\r\nWITHIN THE DANGER AREA BOUNDED BY THE FOLLOWING COORDINATES:\r\n1030N04635W - 1235N04845W - 1327N04848W - 1619N04520W - 1618N04430W\r\n- 1226N04054W - 1030N04635W\r\nBACK UP DATES:261215 TO 261218\r\nF) SFC G) UNL",
-"reason": "ROCKET LAB BLIZZARD LAUNCH",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83364364",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-08T14:06:21.195Z"
-},
-{
-"areas": [
-[
-[
 30.25,
 126.6
 ],
@@ -1487,694 +1248,6 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-03T05:06:22.027Z"
-},
-{
-"areas": [
-[
-[
-37.85,
--75.5167
-],
-[
-37.9167,
--75.35
-],
-[
-37.9667,
--74.8667
-],
-[
-37.6333,
--74.8667
-],
-[
-37.55,
--75.0333
-],
-[
-37.7,
--75.5167
-],
-[
-37.85,
--75.5167
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-15T23:15:00.000Z",
-"start": "2026-12-15T17:30:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-ZDC-12/227-26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "12/227",
-"page": "https://space-notices.com/notice/notam-ZDC-12%2F227-26",
-"raw": "!CARF 12/227 ZDC AIRSPACE DCC BLIZZARD - WFF STNR ALT RESERVATION AREA A WI AN AREA DEFINED AS 375100N0753100W TO 375500N0752100W TO 375800N0745200W TO 373800N0745200W TO 373300N0750200W TO 374200N0753100W TO POINT OF ORIGIN SFC-UNL 2612151730-2612152315",
-"reason": "BLIZZARD - WFF",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83425693",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-13T10:49:53.801Z"
-},
-{
-"areas": [
-[
-[
-36.6833,
--71.7667
-],
-[
-34.6,
--69.2167
-],
-[
-33.5333,
--70.1
-],
-[
-35.5833,
--72.6667
-],
-[
-36.6833,
--71.7667
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-15T23:15:00.000Z",
-"start": "2026-12-15T17:30:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-ZNY-12/224-26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "12/224",
-"page": "https://space-notices.com/notice/notam-ZNY-12%2F224-26",
-"raw": "!CARF 12/224 ZNY AIRSPACE DCC BLIZZARD - WFF STNR ALT RESERVATION AREA B WI AN AREA DEFINED AS 364100N0714600W TO 343600N0691300W TO 333200N0700600W TO 353500N0724000W TO POINT OF ORIGIN SFC-UNL 2612151730-2612152315",
-"reason": "BLIZZARD - WFF",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83425687",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-13T10:49:47.110Z"
-},
-{
-"areas": [
-[
-[
-36.6833,
--71.7667
-],
-[
-34.6,
--69.2167
-],
-[
-33.5333,
--70.1
-],
-[
-35.5833,
--72.6667
-],
-[
-36.6833,
--71.7667
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-15T23:15:00.000Z",
-"start": "2026-12-15T17:30:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-ZWY-12/225-26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "12/225",
-"page": "https://space-notices.com/notice/notam-ZWY-12%2F225-26",
-"raw": "!CARF 12/225 ZWY AIRSPACE DCC BLIZZARD - WFF STNR ALT RESERVATION AREA B WI AN AREA DEFINED AS 364100N0714600W TO 343600N0691300W TO 333200N0700600W TO 353500N0724000W TO POINT OF ORIGIN AREA OUTSIDE US CONTROLLED AIRSPACE IS FOR INFO ONLY SFC-UNL 2612151730-2612152315",
-"reason": "BLIZZARD - WFF",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83425685",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-13T10:49:39.683Z"
-},
-{
-"areas": [
-[
-[
-31.5833,
--64.4167
-],
-[
-26.9167,
--58.6833
-],
-[
-25.2833,
--59.9
-],
-[
-29.9167,
--65.8167
-],
-[
-31.5833,
--64.4167
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-15T23:15:00.000Z",
-"start": "2026-12-15T17:30:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-ZWY-12/226-26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "12/226",
-"page": "https://space-notices.com/notice/notam-ZWY-12%2F226-26",
-"raw": "!CARF 12/226 ZWY AIRSPACE DCC BLIZZARD - WFF STNR ALT RESERVATION AREA C WI AN AREA DEFINED AS 313500N0642500W TO 265500N0584100W TO 251700N0595400W TO 295500N0654900W TO POINT OF ORIGIN AREA OUTSIDE US CONTROLLED AIRSPACE IS FOR INFO ONLY SFC-UNL 2612151730-2612152315",
-"reason": "BLIZZARD - WFF",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83425683",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-13T10:49:30.675Z"
-},
-{
-"areas": [
-[
-[
-37.95,
--75.45
-],
-[
-37.9167,
--75.35
-],
-[
-37.9667,
--74.9833
-],
-[
-37.9,
--75.05
-],
-[
-37.7333,
--75.15
-],
-[
-37.6333,
--75.3333
-],
-[
-37.6667,
--75.5167
-],
-[
-37.85,
--75.5167
-],
-[
-37.95,
--75.45
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-15T23:15:00.000Z",
-"start": "2026-12-15T17:20:00.000Z"
-}
-],
-"height": "18000ft",
-"id": "tfr-ZDC-6/2661",
-"kind": "TFR",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "FDC 6/2661",
-"page": "https://space-notices.com/notice/tfr-ZDC-6%2F2661",
-"raw": "!FDC 6/2661 ZDC VA..AIRSPACE WALLOPS, VA..TEMPORARY FLIGHT RESTRICTIONS. PURSUANT TO 14 CFR SECTION 91.143, SPACE OPS AREA, ACFT OPS ARE PROHIBITED WI AN AREA DEFINED AS 375700N0752700W (ATR201052.8) TO 375500N0752100W (ATR196053.9) TO 375800N0745900W (ATR177051.7) TO 375400N0750300W (ATR181055.1) TO 374400N0750900W (ATR186064.6) TO 373800N0752000W (ORF050060.8) TO 374000N0753100W (ORF042056.8) TO 375100N0753100W (ATR203059.3) TO POINT OF ORIGIN SFC-FL180 EFFECTIVE 2612151720 UTC (1220 LOCAL 12/15/26) UNTIL 2612152315 UTC (1815 LOCAL 12/15/26). SPACE OPS AREA: ACFT OPS ARE PROHIBITIED. WASHINGTON /ZDC/ ARTCC TEL 703-771-3470 IS THE FAA CDN FAC. 2612151720-2612152315",
-"reason": "SPACE OPS AREA",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83408919",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-11T16:59:51.076Z"
-},
-{
-"areas": [
-[
-[
-10.5,
--46.5833
-],
-[
-12.5833,
--48.75
-],
-[
-13.45,
--48.8
-],
-[
-16.3167,
--45.3333
-],
-[
-16.3,
--44.5
-],
-[
-12.4333,
--40.9
-],
-[
-10.5,
--46.5833
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-16T00:35:00.000Z",
-"start": "2026-12-15T17:30:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-TTZP-A2066/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "A2066/26",
-"page": "https://space-notices.com/notice/notam-TTZP-A2066%2F26",
-"raw": "A2066/26 NOTAMN\r\nQ) TTZP/QRDCA/IV/BO/W/000/999/1450N05112W999\r\nA) TTZP\r\nB) 2612151730 C) 2612160035\r\nE) DANGER AREA ACTIVATED WITHIN TTZP DUE TO ROCKET LAB BLIZZARD\r\nLAUNCH. THE PIARCO ACC STRONGLY CAUTIONS AIRCRAFT NOT TO OPERATE\r\nWITHIN THE DANGER AREA BOUNDED BY THE FOLLOWING COORDINATES:\r\n1030N04635W - 1235N04845W - 1327N04848W - 1619N04520W - 1618N04430W\r\n- 1226N04054W - 1030N04635W\r\nBACK UP DATES: 261216 AND 261217\r\nF) SFC G) UNL",
-"reason": "ROCKET LAB BLIZZARD LAUNCH",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83439634",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-14T13:45:16.471Z"
-},
-{
-"areas": [
-[
-[
-37.85,
--75.5167
-],
-[
-37.9167,
--75.35
-],
-[
-37.9667,
--74.8667
-],
-[
-37.6333,
--74.8667
-],
-[
-37.55,
--75.0333
-],
-[
-37.7,
--75.5167
-],
-[
-37.85,
--75.5167
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-16T23:15:00.000Z",
-"start": "2026-12-16T17:30:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-ZDC-12/246-26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "12/246",
-"page": "https://space-notices.com/notice/notam-ZDC-12%2F246-26",
-"raw": "!CARF 12/246 ZDC AIRSPACE DCC BLIZZARD - WFF STNR ALT RESERVATION AREA A WI AN AREA DEFINED AS 375100N0753100W TO 375500N0752100W TO 375800N0745200W TO 373800N0745200W TO 373300N0750200W TO 374200N0753100W TO POINT OF ORIGIN SFC-UNL 2612161730-2612162315",
-"reason": "BLIZZARD - WFF",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83427771",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-13T14:59:25.312Z"
-},
-{
-"areas": [
-[
-[
-36.6833,
--71.7667
-],
-[
-34.6,
--69.2167
-],
-[
-33.5333,
--70.1
-],
-[
-35.5833,
--72.6667
-],
-[
-36.6833,
--71.7667
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-16T23:15:00.000Z",
-"start": "2026-12-16T17:30:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-ZNY-12/242-26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "12/242",
-"page": "https://space-notices.com/notice/notam-ZNY-12%2F242-26",
-"raw": "!CARF 12/242 ZNY AIRSPACE DCC BLIZZARD - WFF STNR ALT RESERVATION AREA B WI AN AREA DEFINED AS 364100N0714600W TO 343600N0691300W TO 333200N0700600W TO 353500N0724000W TO POINT OF ORIGIN SFC-UNL 2612161730-2612162315",
-"reason": "BLIZZARD - WFF",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83427754",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-13T14:59:06.640Z"
-},
-{
-"areas": [
-[
-[
-36.6833,
--71.7667
-],
-[
-34.6,
--69.2167
-],
-[
-33.5333,
--70.1
-],
-[
-35.5833,
--72.6667
-],
-[
-36.6833,
--71.7667
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-16T23:15:00.000Z",
-"start": "2026-12-16T17:30:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-ZWY-12/244-26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "12/244",
-"page": "https://space-notices.com/notice/notam-ZWY-12%2F244-26",
-"raw": "!CARF 12/244 ZWY AIRSPACE DCC BLIZZARD - WFF STNR ALT RESERVATION AREA B WI AN AREA DEFINED AS 364100N0714600W TO 343600N0691300W TO 333200N0700600W TO 353500N0724000W TO POINT OF ORIGIN AREA OUTSIDE US CONTROLLED AIRSPACE IS FOR INFO ONLY SFC-UNL 2612161730-2612162315",
-"reason": "BLIZZARD - WFF",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83427772",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-13T14:59:31.264Z"
-},
-{
-"areas": [
-[
-[
-31.5833,
--64.4167
-],
-[
-26.9167,
--58.6833
-],
-[
-25.2833,
--59.9
-],
-[
-29.9167,
--65.8167
-],
-[
-31.5833,
--64.4167
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-16T23:15:00.000Z",
-"start": "2026-12-16T17:30:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-ZWY-12/245-26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "12/245",
-"page": "https://space-notices.com/notice/notam-ZWY-12%2F245-26",
-"raw": "!CARF 12/245 ZWY AIRSPACE DCC BLIZZARD - WFF STNR ALT RESERVATION AREA C WI AN AREA DEFINED AS 313500N0642500W TO 265500N0584100W TO 251700N0595400W TO 295500N0654900W TO POINT OF ORIGIN AREA OUTSIDE US CONTROLLED AIRSPACE IS FOR INFO ONLY SFC-UNL 2612161730-2612162315",
-"reason": "BLIZZARD - WFF",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83427770",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-13T14:59:15.312Z"
-},
-{
-"areas": [
-[
-[
-37.95,
--75.45
-],
-[
-37.9167,
--75.35
-],
-[
-37.9667,
--74.9833
-],
-[
-37.9,
--75.05
-],
-[
-37.7333,
--75.15
-],
-[
-37.6333,
--75.3333
-],
-[
-37.6667,
--75.5167
-],
-[
-37.85,
--75.5167
-],
-[
-37.95,
--75.45
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-16T23:15:00.000Z",
-"start": "2026-12-16T17:20:00.000Z"
-}
-],
-"height": "18000ft",
-"id": "tfr-ZDC-6/2665",
-"kind": "TFR",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "FDC 6/2665",
-"page": "https://space-notices.com/notice/tfr-ZDC-6%2F2665",
-"raw": "!FDC 6/2665 ZDC VA..AIRSPACE WALLOPS, VA..TEMPORARY FLIGHT RESTRICTIONS. PURSUANT TO 14 CFR SECTION 91.143, SPACE OPS AREA, ACFT OPS ARE PROHIBITED WI AN AREA DEFINED AS 375700N0752700W (ATR201052.8) TO 375500N0752100W (ATR196053.9) TO 375800N0745900W (ATR177051.7) TO 375400N0750300W (ATR181055.1) TO 374400N0750900W (ATR186064.6) TO 373800N0752000W (ORF050060.8) TO 374000N0753100W (ORF042056.8) TO 375100N0753100W (ATR203059.3) TO POINT OF ORIGIN SFC-FL180 EFFECTIVE 2612161720 UTC (1220 LOCAL 12/16/26) UNTIL 2612162315 UTC (1815 LOCAL 12/16/26). SPACE OPS AREA: ACFT OPS ARE PROHIBITIED. WASHINGTON /ZDC/ ARTCC TEL 703-771-3470 IS THE FAA CDN FAC. 2612161720-2612162315",
-"reason": "SPACE OPS AREA",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83408956",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-11T17:03:35.886Z"
-},
-{
-"areas": [
-[
-[
-10.5,
--46.5833
-],
-[
-12.5833,
--48.75
-],
-[
-13.45,
--48.8
-],
-[
-16.3167,
--45.3333
-],
-[
-16.3,
--44.5
-],
-[
-12.4333,
--40.9
-],
-[
-10.5,
--46.5833
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-17T00:35:00.000Z",
-"start": "2026-12-16T17:30:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-TTZP-A2078/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "A2078/26",
-"page": "https://space-notices.com/notice/notam-TTZP-A2078%2F26",
-"raw": "A2078/26 NOTAMN\r\nQ) TTZP/QRDCA/IV/BO/W/000/999/1450N05112W999\r\nA) TTZP\r\nB) 2612161730 C) 2612170035\r\nE) DANGER AREA ACTIVATED WITHIN TTZP DUE TO ROCKET LAB BLIZZARD\r\nLAUNCH. THE PIARCO ACC STRONGLY CAUTIONS AIRCRAFT NOT TO OPERATE\r\nWITHIN THE DANGER AREA BOUNDED BY THE FOLLOWING COORDINATES:\r\n1030N04635W - 1235N04845W - 1327N04848W - 1619N04520W - 1618N04430W\r\n- 1226N04054W - 1030N04635W\r\nBACK UP DATES: 261217\r\nF) SFC G) UNL",
-"reason": "ROCKET LAB BLIZZARD LAUNCH",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83456510",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-15T12:13:42.964Z"
 },
 {
 "areas": [
@@ -2754,1805 +1827,6 @@
 "name": "City of Starbase"
 },
 "updated": "2026-12-16T22:59:30.747Z"
-},
-{
-"areas": [
-[
-[
-37.9092,
--75.3167
-],
-[
-37.90614,
--75.27734
-],
-[
-37.89706,
--75.23949
-],
-[
-37.88232,
--75.20464
-],
-[
-37.86249,
--75.17411
-],
-[
-37.83833,
--75.14908
-],
-[
-37.81078,
--75.13052
-],
-[
-37.78089,
--75.11914
-],
-[
-37.74983,
--75.11535
-],
-[
-37.71878,
--75.1193
-],
-[
-37.68893,
--75.13083
-],
-[
-37.66143,
--75.14948
-],
-[
-37.63734,
--75.17454
-],
-[
-37.61757,
--75.20504
-],
-[
-37.60289,
--75.2398
-],
-[
-37.59385,
--75.2775
-],
-[
-37.5908,
--75.3167
-],
-[
-37.59385,
--75.3559
-],
-[
-37.60289,
--75.3936
-],
-[
-37.61757,
--75.42836
-],
-[
-37.63734,
--75.45886
-],
-[
-37.66143,
--75.48392
-],
-[
-37.68893,
--75.50257
-],
-[
-37.71878,
--75.5141
-],
-[
-37.74983,
--75.51805
-],
-[
-37.78089,
--75.51426
-],
-[
-37.81078,
--75.50288
-],
-[
-37.83833,
--75.48432
-],
-[
-37.86249,
--75.45929
-],
-[
-37.88232,
--75.42876
-],
-[
-37.89706,
--75.39391
-],
-[
-37.90614,
--75.35606
-],
-[
-37.9092,
--75.3167
-]
-],
-[
-[
-36.63415,
--70.8167
-],
-[
-36.60411,
--70.44391
-],
-[
-36.5152,
--70.08628
-],
-[
-36.37103,
--69.75823
-],
-[
-36.17743,
--69.47281
-],
-[
-35.94217,
--69.24111
-],
-[
-35.67463,
--69.07184
-],
-[
-35.38533,
--68.971
-],
-[
-35.08557,
--68.94177
-],
-[
-34.7869,
--68.9845
-],
-[
-34.50073,
--69.09678
-],
-[
-34.23786,
--69.27371
-],
-[
-34.00813,
--69.5081
-],
-[
-33.82006,
--69.79084
-],
-[
-33.68057,
--70.11124
-],
-[
-33.59479,
--70.45743
-],
-[
-33.56585,
--70.8167
-],
-[
-33.59479,
--71.17597
-],
-[
-33.68057,
--71.52216
-],
-[
-33.82006,
--71.84256
-],
-[
-34.00813,
--72.1253
-],
-[
-34.23786,
--72.35969
-],
-[
-34.50073,
--72.53662
-],
-[
-34.7869,
--72.6489
-],
-[
-35.08557,
--72.69163
-],
-[
-35.38533,
--72.6624
-],
-[
-35.67463,
--72.56156
-],
-[
-35.94217,
--72.39229
-],
-[
-36.17743,
--72.16059
-],
-[
-36.37103,
--71.87517
-],
-[
-36.5152,
--71.54712
-],
-[
-36.60411,
--71.18949
-],
-[
-36.63415,
--70.8167
-]
-],
-[
-[
-32.22182,
--61.9667
-],
-[
-32.14796,
--61.11353
-],
-[
-31.92956,
--60.29696
-],
-[
-31.576,
--59.55149
-],
-[
-31.1023,
--58.90761
-],
-[
-30.52825,
--58.3904
-],
-[
-29.87744,
--58.01855
-],
-[
-29.17604,
--57.80396
-],
-[
-28.45165,
--57.75173
-],
-[
-27.7322,
--57.86052
-],
-[
-27.04484,
--58.12314
-],
-[
-26.41508,
--58.5272
-],
-[
-25.8659,
--59.05587
-],
-[
-25.41711,
--59.68864
-],
-[
-25.08471,
--60.40205
-],
-[
-24.88046,
--61.17044
-],
-[
-24.81158,
--61.9667
-],
-[
-24.88046,
--62.76296
-],
-[
-25.08471,
--63.53135
-],
-[
-25.41711,
--64.24476
-],
-[
-25.8659,
--64.87753
-],
-[
-26.41508,
--65.4062
-],
-[
-27.04484,
--65.81026
-],
-[
-27.7322,
--66.07288
-],
-[
-28.45165,
--66.18167
-],
-[
-29.17604,
--66.12944
-],
-[
-29.87744,
--65.91485
-],
-[
-30.52825,
--65.543
-],
-[
-31.1023,
--65.02579
-],
-[
-31.576,
--64.38191
-],
-[
-31.92956,
--63.63644
-],
-[
-32.14796,
--62.81987
-],
-[
-32.22182,
--61.9667
-]
-],
-[
-[
-15.65502,
--41.6
-],
-[
-15.52818,
--40.29563
-],
-[
-15.15297,
--39.04535
-],
-[
-14.54508,
--37.9003
-],
-[
-13.72961,
--36.90604
-],
-[
-12.73976,
--36.10057
-],
-[
-11.61513,
--35.51309
-],
-[
-10.39994,
--35.16334
-],
-[
-9.14117,
--35.06158
-],
-[
-7.88684,
--35.20882
-],
-[
-6.6843,
--35.59724
-],
-[
-5.57865,
--36.21076
-],
-[
-4.61127,
--37.02561
-],
-[
-3.81836,
--38.01106
-],
-[
-3.22965,
--39.13031
-],
-[
-2.8673,
--40.34167
-],
-[
-2.74498,
--41.6
-],
-[
-2.8673,
--42.85833
-],
-[
-3.22965,
--44.06969
-],
-[
-3.81836,
--45.18894
-],
-[
-4.61127,
--46.17439
-],
-[
-5.57865,
--46.98924
-],
-[
-6.6843,
--47.60276
-],
-[
-7.88684,
--47.99118
-],
-[
-9.14117,
--48.13842
-],
-[
-10.39994,
--48.03666
-],
-[
-11.61513,
--47.68691
-],
-[
-12.73976,
--47.09943
-],
-[
-13.72961,
--46.29396
-],
-[
-14.54508,
--45.2997
-],
-[
-15.15297,
--44.15465
-],
-[
-15.52818,
--42.90437
-],
-[
-15.65502,
--41.6
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-14T23:15:00.000Z",
-"start": "2026-12-14T17:30:00.000Z"
-},
-{
-"end": "2026-12-15T23:15:00.000Z",
-"start": "2026-12-15T17:30:00.000Z"
-},
-{
-"end": "2026-12-16T23:15:00.000Z",
-"start": "2026-12-16T17:30:00.000Z"
-},
-{
-"end": "2026-12-17T23:15:00.000Z",
-"start": "2026-12-17T17:30:00.000Z"
-}
-],
-"height": null,
-"id": "nav-warning-NAVAREA IV 1194/26",
-"kind": "NAVWARNING",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "NAVAREA IV 1194/26",
-"page": "https://space-notices.com/notice/nav-warning-NAVAREA%20IV%201194%2F26",
-"raw": "010125Z DEC 26\nNAVAREA IV 1194/26.\nNORTH ATLANTIC.\nVIRGINIA.\n1. HAZARDOUS OPERATIONS, ROCKET LAUNCHING \n   141730Z TO 142315Z DEC, ALTERNATE\n   1730Z TO 2315Z DAILY 15 THRU 17 DEC\n   IN AREAS WITHIN:\n   A. 11 MILES OF 37-45.92N 075-19.38W.\n   B. 106 MILES OF 35-06.89N 070-49.28W.\n   C. 256 MILES OF 28-31.61N 061-58.80W.\n   D. 446 MILES OF 09-12.35N 041-36.43W.\n2. CANCEL THIS MSG 180015Z DEC 26.\n\n",
-"reason": "HAZARDOUS OPERATIONS, ROCKET LAUNCHING",
-"source": {
-"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=4&msgSqncNumber=1194&createdOn=26&category=14&output=html",
-"name": "US National Geospatial-Intelligence Agency"
-},
-"updated": "2026-12-11T23:33:30.631Z"
-},
-{
-"areas": [
-[
-[
-37.9092,
--75.3167
-],
-[
-37.90614,
--75.27734
-],
-[
-37.89706,
--75.23949
-],
-[
-37.88232,
--75.20464
-],
-[
-37.86249,
--75.17411
-],
-[
-37.83833,
--75.14908
-],
-[
-37.81078,
--75.13052
-],
-[
-37.78089,
--75.11914
-],
-[
-37.74983,
--75.11535
-],
-[
-37.71878,
--75.1193
-],
-[
-37.68893,
--75.13083
-],
-[
-37.66143,
--75.14948
-],
-[
-37.63734,
--75.17454
-],
-[
-37.61757,
--75.20504
-],
-[
-37.60289,
--75.2398
-],
-[
-37.59385,
--75.2775
-],
-[
-37.5908,
--75.3167
-],
-[
-37.59385,
--75.3559
-],
-[
-37.60289,
--75.3936
-],
-[
-37.61757,
--75.42836
-],
-[
-37.63734,
--75.45886
-],
-[
-37.66143,
--75.48392
-],
-[
-37.68893,
--75.50257
-],
-[
-37.71878,
--75.5141
-],
-[
-37.74983,
--75.51805
-],
-[
-37.78089,
--75.51426
-],
-[
-37.81078,
--75.50288
-],
-[
-37.83833,
--75.48432
-],
-[
-37.86249,
--75.45929
-],
-[
-37.88232,
--75.42876
-],
-[
-37.89706,
--75.39391
-],
-[
-37.90614,
--75.35606
-],
-[
-37.9092,
--75.3167
-]
-],
-[
-[
-36.63415,
--70.8167
-],
-[
-36.60411,
--70.44391
-],
-[
-36.5152,
--70.08628
-],
-[
-36.37103,
--69.75823
-],
-[
-36.17743,
--69.47281
-],
-[
-35.94217,
--69.24111
-],
-[
-35.67463,
--69.07184
-],
-[
-35.38533,
--68.971
-],
-[
-35.08557,
--68.94177
-],
-[
-34.7869,
--68.9845
-],
-[
-34.50073,
--69.09678
-],
-[
-34.23786,
--69.27371
-],
-[
-34.00813,
--69.5081
-],
-[
-33.82006,
--69.79084
-],
-[
-33.68057,
--70.11124
-],
-[
-33.59479,
--70.45743
-],
-[
-33.56585,
--70.8167
-],
-[
-33.59479,
--71.17597
-],
-[
-33.68057,
--71.52216
-],
-[
-33.82006,
--71.84256
-],
-[
-34.00813,
--72.1253
-],
-[
-34.23786,
--72.35969
-],
-[
-34.50073,
--72.53662
-],
-[
-34.7869,
--72.6489
-],
-[
-35.08557,
--72.69163
-],
-[
-35.38533,
--72.6624
-],
-[
-35.67463,
--72.56156
-],
-[
-35.94217,
--72.39229
-],
-[
-36.17743,
--72.16059
-],
-[
-36.37103,
--71.87517
-],
-[
-36.5152,
--71.54712
-],
-[
-36.60411,
--71.18949
-],
-[
-36.63415,
--70.8167
-]
-],
-[
-[
-32.22182,
--61.9667
-],
-[
-32.14796,
--61.11353
-],
-[
-31.92956,
--60.29696
-],
-[
-31.576,
--59.55149
-],
-[
-31.1023,
--58.90761
-],
-[
-30.52825,
--58.3904
-],
-[
-29.87744,
--58.01855
-],
-[
-29.17604,
--57.80396
-],
-[
-28.45165,
--57.75173
-],
-[
-27.7322,
--57.86052
-],
-[
-27.04484,
--58.12314
-],
-[
-26.41508,
--58.5272
-],
-[
-25.8659,
--59.05587
-],
-[
-25.41711,
--59.68864
-],
-[
-25.08471,
--60.40205
-],
-[
-24.88046,
--61.17044
-],
-[
-24.81158,
--61.9667
-],
-[
-24.88046,
--62.76296
-],
-[
-25.08471,
--63.53135
-],
-[
-25.41711,
--64.24476
-],
-[
-25.8659,
--64.87753
-],
-[
-26.41508,
--65.4062
-],
-[
-27.04484,
--65.81026
-],
-[
-27.7322,
--66.07288
-],
-[
-28.45165,
--66.18167
-],
-[
-29.17604,
--66.12944
-],
-[
-29.87744,
--65.91485
-],
-[
-30.52825,
--65.543
-],
-[
-31.1023,
--65.02579
-],
-[
-31.576,
--64.38191
-],
-[
-31.92956,
--63.63644
-],
-[
-32.14796,
--62.81987
-],
-[
-32.22182,
--61.9667
-]
-],
-[
-[
-15.65502,
--41.6
-],
-[
-15.52818,
--40.29563
-],
-[
-15.15297,
--39.04535
-],
-[
-14.54508,
--37.9003
-],
-[
-13.72961,
--36.90604
-],
-[
-12.73976,
--36.10057
-],
-[
-11.61513,
--35.51309
-],
-[
-10.39994,
--35.16334
-],
-[
-9.14117,
--35.06158
-],
-[
-7.88684,
--35.20882
-],
-[
-6.6843,
--35.59724
-],
-[
-5.57865,
--36.21076
-],
-[
-4.61127,
--37.02561
-],
-[
-3.81836,
--38.01106
-],
-[
-3.22965,
--39.13031
-],
-[
-2.8673,
--40.34167
-],
-[
-2.74498,
--41.6
-],
-[
-2.8673,
--42.85833
-],
-[
-3.22965,
--44.06969
-],
-[
-3.81836,
--45.18894
-],
-[
-4.61127,
--46.17439
-],
-[
-5.57865,
--46.98924
-],
-[
-6.6843,
--47.60276
-],
-[
-7.88684,
--47.99118
-],
-[
-9.14117,
--48.13842
-],
-[
-10.39994,
--48.03666
-],
-[
-11.61513,
--47.68691
-],
-[
-12.73976,
--47.09943
-],
-[
-13.72961,
--46.29396
-],
-[
-14.54508,
--45.2997
-],
-[
-15.15297,
--44.15465
-],
-[
-15.52818,
--42.90437
-],
-[
-15.65502,
--41.6
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-15T18:15:00.000Z",
-"start": "2026-12-15T12:30:00.000Z"
-},
-{
-"end": "2026-12-16T23:15:00.000Z",
-"start": "2026-12-16T17:30:00.000Z"
-},
-{
-"end": "2026-12-17T23:15:00.000Z",
-"start": "2026-12-17T17:30:00.000Z"
-}
-],
-"height": null,
-"id": "nav-warning-NAVAREA IV 2009/26",
-"kind": "NAVWARNING",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "NAVAREA IV 2009/26",
-"page": "https://space-notices.com/notice/nav-warning-NAVAREA%20IV%202009%2F26",
-"raw": "112311Z DEC 26\nNAVAREA IV 2009/26\nNORTH ATLANTIC.\nVIRGINIA.\n1. HAZARDOUS OPERATIONS, ROCKET LAUNCHING \n   151230Z TO 151815Z DEC, ALTERNATE\n   1730Z TO 2315Z DAILY 16 THRU 17 DEC\n   IN AREAS WITHIN:\n   A. 11 MILES OF 37-45.92N 075-19.38W.\n   B. 106 MILES OF 35-06.89N 070-49.28W.\n   C. 256 MILES OF 28-31.61N 061-58.80W.\n   D. 446 MILES OF 09-12.35N 041-36.43W.\n2. CANCEL NAVAREA IV 1194/26.\n3. CANCEL THIS MSG 180015Z DEC 26.\n\n",
-"reason": "HAZARDOUS OPERATIONS, ROCKET LAUNCHING",
-"source": {
-"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=4&msgSqncNumber=2009&createdOn=26&category=14&output=html",
-"name": "US National Geospatial-Intelligence Agency"
-},
-"updated": "2026-12-11T23:33:24.946Z"
-},
-{
-"areas": [
-[
-[
-37.85,
--75.5167
-],
-[
-37.9167,
--75.35
-],
-[
-37.9667,
--74.8667
-],
-[
-37.6333,
--74.8667
-],
-[
-37.55,
--75.0333
-],
-[
-37.7,
--75.5167
-],
-[
-37.85,
--75.5167
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-17T23:15:00.000Z",
-"start": "2026-12-17T17:30:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-ZDC-12/279-26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "12/279",
-"page": "https://space-notices.com/notice/notam-ZDC-12%2F279-26",
-"raw": "!CARF 12/279 ZDC AIRSPACE DCC BLIZZARD - WFF STNR ALT RESERVATION \nAREA A WI AN AREA DEFINED AS 375100N0753100W TO 375500N0752100W TO 375800N0745200W TO 373800N0745200W TO 373300N0750200W TO 374200N0753100W TO POINT OF ORIGIN SFC-UNL 2612171730-2612172315",
-"reason": "BLIZZARD - WFF",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83455755",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-15T11:26:39.214Z"
-},
-{
-"areas": [
-[
-[
-36.6833,
--71.7667
-],
-[
-34.6,
--69.2167
-],
-[
-33.5333,
--70.1
-],
-[
-35.5833,
--72.6667
-],
-[
-36.6833,
--71.7667
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-17T23:15:00.000Z",
-"start": "2026-12-17T17:30:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-ZNY-12/283-26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "12/283",
-"page": "https://space-notices.com/notice/notam-ZNY-12%2F283-26",
-"raw": "!CARF 12/283 ZNY AIRSPACE DCC BLIZZARD - WFF STNR ALT RESERVATION \nAREA B WI AN AREA DEFINED AS 364100N0714600W TO 343600N0691300W TO 333200N0700600W TO 353500N0724000W TO POINT OF ORIGIN SFC-UNL 2612171730-2612172315",
-"reason": "BLIZZARD - WFF",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83455772",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-15T11:26:51.032Z"
-},
-{
-"areas": [
-[
-[
-31.5833,
--64.4167
-],
-[
-26.9167,
--58.6833
-],
-[
-25.2833,
--59.9
-],
-[
-29.9167,
--65.8167
-],
-[
-31.5833,
--64.4167
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-17T23:15:00.000Z",
-"start": "2026-12-17T17:30:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-ZWY-12/281-26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "12/281",
-"page": "https://space-notices.com/notice/notam-ZWY-12%2F281-26",
-"raw": "!CARF 12/281 ZWY AIRSPACE DCC BLIZZARD - WFF STNR ALT RESERVATION AREA C WI AN AREA DEFINED AS 313500N0642500W TO 265500N0584100W TO 251700N0595400W TO 295500N0654900W TO POINT OF ORIGIN AREA OUTSIDE US CONTROLLED AIRSPACE IS FOR INFO ONLY SFC-UNL 2612171730-2612172315",
-"reason": "BLIZZARD - WFF",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83455744",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-15T11:26:30.779Z"
-},
-{
-"areas": [
-[
-[
-36.6833,
--71.7667
-],
-[
-34.6,
--69.2167
-],
-[
-33.5333,
--70.1
-],
-[
-35.5833,
--72.6667
-],
-[
-36.6833,
--71.7667
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-17T23:15:00.000Z",
-"start": "2026-12-17T17:30:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-ZWY-12/282-26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "12/282",
-"page": "https://space-notices.com/notice/notam-ZWY-12%2F282-26",
-"raw": "!CARF 12/282 ZWY AIRSPACE DCC BLIZZARD - WFF STNR ALT RESERVATION \nAREA B WI AN AREA DEFINED AS 364100N0714600W TO 343600N0691300W TO 333200N0700600W TO 353500N0724000W TO POINT OF ORIGIN AREA OUTSIDE US CONTROLLED AIRSPACE IS FOR INFO ONLY SFC-UNL 2612171730-2612172315",
-"reason": "BLIZZARD - WFF",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83455764",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-15T11:26:43.823Z"
-},
-{
-"areas": [
-[
-[
-37.95,
--75.45
-],
-[
-37.9167,
--75.35
-],
-[
-37.9667,
--74.9833
-],
-[
-37.9,
--75.05
-],
-[
-37.7333,
--75.15
-],
-[
-37.6333,
--75.3333
-],
-[
-37.6667,
--75.5167
-],
-[
-37.85,
--75.5167
-],
-[
-37.95,
--75.45
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-17T23:15:00.000Z",
-"start": "2026-12-17T17:20:00.000Z"
-}
-],
-"height": "18000ft",
-"id": "tfr-ZDC-6/2667",
-"kind": "TFR",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "FDC 6/2667",
-"page": "https://space-notices.com/notice/tfr-ZDC-6%2F2667",
-"raw": "!FDC 6/2667 ZDC VA..AIRSPACE WALLOPS, VA..TEMPORARY FLIGHT RESTRICTIONS. PURSUANT TO 14 CFR SECTION 91.143, SPACE OPS AREA, ACFT OPS ARE PROHIBITED WI AN AREA DEFINED AS 375700N0752700W (ATR201052.8) TO 375500N0752100W (ATR196053.9) TO 375800N0745900W (ATR177051.7) TO 375400N0750300W (ATR181055.1) TO 374400N0750900W (ATR186064.6) TO 373800N0752000W (ORF050060.8) TO 374000N0753100W (ORF042056.8) TO 375100N0753100W (ATR203059.3) TO POINT OF ORIGIN SFC-FL180 EFFECTIVE 2612171720 UTC (1220 LOCAL 12/17/26) UNTIL 2612172315 UTC (1815 LOCAL 12/17/26). SPACE OPS AREA: ACFT OPS ARE PROHIBITIED. WASHINGTON /ZDC/ ARTCC TEL 703-771-3470 IS THE FAA CDN FAC. 2612171720-2612172315",
-"reason": "SPACE OPS AREA",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83408967",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-11T17:03:01.797Z"
-},
-{
-"areas": [
-[
-[
-36.68,
--71.76
-],
-[
-35.59,
--72.66
-],
-[
-33.53,
--70.1
-],
-[
-34.6,
--69.22
-],
-[
-36.68,
--71.76
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-17T23:59:59.000Z",
-"start": "2026-12-16T00:00:00.000Z"
-}
-],
-"height": null,
-"id": "lnm-59426",
-"kind": "LNM",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "59426",
-"page": "https://space-notices.com/notice/lnm-59426",
-"raw": "Space Operations/Safety Zone/Commercial (Safety)\n\nFrom: 2026-12-14 To: 2026-12-21\n\nLocation:\n36-40-48.000N/071-45-36.000W\n34-36-00.000N/069-13-12.000W\n33-31-48.000N/070-05-60.000W\n35-35-24.000N/072-39-36.000W\n36-40-48.000N/071-45-36.000W\nWallops Flight Facility, Wallops Island, Virginia, has advised that the areas in the Atlantic Ocean including the existing Danger Zone off Wallops Island and Chincoteague Inlet will be hazardous to navigation because of a rocket launch on 16 DEC with backup launch date of 17 DEC. Contact Wallops Plot via Marine Band VHF-FM channels 12 and 22 or at (757) 824-1685. MSI #59426.\n",
-"reason": "Rocket launch",
-"source": {
-"link": "https://www.navcen.uscg.gov/msi",
-"name": "US Coast Guard"
-},
-"updated": "2026-12-14T18:46:33.695Z"
-},
-{
-"areas": [
-[
-[
-15.46,
--44.97
-],
-[
-13.02,
--47.88
-],
-[
-2.94,
--38.02
-],
-[
-5.25,
--35.46
-],
-[
-15.46,
--44.97
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-17T23:59:59.000Z",
-"start": "2026-12-14T00:00:00.000Z"
-}
-],
-"height": null,
-"id": "lnm-59435",
-"kind": "LNM",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "59435",
-"page": "https://space-notices.com/notice/lnm-59435",
-"raw": "Space Operations/Safety Zone/Commercial (Safety)\n\nFrom: 2026-12-14 To: 2026-12-21\n\nLocation:\n15-27-36.000N/044-58-12.000W\n05-15-00.000N/035-27-36.000W\n02-56-24.000N/038-01-12.000W\n13-01-12.000N/047-52-48.000W\n15-27-36.000N/044-58-12.000W\nWallops Flight Facility, Wallops Island, Virginia, has advised that the areas in the Atlantic Ocean including the existing Danger Zone off Wallops Island and Chincoteague Inlet will be hazardous to navigation because of a rocket launch on 14 DEC with backup launch dates between 15 and 17 DEC. Contact Wallops Plot via Marine Band VHF-FM channels 12 and 22 or at (757) 824-1685. MSI #59435.\n",
-"reason": "Rocket launch",
-"source": {
-"link": "https://www.navcen.uscg.gov/msi",
-"name": "US Coast Guard"
-},
-"updated": "2026-12-06T00:06:09.910Z"
-},
-{
-"areas": [],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-17T00:34:00.000Z",
-"start": "2026-12-16T17:30:00.000Z"
-},
-{
-"end": "2026-12-18T00:34:00.000Z",
-"start": "2026-12-17T17:30:00.000Z"
-}
-],
-"height": null,
-"id": "infopage-cadenaois-advisory-2934",
-"kind": "INFOPAGE",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "Cadena OIS Advisory 2934",
-"page": "https://space-notices.com/notice/infopage-cadenaois-advisory-2934",
-"raw": "Backup Launch Day\t16 DEC\t1730Z-0034Z\nBackup Launch Day\t17 DEC\t1730Z-0034Z\n",
-"reason": "Rocket Lab Blizzard",
-"source": {
-"link": "https://compass.atfm.aero/vpublic_anspdetail.jsp?view=4",
-"name": "Cadena OIS"
-},
-"updated": "2026-12-15T14:46:57.242Z"
-},
-{
-"areas": [],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-17T00:34:00.000Z",
-"start": "2026-12-16T17:30:00.000Z"
-},
-{
-"end": "2026-12-18T00:34:00.000Z",
-"start": "2026-12-17T17:30:00.000Z"
-}
-],
-"height": null,
-"id": "infopage-faa-operations-advisory-rocket-lab-blizzard",
-"kind": "INFOPAGE",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "FAA Operations Advisory",
-"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-rocket-lab-blizzard",
-"raw": "ROCKET LAB BLIZZARD, MID-ATLANTIC REGIONAL SPACEPORT, VA\nPRIMARY:\t12/16/26\t1730Z-0034Z\nBACKUP:\t\t12/17/26\t1730Z-0034Z",
-"reason": "ROCKET LAB BLIZZARD, MID-ATLANTIC REGIONAL SPACEPORT, VA",
-"source": {
-"link": "https://www.fly.faa.gov/adv/adv_spt",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-14T20:34:36.035Z"
-},
-{
-"areas": [
-[
-[
-5.0,
--40.0
-],
-[
-5.6833,
--38.6667
-],
-[
-6.4167,
--37.3333
-],
-[
-6.5833,
--37.0833
-],
-[
-6.7333,
--36.8
-],
-[
-5.25,
--35.4667
-],
-[
-2.9333,
--38.0167
-],
-[
-5.0,
--40.0
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-15T00:34:00.000Z",
-"start": "2026-12-14T17:30:00.000Z"
-},
-{
-"end": "2026-12-16T00:34:00.000Z",
-"start": "2026-12-15T17:30:00.000Z"
-},
-{
-"end": "2026-12-17T00:34:00.000Z",
-"start": "2026-12-16T17:30:00.000Z"
-},
-{
-"end": "2026-12-18T00:34:00.000Z",
-"start": "2026-12-17T17:30:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-SBAO-N0104/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "N0104/26",
-"page": "https://space-notices.com/notice/notam-SBAO-N0104%2F26",
-"raw": "N0104/26 NOTAMN\r\nQ) SBAO/QRDCA/IV/BO/W/000/999/0450N03744W138\r\nA) SBAO\r\nB) 2612141730 C) 2612180034\r\nD) DAILY 1730-0034\r\nE) TEMPORARY DANGEROUS AREA (REENTRY OF THE BLIZZARD MISSION ROCKET) WI COORD 050000N0400000W - 054100N0384000W - 062500N0372000W - 063500N0370500W - 064400N0364800W - 051500N0352800W - 025600N0380100W - 050000N0400000W ACT\r\nF) SFC G) UNL",
-"reason": "REENTRY OF THE BLIZZARD MISSION ROCKET",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83381014",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-09T17:00:35.850Z"
-},
-{
-"areas": [],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-15T00:34:00.000Z",
-"start": "2026-12-14T17:30:00.000Z"
-},
-{
-"end": "2026-12-16T00:34:00.000Z",
-"start": "2026-12-15T17:30:00.000Z"
-},
-{
-"end": "2026-12-17T00:34:00.000Z",
-"start": "2026-12-16T17:30:00.000Z"
-},
-{
-"end": "2026-12-18T00:34:00.000Z",
-"start": "2026-12-17T17:30:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-SBAO-N0107/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "N0107/26",
-"page": "https://space-notices.com/notice/notam-SBAO-N0107%2F26",
-"raw": "N0107/26 NOTAMR N0106/26\r\nQ) SBAO/QANCH/I/NBO/E/245/999/0417N03753W265\r\nA) SBAO\r\nB) 2612141730 C) 2612180034\r\nD) DAILY 1730-0034\r\nE) RTE RNAV UM799 CHANGED DUE TO ROCKET FRAGMENTS (BLIZZARD) TO:\r\n1) ODD TRACK: ESLEL / 025304N0375902W / 051403N0352216W / MOVGA\r\n2) EVEN TRACK: MOVGA / 051403N0352216W / 025304N0375902W / ESLEL\r\nF) FL245 G) UNL",
-"reason": "ROCKET FRAGMENTS (BLIZZARD)",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83395823",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-10T17:25:36.062Z"
-},
-{
-"areas": [
-[
-[
-10.8167,
--45.6667
-],
-[
-12.1333,
--41.7667
-],
-[
-6.7333,
--36.8
-],
-[
-6.5833,
--37.0833
-],
-[
-6.4167,
--37.3333
-],
-[
-5.6833,
--38.6667
-],
-[
-5.0,
--40.0
-],
-[
-10.8167,
--45.6667
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-15T00:34:00.000Z",
-"start": "2026-12-14T17:30:00.000Z"
-},
-{
-"end": "2026-12-16T00:34:00.000Z",
-"start": "2026-12-15T17:30:00.000Z"
-},
-{
-"end": "2026-12-17T00:34:00.000Z",
-"start": "2026-12-16T17:30:00.000Z"
-},
-{
-"end": "2026-12-18T00:34:00.000Z",
-"start": "2026-12-17T17:30:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-SOOO-G0413/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "G0413/26",
-"page": "https://space-notices.com/notice/notam-SOOO-G0413%2F26",
-"raw": "G0413/26 NOTAMN\r\nQ) SOOO/QWMLW/IV/BO /W /000/999/0848N04113W295\r\nA) SOOO B) 2612141730 C) 2612180034\r\nD) 14-17 1730-0034\r\nE) RISK OF ELEMENTS FALLOUT DURING LAUNCH OF ROCKET LAB :\r\nCONTROL RESTRICTIONS AND REROUTING SET UP.\r\nLATERAL LIMITS :\r\n104900N 0454000W\r\n120800N 0414600W\r\n064400N 0364800W\r\n063500N 0370500W\r\n062500N 0372000W\r\n054100N 0384000W\r\n050000N 0400000W\r\nF) SFC G) UNL",
-"reason": "RISK OF ELEMENTS FALLOUT DURING LAUNCH OF ROCKET LAB",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83351852",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-10T14:55:04.573Z"
 },
 {
 "areas": [
@@ -11644,130 +8918,6 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-19T17:14:45.473Z"
-},
-{
-"areas": [
-[
-[
-37.87,
--75.43
-],
-[
-37.86,
--75.48
-],
-[
-37.85,
--75.51
-],
-[
-37.82,
--75.51
-],
-[
-37.79,
--75.47
-],
-[
-37.67,
--75.25
-],
-[
-37.66,
--75.17
-],
-[
-37.8,
--75.2
-],
-[
-37.86,
--75.28
-],
-[
-37.87,
--75.43
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-21T23:59:59.000Z",
-"start": "2026-12-14T00:00:00.000Z"
-}
-],
-"height": null,
-"id": "lnm-59425",
-"kind": "LNM",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "59425",
-"page": "https://space-notices.com/notice/lnm-59425",
-"raw": "Space Operations/Safety Zone/Government Supported (Safety)\n\nFrom: 2026-12-14 To: 2026-12-21\n\nWallops Flight Facility, Wallops Island, Virginia, has advised that the areas in the Atlantic Ocean including the existing Danger Zone off Wallops Island and Chincoteague Inlet will be hazardous to navigation because of a rocket launch on 16 DEC with backup launch date of 17 DEC. Contact Wallops Plot via Marine Band VHF-FM channels 12 and 22 or at (757) 824-1685. MSI #59425.\n\n",
-"reason": "Rocket launch",
-"source": {
-"link": "https://www.navcen.uscg.gov/msi",
-"name": "US Coast Guard"
-},
-"updated": "2026-12-14T18:46:26.621Z"
-},
-{
-"areas": [
-[
-[
-31.59,
--64.42
-],
-[
-29.91,
--65.82
-],
-[
-25.28,
--59.9
-],
-[
-26.92,
--58.69
-],
-[
-31.59,
--64.42
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-21T23:59:59.000Z",
-"start": "2026-12-15T00:00:00.000Z"
-}
-],
-"height": null,
-"id": "lnm-59427",
-"kind": "LNM",
-"launches": [
-{
-"id": "launch-haste-blizzard",
-"title": "Blizzard"
-}
-],
-"markers": [],
-"name": "59427",
-"page": "https://space-notices.com/notice/lnm-59427",
-"raw": "Space Operations/Safety Zone/Commercial (Safety)\n\nFrom: 2026-12-15 To: 2026-12-21\n\nLocation:\n31-35-24.000N/064-25-12.000W\n26-55-12.000N/058-41-24.000W\n25-16-48.000N/059-53-60.000W\n29-54-36.000N/065-49-12.000W\n31-35-24.000N/064-25-12.000W\n\nWallops Flight Facility, Wallops Island, Virginia, has advised that the areas in the Atlantic Ocean including the existing Danger Zone off Wallops Island and Chincoteague Inlet will be hazardous to navigation because of a rocket launch on 16 DEC with backup launch date of 17 DEC. Contact Wallops Plot via Marine Band VHF-FM channels 12 and 22 or at (757) 824-1685. MSI #59427.\n",
-"reason": "Rocket launch",
-"source": {
-"link": "https://www.navcen.uscg.gov/msi",
-"name": "US Coast Guard"
-},
-"updated": "2026-12-14T18:46:44.708Z"
 },
 {
 "areas": [
@@ -26456,39 +23606,6 @@
 "updated": "2026-12-28T11:43:54.342Z"
 },
 {
-"areas": [],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-30T06:03:00.000Z",
-"start": "2026-12-30T01:20:00.000Z"
-},
-{
-"end": "2026-12-31T05:49:00.000Z",
-"start": "2026-12-31T01:06:00.000Z"
-}
-],
-"height": null,
-"id": "infopage-faa-operations-advisory-spacex-r-9",
-"kind": "INFOPAGE",
-"launches": [
-{
-"id": "launch-f9-ussf-494",
-"title": "USSF-494"
-}
-],
-"markers": [],
-"name": "FAA Operations Advisory",
-"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-r-9",
-"raw": "SPACEX R-9, VANDENBERG SFB, CA\nPRIMARY:\t12/30/26\t0120Z-0603Z\nBACKUP:\t\t12/31/26\t0106Z-0549Z",
-"reason": "SPACEX R-9, VANDENBERG SFB, CA",
-"source": {
-"link": "https://www.fly.faa.gov/adv/adv_spt",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-24T21:00:45.930Z"
-},
-{
 "areas": [
 [
 [
@@ -28065,35 +25182,6 @@
 "updated": "2026-12-24T20:52:19.049Z"
 },
 {
-"areas": [],
-"cancelled": false,
-"dates": [
-{
-"end": "2027-01-02T22:21:00.000Z",
-"start": "2027-01-02T17:38:00.000Z"
-}
-],
-"height": null,
-"id": "infopage-faa-operations-advisory-spacex-starlink-15-19",
-"kind": "INFOPAGE",
-"launches": [
-{
-"id": "launch-f9-starlink-15-19",
-"title": "Starlink Group 15-19"
-}
-],
-"markers": [],
-"name": "FAA Operations Advisory",
-"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-starlink-15-19",
-"raw": "SPACEX STARLINK 15-19, VANDENBERG SFB, CA\nPRIMARY:\t01/02/27\t1738Z-2221Z",
-"reason": "SPACEX STARLINK 15-19, VANDENBERG SFB, CA",
-"source": {
-"link": "https://www.fly.faa.gov/adv/adv_spt",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-24T21:00:40.484Z"
-},
-{
 "areas": [
 [
 [
@@ -28970,7 +26058,7 @@
 ]
 ]
 ],
-"cancelled": false,
+"cancelled": true,
 "dates": [
 {
 "end": "2026-12-28T06:31:00.000Z",
@@ -29019,7 +26107,7 @@
 "link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83591835",
 "name": "US Federal Aviation Administration"
 },
-"updated": "2026-12-24T16:17:04.884Z"
+"updated": "2026-12-30T19:25:42.184Z"
 },
 {
 "areas": [
@@ -29494,6 +26582,39 @@
 "updated": "2026-12-22T19:33:05.007Z"
 },
 {
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-02T22:21:00.000Z",
+"start": "2027-01-02T17:38:00.000Z"
+},
+{
+"end": "2027-01-03T22:11:00.000Z",
+"start": "2027-01-03T17:28:00.000Z"
+}
+],
+"height": null,
+"id": "infopage-faa-operations-advisory-spacex-starlink-15-19",
+"kind": "INFOPAGE",
+"launches": [
+{
+"id": "launch-f9-starlink-15-19",
+"title": "Starlink Group 15-19"
+}
+],
+"markers": [],
+"name": "FAA Operations Advisory",
+"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-starlink-15-19",
+"raw": "SPACEX STARLINK 15-19, VANDENBERG SFB, CA\nPRIMARY:\t01/02/27\t1738Z-2221Z\nBACKUP:\t\t01/03/27\t1728Z-2211Z",
+"reason": "SPACEX STARLINK 15-19, VANDENBERG SFB, CA",
+"source": {
+"link": "https://www.fly.faa.gov/adv/adv_spt",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-30T17:16:43.427Z"
+},
+{
 "areas": [
 [
 [
@@ -29768,6 +26889,39 @@
 "name": "US Federal Aviation Administration"
 },
 "updated": "2026-12-24T18:26:05.519Z"
+},
+{
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-04T04:54:00.000Z",
+"start": "2027-01-04T00:11:00.000Z"
+},
+{
+"end": "2027-01-05T04:40:00.000Z",
+"start": "2027-01-04T23:57:00.000Z"
+}
+],
+"height": null,
+"id": "infopage-faa-operations-advisory-spacex-r-9",
+"kind": "INFOPAGE",
+"launches": [
+{
+"id": "launch-f9-ussf-494",
+"title": "USSF-494"
+}
+],
+"markers": [],
+"name": "FAA Operations Advisory",
+"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-r-9",
+"raw": "SPACEX R-9, VANDENBERG SFB, CA\nPRIMARY:\t01/04/27\t0011Z-0454Z\nBACKUP:\t\t01/04/27\t2357Z-0440Z",
+"reason": "SPACEX R-9, VANDENBERG SFB, CA",
+"source": {
+"link": "https://www.fly.faa.gov/adv/adv_spt",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-30T17:16:44.956Z"
 },
 {
 "areas": [
@@ -34752,6 +31906,39 @@
 "cancelled": false,
 "dates": [
 {
+"end": "2027-01-08T03:06:00.000Z",
+"start": "2027-01-07T23:49:00.000Z"
+},
+{
+"end": "2027-01-09T02:44:00.000Z",
+"start": "2027-01-08T23:27:00.000Z"
+}
+],
+"height": null,
+"id": "infopage-faa-operations-advisory-spacex-kf5",
+"kind": "INFOPAGE",
+"launches": [
+{
+"id": "launch-f9-amazon-leo-lf-05",
+"title": "Amazon Leo (LF-05)"
+}
+],
+"markers": [],
+"name": "FAA Operations Advisory",
+"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-spacex-kf5",
+"raw": "SPACEX KF5, CAPE CANAAVERAL SFS, FL\nPRIMARY:\t01/07/27\t2349Z-0306Z\nBACKUP:\t\t01/08/27\t2327Z-0244Z",
+"reason": "SPACEX KF5, CAPE CANAVERAL SFS, FL",
+"source": {
+"link": "https://www.fly.faa.gov/adv/adv_spt",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-30T18:44:43.122Z"
+},
+{
+"areas": [],
+"cancelled": false,
+"dates": [
+{
 "end": "2027-01-03T13:33:00.000Z",
 "start": "2027-01-03T08:50:00.000Z"
 },
@@ -35236,6 +32423,110 @@
 "areas": [
 [
 [
+31.6333,
+-119.05
+],
+[
+31.7333,
+-118.8333
+],
+[
+29.8,
+-117.65
+],
+[
+29.6,
+-117.2667
+],
+[
+28.8333,
+-117.3167
+],
+[
+28.25,
+-117.3167
+],
+[
+28.2333,
+-117.3333
+],
+[
+28.8333,
+-117.8167
+],
+[
+29.0333,
+-117.9833
+],
+[
+29.25,
+-118.0333
+],
+[
+29.4,
+-118.1333
+],
+[
+29.5833,
+-118.2
+],
+[
+31.6333,
+-119.05
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-04T04:54:00.000Z",
+"start": "2027-01-04T00:11:00.000Z"
+},
+{
+"end": "2027-01-05T04:40:00.000Z",
+"start": "2027-01-04T23:57:00.000Z"
+},
+{
+"end": "2027-01-06T04:26:00.000Z",
+"start": "2027-01-05T23:43:00.000Z"
+},
+{
+"end": "2027-01-07T04:12:00.000Z",
+"start": "2027-01-06T23:29:00.000Z"
+},
+{
+"end": "2027-01-08T03:58:00.000Z",
+"start": "2027-01-07T23:15:00.000Z"
+},
+{
+"end": "2027-01-10T03:31:00.000Z",
+"start": "2027-01-09T22:48:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-MMFR-B6334/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-ussf-494",
+"title": "USSF-494"
+}
+],
+"markers": [],
+"name": "B6334/26",
+"page": "https://space-notices.com/notice/notam-MMFR-B6334%2F26",
+"raw": "B6334/26 NOTAMR B6177/26\r\r\nQ) MMFR/QRDCA/IV/BO/W/000/999/\r\r\nA) MMFR\r\r\nB) 2701040011\r\r\nC) 2701100331\r\r\nD) 04 0011-0454 2357-0440, 05 2343-0426, 06 2329-0412, 07 2315-0358, 08\r\r\n   2302-0345, 09 2248-0331\r\r\nE) DANGEROUS AREA FOR REENTRY OF ROCKET SPACEX R-9 STAGE 1 \r\r\n   LATERAL LIMIT AREA FORMED BY THE UNION OF THE FLW POINTS:\r\r\n   3138N 11903W - 3144N 11850W - 2948N 11739W - 2936N 11716W -\r\r\n   2850N 11719W - 2815N 11719W - 2814N 11720W - 2850N 11749W -\r\r\n   2902N 11759W - 2915N 11802W - 2924N 11808W - 2935N 11812W -\r\r\n   3138N 11903W\r\r\n   (MMFR)\r\r\nF) SFC\r\r\nG) UNL",
+"reason": "DANGEROUS AREA FOR REENTRY OF ROCKET SPACEX R-9 STAGE 1",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83650665",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-30T19:25:34.598Z"
+},
+{
+"areas": [
+[
+[
 -27.9833,
 -122.7333
 ],
@@ -35318,7 +32609,120 @@
 "link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=P&msgSqncNumber=3877&createdOn=26&category=14&output=html",
 "name": "US National Geospatial-Intelligence Agency"
 },
-"updated": "2026-12-30T01:49:13.025Z"
+"updated": "2026-12-30T21:28:48.014Z"
+},
+{
+"areas": [
+[
+[
+-30.0,
+-121.8833
+],
+[
+-27.9833,
+-122.7333
+],
+[
+-27.15,
+-120.7167
+],
+[
+-28.7167,
+-120.0
+],
+[
+-30.0,
+-120.0
+],
+[
+-30.0,
+-121.8833
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-04T06:36:00.000Z",
+"start": "2027-01-04T01:58:00.000Z"
+},
+{
+"end": "2027-01-05T06:22:00.000Z",
+"start": "2027-01-05T01:44:00.000Z"
+},
+{
+"end": "2027-01-06T06:08:00.000Z",
+"start": "2027-01-06T01:30:00.000Z"
+},
+{
+"end": "2027-01-07T05:54:00.000Z",
+"start": "2027-01-07T01:16:00.000Z"
+},
+{
+"end": "2027-01-08T05:40:00.000Z",
+"start": "2027-01-08T01:02:00.000Z"
+},
+{
+"end": "2027-01-09T05:27:00.000Z",
+"start": "2027-01-09T00:49:00.000Z"
+},
+{
+"end": "2027-01-10T05:13:00.000Z",
+"start": "2027-01-10T00:35:00.000Z"
+}
+],
+"height": "Unlimited",
+"id": "notam-NTTT-A1694/26",
+"kind": "NOTAM",
+"launches": [
+{
+"id": "launch-f9-ussf-494",
+"title": "USSF-494"
+}
+],
+"markers": [],
+"name": "A1694/26",
+"page": "https://space-notices.com/notice/notam-NTTT-A1694%2F26",
+"raw": "A1694/26 NOTAMN\r\nQ) NTTT/QRDCA/IV/BO/W/000/999/2843S12112W110\r\nA) NTTT\r\nB) 2701010239 C) 2701100513\r\nD) JAN 04 0158-0636, 05 0144-0622, 06 0130-0608, 07 0116-0554, \r\n08 0102-0540, 09 0049-0527, 10 0035-0513\r\nE) TEMPORARY DANGER AREA DUE TO SPACE DEBRIS RETURN OF SPACEX R-9\r\nIN TAHITI FIR WITHIN AN AREA BOUNDED BY FOLLOWING POINTS:\r\n3000S 12153W, 2759S 12244W, 2709S 12043W, 2843S 12000W, \r\n3000S 12000W, 3000S 12153W\r\nTHIS ACTIVITY ALSO IMPACTS THE FOLLOWING FIR : SCIZ\r\nTHE FRENCH VERSION OF THIS NOTAM IS C3276/26.\r\nF) SFC G) UNL",
+"reason": "SPACE DEBRIS RETURN OF SPACEX R-9",
+"source": {
+"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83651072",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-30T20:22:35.797Z"
+},
+{
+"areas": [],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-09T21:00:00.000Z",
+"start": "2027-01-09T16:00:00.000Z"
+},
+{
+"end": "2027-01-10T21:00:00.000Z",
+"start": "2027-01-10T16:00:00.000Z"
+}
+],
+"height": null,
+"id": "infopage-faa-operations-advisory-virgin-galactic-a01",
+"kind": "INFOPAGE",
+"launches": [
+{
+"id": "other-virgin-galactic-a01",
+"title": "A01"
+}
+],
+"markers": [],
+"name": "FAA Operations Advisory",
+"page": "https://space-notices.com/notice/infopage-faa-operations-advisory-virgin-galactic-a01",
+"raw": "VIRGIN GALACTIC A01, SPACEPORT AMERICA, NM\nPRIMARY:\t01/09/27\t1600Z-2100Z\nBACKUP:\t\t01/10/27\t1600Z-2100Z",
+"reason": "VIRGIN GALACTIC A01, SPACEPORT AMERICA, NM",
+"source": {
+"link": "https://www.fly.faa.gov/adv/adv_spt",
+"name": "US Federal Aviation Administration"
+},
+"updated": "2026-12-30T17:31:52.287Z"
 },
 {
 "areas": [
@@ -40934,8 +38338,8 @@
 "updated": "2026-12-29T20:29:07.446Z"
 }
 ],
-"pending": 10,
+"pending": 9,
 "source": "space-notices.com",
 "source_url": "https://space-notices.com",
-"total_known": 4436
+"total_known": 4440
 }
