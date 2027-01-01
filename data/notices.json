@@ -1,6 +1,6 @@
 {
-"count": 481,
-"generated_utc": "2026-12-31T22:16:34Z",
+"count": 480,
+"generated_utc": "2027-01-01T20:32:10Z",
 "notices": [
 {
 "areas": [],
@@ -1677,58 +1677,6 @@
 "name": "City of Starbase"
 },
 "updated": "2026-12-18T06:38:31.271Z"
-},
-{
-"areas": [
-[
-[
-38.0333,
-107.4833
-],
-[
-38.1333,
-107.9333
-],
-[
-37.95,
-108.0
-],
-[
-37.85,
-107.55
-],
-[
-38.0333,
-107.4833
-]
-]
-],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-18T17:25:00.000Z",
-"start": "2026-12-18T17:04:00.000Z"
-}
-],
-"height": "Unlimited",
-"id": "notam-ZLHW-A6507/26",
-"kind": "NOTAM",
-"launches": [
-{
-"id": "launch-long-march-6a-yaogan-50-05",
-"title": "Yaogan 50-05"
-}
-],
-"markers": [],
-"name": "A6507/26",
-"page": "https://space-notices.com/notice/notam-ZLHW-A6507%2F26",
-"raw": "A6507/26 NOTAMN\r\nQ)ZLHW/QRDCA/IV/BO/W/000/999/3759N10744E012\r\nA)ZLHW B)2612181704 C)2612181725 \r\nE) A TEMPORARY DANGER AREA ESTABLISHED BOUNDED BY:\r\nN380200E1072900-N380800E1075600-N375700E1080000-N375100E1073300, \r\nBACK TO START.VERTICAL LIMITS:SFC-UNL.\r\nAIRCRAFT ARE FORBIDDEN TO FLY INTO THE AREA.\r\nF)SFC G)UNL",
-"reason": "A TEMPORARY DANGER AREA ESTABLISHED",
-"source": {
-"link": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83434535",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-12-15T17:09:41.933Z"
 },
 {
 "areas": [],
