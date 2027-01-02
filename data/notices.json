@@ -1,6 +1,6 @@
 {
-"count": 479,
-"generated_utc": "2027-01-02T01:42:59Z",
+"count": 480,
+"generated_utc": "2027-01-02T08:34:29Z",
 "notices": [
 {
 "areas": [
@@ -31131,6 +31131,124 @@
 "areas": [
 [
 [
+28.6167,
+-80.6
+],
+[
+28.9333,
+-80.2
+],
+[
+28.8667,
+-80.1167
+],
+[
+28.5667,
+-80.35
+],
+[
+28.4667,
+-80.5333
+],
+[
+28.6167,
+-80.6
+]
+],
+[
+[
+31.65,
+-77.75
+],
+[
+33.5,
+-75.55
+],
+[
+33.6,
+-75.3667
+],
+[
+33.6,
+-74.8
+],
+[
+33.4833,
+-74.6167
+],
+[
+33.1333,
+-74.6333
+],
+[
+33.0167,
+-74.8167
+],
+[
+31.3,
+-77.3833
+],
+[
+31.65,
+-77.75
+]
+]
+],
+"cancelled": false,
+"dates": [
+{
+"end": "2027-01-08T03:06:00.000Z",
+"start": "2027-01-07T23:49:00.000Z"
+},
+{
+"end": "2027-01-09T02:44:00.000Z",
+"start": "2027-01-08T23:27:00.000Z"
+},
+{
+"end": "2027-01-10T02:24:00.000Z",
+"start": "2027-01-09T23:06:00.000Z"
+},
+{
+"end": "2027-01-11T02:02:00.000Z",
+"start": "2027-01-10T22:45:00.000Z"
+},
+{
+"end": "2027-01-12T01:41:00.000Z",
+"start": "2027-01-11T22:23:00.000Z"
+},
+{
+"end": "2027-01-13T01:20:00.000Z",
+"start": "2027-01-12T22:02:00.000Z"
+},
+{
+"end": "2027-01-14T00:59:00.000Z",
+"start": "2027-01-13T21:41:00.000Z"
+}
+],
+"height": null,
+"id": "nav-warning-NAVAREA IV 4/27",
+"kind": "NAVWARNING",
+"launches": [
+{
+"id": "launch-f9-amazon-leo-lf-05",
+"title": "Amazon Leo (LF-05)"
+}
+],
+"markers": [],
+"name": "NAVAREA IV 4/27",
+"page": "https://space-notices.com/notice/nav-warning-NAVAREA%20IV%204%2F27",
+"raw": "020438Z JAN 27\nNAVAREA IV 4/27.\nNORTH ATLANTIC.\nUNITED STATES.\nFLORIDA.\n1. HAZARDOUS OPERATIONS, ROCKET LAUNCHING\n   072349Z TO 080306Z JAN, ALTERNATE\n   082327Z TO 090244Z, 092306Z TO 100224Z,\n   102245Z TO 110202Z, 112223Z TO 120141Z,\n   122202Z TO 130120Z AND 132141Z TO 140059Z\n   IN AREAS BOUND BY:\n   A. 28-37.05N 080-36.13W, 28-56.00N 080-12.00W,\n      28-52.00N 080-07.00W, 28-34.00N 080-21.00W,\n      28-28.48N 080-32.05W.\n   B. 31-39.00N 077-45.00W, 33-30.00N 075-33.00W,\n      33-36.00N 075-22.00W, 33-36.00N 074-48.00W,\n      33-29.00N 074-37.00W, 33-08.00N 074-38.00W,\n      33-01.00N 074-49.00W, 31-18.00N 077-23.00W.\n2. CANCEL THIS MSG 140159Z JAN 27.\n\n",
+"reason": "HAZARDOUS OPERATIONS, ROCKET LAUNCHING",
+"source": {
+"link": "https://msi.nga.mil/queryResults?publications/smaps?navArea=4&msgSqncNumber=4&createdOn=27&category=14&output=html",
+"name": "US National Geospatial-Intelligence Agency"
+},
+"updated": "2027-01-02T05:04:59.427Z"
+},
+{
+"areas": [
+[
+[
 31.6333,
 -119.05
 ],
@@ -37139,5 +37257,5 @@
 "pending": 9,
 "source": "space-notices.com",
 "source_url": "https://space-notices.com",
-"total_known": 4448
+"total_known": 4449
 }
