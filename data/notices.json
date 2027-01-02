@@ -1,41 +1,7 @@
 {
-"count": 480,
-"generated_utc": "2027-01-01T20:32:10Z",
+"count": 479,
+"generated_utc": "2027-01-02T01:42:59Z",
 "notices": [
-{
-"areas": [],
-"cancelled": false,
-"dates": [
-{
-"end": "2026-12-02T23:00:00.000Z",
-"start": "2026-03-02T11:00:00.000Z"
-}
-],
-"height": "137.2 meters",
-"id": "oeaaa-2025-ASW-14768-OE",
-"kind": "OEAAA",
-"launches": [
-{
-"id": "collection-starbase-tx-construction-testing",
-"title": "Starbase, Tx"
-}
-],
-"markers": [
-[
-25.9859,
--97.187228
-]
-],
-"name": "2025-ASW-14768-OE",
-"page": "https://space-notices.com/notice/oeaaa-2025-ASW-14768-OE",
-"raw": null,
-"reason": "BZI Crane (SpaceX Boca)",
-"source": {
-"link": "https://oeaaa.faa.gov/oeaaa/oe3a/main/#/search/records",
-"name": "US Federal Aviation Administration"
-},
-"updated": "2026-08-09T22:30:13.216Z"
-},
 {
 "areas": [
 [
